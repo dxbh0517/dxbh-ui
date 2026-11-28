@@ -1,0 +1,52 @@
+import { expect, test, type Page } from "@playwright/test";
+
+function collectErrors(page: Page) {
+  const errors: string[] = [];
+  page.on("console", (msg) => {
+    if (msg.type() === "error") errors.push(msg.text());
+  });
+  page.on("pageerror", (err) => errors.push(err.message));
+  return errors;
+}
+
+test("catalog lists components and foundations", async ({ page }) => {
+  const errors = collectErrors(page);
+  await page.goto("/");
+  await expect(page.getByRole("heading", { level: 1, name: "hone" })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Copy Button/ })).toBeVisible();
+  await expect(page.getByText("@hone/spring")).toBeVisible();
+  expect(errors).toEqual([]);
+});
+
+test("copy-button docs page renders a working demo", async ({ page, context }) => {
+  await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+  const errors = collectErrors(page);
+  await page.goto("/docs/copy-button");
+  await expect(page.getByRole("heading", { level: 1, name: "Copy Button" })).toBeVisible();
+
+  const preview = page.getByRole("region", { name: "Copy Button preview" });
+  await preview.getByRole("button", { name: "Copy" }).first().click();
+  await expect(preview.getByRole("status").first()).toHaveText("Copied");
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toBe("npx shadcn@latest add @hone/copy-button");
+
+  await expect(page.getByRole("tab", { name: "Namespace" })).toHaveAttribute("aria-selected", "true");
+  await expect(page.getByText("npx shadcn@latest add @hone/copy-button").first()).toBeVisible();
+  expect(errors).toEqual([]);
+});
+
+test("registry JSON is served", async ({ request }) => {
+  const res = await request.get("/r/copy-button.json");
+  expect(res.ok()).toBe(true);
+  const item = await res.json();
+  expect(item.name).toBe("copy-button");
+  expect(item.files[0].content).toContain("export function CopyButton");
+});
+
+test("no horizontal scroll at 390px", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  for (const path of ["/", "/docs/copy-button", "/docs/polish"]) {
+    await page.goto(path);
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+    expect(overflow, path).toBeLessThanOrEqual(0);
+  }
+});

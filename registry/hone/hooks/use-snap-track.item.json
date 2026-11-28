@@ -1,0 +1,14 @@
+{
+  "name": "use-snap-track",
+  "type": "registry:hook",
+  "title": "useSnapTrack",
+  "description": "Drag, flick and wheel a horizontal track onto snap points with velocity handoff, projection and rubber-banding.",
+  "dependencies": [],
+  "registryDependencies": ["@hone/spring", "@hone/use-reduced-motion"],
+  "files": [{ "path": "use-snap-track.ts", "type": "registry:hook" }],
+  "meta": {
+    "sources": [
+      { "repo": "Kanshelf", "path": "web/src/components/home/use-snap-track.ts", "sha": "e889ab68f8ad16997e03624407f52accbf6c3084" }
+    ]
+  }
+}

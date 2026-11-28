@@ -12,3 +12,12 @@ test-results
 *.log
 _sources
 ../_sources
+.pnp
+.pnp.*
+*.pem
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+/public/r
+/blob-report
+/playwright/.cache

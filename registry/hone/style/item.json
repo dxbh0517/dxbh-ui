@@ -1,0 +1,56 @@
+{
+  "name": "style",
+  "type": "registry:style",
+  "title": "hone tokens",
+  "description": "Easing curves, durations, positive/negative colours, translucent materials and a reduced-motion base. Neutral palette only.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "files": [],
+  "cssVars": {
+    "theme": {
+      "ease-out": "cubic-bezier(0.23, 1, 0.32, 1)",
+      "ease-in-out": "cubic-bezier(0.77, 0, 0.175, 1)",
+      "ease-drawer": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "duration-press": "120ms",
+      "duration-popover": "180ms",
+      "duration-modal": "240ms"
+    },
+    "light": {
+      "positive": "oklch(0.6 0.13 155)",
+      "negative": "oklch(0.58 0.2 27)",
+      "material-thin": "oklch(1 0 0 / 0.6)",
+      "material-regular": "oklch(1 0 0 / 0.78)",
+      "material-edge": "oklch(1 0 0 / 0.5)",
+      "motion-distance": "1"
+    },
+    "dark": {
+      "positive": "oklch(0.72 0.14 155)",
+      "negative": "oklch(0.7 0.17 25)",
+      "material-thin": "oklch(0.205 0 0 / 0.55)",
+      "material-regular": "oklch(0.205 0 0 / 0.75)",
+      "material-edge": "oklch(1 0 0 / 0.08)"
+    }
+  },
+  "css": {
+    "@utility material-thin": {
+      "background-color": "var(--material-thin)",
+      "backdrop-filter": "blur(16px) saturate(180%)",
+      "box-shadow": "inset 0 1px 0 0 var(--material-edge)"
+    },
+    "@utility material-regular": {
+      "background-color": "var(--material-regular)",
+      "backdrop-filter": "blur(24px) saturate(180%)",
+      "box-shadow": "inset 0 1px 0 0 var(--material-edge)"
+    },
+    "@media (prefers-reduced-motion: reduce)": {
+      ":root": { "--motion-distance": "0" },
+      "html": { "scroll-behavior": "auto" }
+    },
+    "@media (prefers-reduced-transparency: reduce)": {
+      ":root": {
+        "--material-thin": "var(--background)",
+        "--material-regular": "var(--background)"
+      }
+    }
+  }
+}

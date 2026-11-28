@@ -1,0 +1,9 @@
+{
+  "name": "use-reduced-motion",
+  "type": "registry:hook",
+  "title": "useReducedMotion",
+  "description": "Hydration-safe prefers-reduced-motion, also honouring a data-reduce-motion attribute on <html>.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "files": [{ "path": "use-reduced-motion.ts", "type": "registry:hook" }]
+}
