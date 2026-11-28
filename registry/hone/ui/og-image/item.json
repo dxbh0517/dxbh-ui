@@ -1,0 +1,14 @@
+{
+  "name": "og-image",
+  "type": "registry:ui",
+  "title": "OG Image",
+  "description": "Blueprint share cards for docs and error pages: a Prussian-blue sheet, white double keylines and mono measurements, built from inline-styled primitives any ImageResponse renderer can draw.",
+  "dependencies": ["react"],
+  "registryDependencies": [],
+  "files": [
+    { "path": "og-image.tsx", "type": "registry:ui" },
+    { "path": "og-primitives.tsx", "type": "registry:ui" },
+    { "path": "og-recipes.tsx", "type": "registry:ui" },
+    { "path": "og-tokens.ts", "type": "registry:ui" }
+  ]
+}

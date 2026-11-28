@@ -30,6 +30,7 @@ Where each hone item was extracted from. Every item was rewritten to the hone po
 | `@hone/masonry-lightbox` | ui | Apricot | `src/components/GalleryMasonry.tsx` | `ec7cef6` |
 | `@hone/meter` | ui | Vesrelle | `components/data/meter.tsx` | `4619651` |
 | `@hone/notification-bell` | ui | Vesrelle | `components/layout/notification-bell.tsx` | `4619651` |
+| `@hone/og-image` | ui | hone | `registry/hone/ui/og-image` | `2c3f704` |
 | `@hone/page-states` | ui | Kanshelf | `web/src/components/kanshelf/page-states.tsx` | `e889ab6` |
 | `@hone/page-states` | ui | Kanshelf | `web/src/components/ui/skeleton.tsx` | `e889ab6` |
 | `@hone/panel` | ui | Vesrelle | `components/data/panel.tsx` | `4619651` |
