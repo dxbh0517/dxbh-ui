@@ -220,6 +220,27 @@
       ]
     },
     {
+      "name": "countdown",
+      "type": "registry:ui",
+      "title": "Countdown",
+      "description": "A deadline chip on a shared clock: UTC on the server, time left after hydration, tabular numbers and no per-tick animation.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "@hone/utils",
+        "@hone/style",
+        "@hone/use-now",
+        "@hone/local-time"
+      ],
+      "files": [
+        {
+          "path": "registry/hone/ui/countdown/countdown.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "data-table",
       "type": "registry:ui",
       "title": "Data Table",
@@ -258,6 +279,44 @@
       ]
     },
     {
+      "name": "disclosure",
+      "type": "registry:ui",
+      "title": "Disclosure",
+      "description": "Native details with an interruptible height-and-opacity open and close, and exclusive groups through details name.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "@hone/utils",
+        "@hone/style",
+        "@hone/use-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/hone/ui/disclosure/disclosure.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "local-time",
+      "type": "registry:ui",
+      "title": "Local Time",
+      "description": "Timestamps in the viewer's time zone, and relative times, with a stable UTC server render inside time dateTime.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@hone/utils",
+        "@hone/use-client-value",
+        "@hone/use-now"
+      ],
+      "files": [
+        {
+          "path": "registry/hone/ui/local-time/local-time.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "meter",
       "type": "registry:ui",
       "title": "Meter",
@@ -290,6 +349,26 @@
       "files": [
         {
           "path": "registry/hone/ui/notification-bell/notification-bell.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "page-states",
+      "type": "registry:ui",
+      "title": "Page States",
+      "description": "Empty, error and loading states: one shell, a retry you can render with your own button, and a linear shimmer that stops under reduced motion.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "@hone/utils",
+        "@hone/style",
+        "@hone/use-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/hone/ui/page-states/page-states.tsx",
           "type": "registry:ui"
         }
       ]

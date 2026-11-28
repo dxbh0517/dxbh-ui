@@ -1,0 +1,9 @@
+{
+  "name": "page-states",
+  "type": "registry:ui",
+  "title": "Page States",
+  "description": "Empty, error and loading states: one shell, a retry you can render with your own button, and a linear shimmer that stops under reduced motion.",
+  "dependencies": ["lucide-react"],
+  "registryDependencies": ["@hone/utils", "@hone/style", "@hone/use-reduced-motion"],
+  "files": [{ "path": "page-states.tsx", "type": "registry:ui" }]
+}
