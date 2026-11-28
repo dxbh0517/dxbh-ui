@@ -1,0 +1,9 @@
+{
+  "name": "copy-button",
+  "type": "registry:ui",
+  "title": "Copy Button",
+  "description": "Copies text with a blurred icon cross-fade, a 0.97 press and a polite screen-reader announcement.",
+  "dependencies": ["lucide-react"],
+  "registryDependencies": ["@hone/utils", "@hone/style"],
+  "files": [{ "path": "copy-button.tsx", "type": "registry:ui" }]
+}

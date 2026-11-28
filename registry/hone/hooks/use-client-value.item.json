@@ -1,0 +1,14 @@
+{
+  "name": "use-client-value",
+  "type": "registry:hook",
+  "title": "useClientValue",
+  "description": "Read a browser-only value (URL, storage, time zone) with no hydration mismatch.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "files": [{ "path": "use-client-value.ts", "type": "registry:hook" }],
+  "meta": {
+    "sources": [
+      { "repo": "anidub", "path": "apps/web/src/hooks/use-client-value.ts", "sha": "a950c627a6ae4ec00e429eac437b00a654414d05" }
+    ]
+  }
+}

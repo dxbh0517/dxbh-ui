@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+# Installs every hone item into a fresh Next.js app from a running registry,
+# then type-checks and builds that app. Start the registry first:
+#   pnpm build && pnpm start        # serves /r/*.json on :3000
+#   pnpm smoke                      # or HONE_REGISTRY_URL=https://... pnpm smoke
+set -euo pipefail
+
+HONE_REGISTRY_URL="${HONE_REGISTRY_URL:-http://localhost:3000}"
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+WORK="$(mktemp -d)"
+trap 'rm -rf "$WORK"' EXIT
+
+if ! curl -fsS "$HONE_REGISTRY_URL/r/registry.json" >/dev/null; then
+  echo "smoke: no registry at $HONE_REGISTRY_URL (run pnpm build && pnpm start first)" >&2
+  exit 1
+fi
+
+items=$(node -e 'console.log(require(process.argv[1]).items.map(i => i.name).join(" "))' "$ROOT/registry.json")
+
+cd "$WORK"
+CI=1 pnpm create next-app@16 app --ts --tailwind --eslint --app --no-src-dir --import-alias "@/*" --use-pnpm --yes --disable-git
+cd app
+CI=1 pnpm dlx shadcn@latest init -d -y --no-monorepo
+node -e '
+  const fs = require("fs");
+  const c = JSON.parse(fs.readFileSync("components.json", "utf8"));
+  c.registries = { ...(c.registries ?? {}), "@hone": process.argv[1] + "/r/{name}.json" };
+  fs.writeFileSync("components.json", JSON.stringify(c, null, 2));
+' "$HONE_REGISTRY_URL"
+
+for item in $items; do
+  echo "smoke: adding @hone/$item"
+  CI=1 pnpm dlx shadcn@latest add "@hone/$item" -y -o
+done
+
+pnpm exec tsc --noEmit
+pnpm exec next build
+echo "smoke: installed and built $(echo "$items" | wc -w) items"

@@ -1,0 +1,14 @@
+{
+  "name": "spring",
+  "type": "registry:lib",
+  "title": "spring",
+  "description": "Interruptible 1D spring (damping ratio + response), momentum projection and rubber-banding for gesture UI.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "files": [{ "path": "spring.ts", "type": "registry:lib" }],
+  "meta": {
+    "sources": [
+      { "repo": "Kanshelf", "path": "web/src/components/home/use-snap-track.ts", "sha": "e889ab68f8ad16997e03624407f52accbf6c3084" }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "use-now",
+  "type": "registry:hook",
+  "title": "useNow",
+  "description": "A shared, boundary-aligned clock (per second, minute...) that renders null on the server.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "files": [{ "path": "use-now.ts", "type": "registry:hook" }],
+  "meta": {
+    "sources": [
+      { "repo": "koryaku", "path": "src/components/challenge/use-now.ts", "sha": "92a235667ef1ecfde7afa55058f29ce5cfe24b61" },
+      { "repo": "anidub", "path": "apps/web/src/hooks/use-client-value.ts", "sha": "a950c627a6ae4ec00e429eac437b00a654414d05" }
+    ]
+  }
+}

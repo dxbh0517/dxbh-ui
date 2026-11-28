@@ -1,0 +1,176 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "hone",
+  "homepage": "https://github.com/dxbh0517/hone",
+  "items": [
+    {
+      "name": "style",
+      "type": "registry:style",
+      "title": "hone tokens",
+      "description": "Easing curves, durations, positive/negative colours, translucent materials and a reduced-motion base. Neutral palette only.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [],
+      "cssVars": {
+        "theme": {
+          "ease-out": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "ease-in-out": "cubic-bezier(0.77, 0, 0.175, 1)",
+          "ease-drawer": "cubic-bezier(0.32, 0.72, 0, 1)",
+          "duration-press": "120ms",
+          "duration-popover": "180ms",
+          "duration-modal": "240ms"
+        },
+        "light": {
+          "positive": "oklch(0.6 0.13 155)",
+          "negative": "oklch(0.58 0.2 27)",
+          "material-thin": "oklch(1 0 0 / 0.6)",
+          "material-regular": "oklch(1 0 0 / 0.78)",
+          "material-edge": "oklch(1 0 0 / 0.5)",
+          "motion-distance": "1"
+        },
+        "dark": {
+          "positive": "oklch(0.72 0.14 155)",
+          "negative": "oklch(0.7 0.17 25)",
+          "material-thin": "oklch(0.205 0 0 / 0.55)",
+          "material-regular": "oklch(0.205 0 0 / 0.75)",
+          "material-edge": "oklch(1 0 0 / 0.08)"
+        }
+      },
+      "css": {
+        "@utility material-thin": {
+          "background-color": "var(--material-thin)",
+          "backdrop-filter": "blur(16px) saturate(180%)",
+          "box-shadow": "inset 0 1px 0 0 var(--material-edge)"
+        },
+        "@utility material-regular": {
+          "background-color": "var(--material-regular)",
+          "backdrop-filter": "blur(24px) saturate(180%)",
+          "box-shadow": "inset 0 1px 0 0 var(--material-edge)"
+        },
+        "@media (prefers-reduced-motion: reduce)": {
+          ":root": {
+            "--motion-distance": "0"
+          },
+          "html": {
+            "scroll-behavior": "auto"
+          }
+        },
+        "@media (prefers-reduced-transparency: reduce)": {
+          ":root": {
+            "--material-thin": "var(--background)",
+            "--material-regular": "var(--background)"
+          }
+        }
+      }
+    },
+    {
+      "name": "spring",
+      "type": "registry:lib",
+      "title": "spring",
+      "description": "Interruptible 1D spring (damping ratio + response), momentum projection and rubber-banding for gesture UI.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/hone/lib/spring.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "utils",
+      "type": "registry:lib",
+      "title": "cn",
+      "description": "The cn() class-name helper (clsx + tailwind-merge).",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/hone/lib/utils.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "use-client-value",
+      "type": "registry:hook",
+      "title": "useClientValue",
+      "description": "Read a browser-only value (URL, storage, time zone) with no hydration mismatch.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/hone/hooks/use-client-value.ts",
+          "type": "registry:hook"
+        }
+      ]
+    },
+    {
+      "name": "use-now",
+      "type": "registry:hook",
+      "title": "useNow",
+      "description": "A shared, boundary-aligned clock (per second, minute...) that renders null on the server.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/hone/hooks/use-now.ts",
+          "type": "registry:hook"
+        }
+      ]
+    },
+    {
+      "name": "use-reduced-motion",
+      "type": "registry:hook",
+      "title": "useReducedMotion",
+      "description": "Hydration-safe prefers-reduced-motion, also honouring a data-reduce-motion attribute on <html>.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/hone/hooks/use-reduced-motion.ts",
+          "type": "registry:hook"
+        }
+      ]
+    },
+    {
+      "name": "use-snap-track",
+      "type": "registry:hook",
+      "title": "useSnapTrack",
+      "description": "Drag, flick and wheel a horizontal track onto snap points with velocity handoff, projection and rubber-banding.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@hone/spring",
+        "@hone/use-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/hone/hooks/use-snap-track.ts",
+          "type": "registry:hook"
+        }
+      ]
+    },
+    {
+      "name": "copy-button",
+      "type": "registry:ui",
+      "title": "Copy Button",
+      "description": "Copies text with a blurred icon cross-fade, a 0.97 press and a polite screen-reader announcement.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "@hone/utils",
+        "@hone/style"
+      ],
+      "files": [
+        {
+          "path": "registry/hone/ui/copy-button/copy-button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    }
+  ]
+}
