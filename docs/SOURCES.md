@@ -27,6 +27,7 @@ Where each hone item was extracted from. Every item was rewritten to the hone po
 | `@hone/disclosure` | ui | moments-website | `components/marketing/faq-disclosure.tsx` | `f1d46a9` |
 | `@hone/disclosure` | ui | Apricot | `src/components/AboutAccordion.tsx` | `ec7cef6` |
 | `@hone/local-time` | ui | anidub | `apps/web/src/components/local-time.tsx` | `a950c62` |
+| `@hone/masonry-lightbox` | ui | Apricot | `src/components/GalleryMasonry.tsx` | `ec7cef6` |
 | `@hone/meter` | ui | Vesrelle | `components/data/meter.tsx` | `4619651` |
 | `@hone/notification-bell` | ui | Vesrelle | `components/layout/notification-bell.tsx` | `4619651` |
 | `@hone/page-states` | ui | Kanshelf | `web/src/components/kanshelf/page-states.tsx` | `e889ab6` |
@@ -39,6 +40,7 @@ Where each hone item was extracted from. Every item was rewritten to the hone po
 | `@hone/reveal` | ui | auptera-nuxt | `src/components/RevealGrid.tsx` | `eebdbfe` |
 | `@hone/scroll-choreo` | ui | anchor | `src/components/motion/PageMotion.tsx` | `aec8105` |
 | `@hone/segmented` | ui | Kanshelf | `web/src/components/kanshelf/segmented.tsx` | `e889ab6` |
+| `@hone/snap-rail` | ui | Kanshelf | `web/src/components/home/shelf-rail.tsx` | `e889ab6` |
 | `@hone/sparkline` | ui | Vesrelle | `components/data/sparkline.tsx` | `4619651` |
 | `@hone/star-rating` | ui | Kanshelf | `web/src/components/kanshelf/star-rating.tsx` | `e889ab6` |
 | `@hone/stat` | ui | Vesrelle | `components/data/stat.tsx` | `4619651` |
