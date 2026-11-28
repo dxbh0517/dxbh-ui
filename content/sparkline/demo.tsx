@@ -1,3 +1,5 @@
+"use client";
+
 import { Sparkline } from "@/registry/hone/ui/sparkline/sparkline";
 
 const rows = [

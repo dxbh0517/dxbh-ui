@@ -1,3 +1,5 @@
+"use client";
+
 import { Delta } from "@/registry/hone/ui/delta/delta";
 
 export default function DeltaDemo() {

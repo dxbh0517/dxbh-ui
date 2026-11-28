@@ -1,3 +1,5 @@
+"use client";
+
 import { Panel, PanelHeading, PanelSection } from "@/registry/hone/ui/panel/panel";
 
 export default function PanelDemo() {

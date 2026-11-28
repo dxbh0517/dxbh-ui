@@ -1,3 +1,5 @@
+"use client";
+
 import { TrendChart } from "@/registry/hone/ui/trend-chart/trend-chart";
 
 const labels = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
