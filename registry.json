@@ -390,6 +390,78 @@
       ]
     },
     {
+      "name": "parallax-gallery",
+      "type": "registry:ui",
+      "title": "Parallax Gallery",
+      "description": "Photo columns that drift at different speeds on a CSS view timeline. No JS, static under reduced motion, bring your own image component.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@hone/utils",
+        "@hone/style"
+      ],
+      "files": [
+        {
+          "path": "registry/hone/ui/parallax-gallery/parallax-gallery.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "photo-rail",
+      "type": "registry:ui",
+      "title": "Photo Rail",
+      "description": "A fanned rail of overlapping photo cards with a transform-only entrance and a hover-gated straighten. Bring your own image component.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@hone/utils",
+        "@hone/style"
+      ],
+      "files": [
+        {
+          "path": "registry/hone/ui/photo-rail/photo-rail.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "reveal",
+      "type": "registry:ui",
+      "title": "Reveal",
+      "description": "Scroll reveal with a 12px rise and fade on a CSS view timeline, an IntersectionObserver fallback, staggered groups, and no motion at all under reduced motion.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@hone/utils",
+        "@hone/style",
+        "@hone/use-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/hone/ui/reveal/reveal.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "scroll-choreo",
+      "type": "registry:ui",
+      "title": "Scroll Choreo",
+      "description": "GSAP ScrollTrigger choreography for a whole section: staggered rises, clip-path media reveals, parallax and hairline draws, opted into with data attributes. The heavy alternative to Reveal; pulls in gsap.",
+      "dependencies": [
+        "gsap"
+      ],
+      "registryDependencies": [
+        "@hone/utils",
+        "@hone/style",
+        "@hone/use-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/hone/ui/scroll-choreo/scroll-choreo.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "segmented",
       "type": "registry:ui",
       "title": "Segmented",
