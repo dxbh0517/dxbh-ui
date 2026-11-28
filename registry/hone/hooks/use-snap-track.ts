@@ -165,8 +165,14 @@ export function useSnapTrack({ snaps, onIndex, onMove, paged = false, hysteresis
     if (!d || e.pointerId !== d.id) return;
     drag.current = null;
     if (!d.dragging || !spring.current) return;
-    const velocity = releaseVelocity(d.history, e.timeStamp);
     const { points, min, max } = bounds();
+    // Reduced motion: snap to the nearest point from where the finger left,
+    // with no momentum projection (matches POLISH + Apple reduced-motion).
+    if (prefersReducedMotion()) {
+      goTo(nearest(points, spring.current.value));
+      return;
+    }
+    const velocity = releaseVelocity(d.history, e.timeStamp);
     const resting = Math.max(min, Math.min(max, spring.current.value + project(velocity)));
     let i = nearest(points, resting);
     if (paged) i = Math.max(d.from - 1, Math.min(d.from + 1, i));
