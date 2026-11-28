@@ -1,0 +1,9 @@
+{
+  "name": "snap-rail",
+  "type": "registry:ui",
+  "title": "Snap Rail",
+  "description": "A horizontal rail you drag, flick, wheel or arrow through, settling on snap points with a spring and fading at its scroll edges.",
+  "dependencies": ["lucide-react"],
+  "registryDependencies": ["@hone/use-snap-track", "@hone/utils", "@hone/style"],
+  "files": [{ "path": "snap-rail.tsx", "type": "registry:ui" }]
+}
