@@ -1,5 +1,24 @@
-/** Where the registry is served. Set NEXT_PUBLIC_SITE_URL in production. */
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, "");
+/** Prefer an explicit public origin; on Vercel fall back to the deployment host. */
+function resolveSiteUrl(): string {
+  const strip = (value: string) => value.replace(/^https?:\/\//, "").replace(/\/$/, "");
+  const asHttps = (host: string) => `https://${strip(host)}`;
+
+  const explicit = process.env.NEXT_PUBLIC_SITE_URL?.trim();
+  if (explicit) return explicit.replace(/\/$/, "");
+
+  // Production custom domain / assigned production host (no protocol).
+  const production = process.env.VERCEL_PROJECT_PRODUCTION_URL?.trim();
+  if (process.env.VERCEL_ENV === "production" && production) return asHttps(production);
+
+  // Preview and other Vercel deploys.
+  const deployment = process.env.VERCEL_URL?.trim();
+  if (deployment) return asHttps(deployment);
+
+  return "http://localhost:3000";
+}
+
+/** Where the registry is served. Set NEXT_PUBLIC_SITE_URL in production when possible. */
+export const SITE_URL = resolveSiteUrl();
 export const REPO_URL = "https://github.com/dxbh0517/hone";
 export const NAMESPACE = "@hone";
 
