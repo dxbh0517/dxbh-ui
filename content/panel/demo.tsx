@@ -1,6 +1,6 @@
 "use client";
 
-import { Panel, PanelHeading, PanelSection } from "@/registry/hone/ui/panel/panel";
+import { Panel, PanelHeading, PanelSection } from "@/registry/dxbh-ui/ui/panel/panel";
 
 export default function PanelDemo() {
   return (

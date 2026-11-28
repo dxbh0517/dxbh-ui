@@ -1,6 +1,6 @@
 import { act, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { TrendChart } from "@/registry/hone/ui/trend-chart/trend-chart";
+import { TrendChart } from "@/registry/dxbh-ui/ui/trend-chart/trend-chart";
 
 const labels = ["Jan", "Feb", "Mar", "Apr"];
 const values = [10, 20, 15, 30];

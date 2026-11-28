@@ -1,6 +1,6 @@
 import { act, fireEvent, render, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { fitRect, MasonryLightbox, shouldDismiss, type MasonryLightboxItem } from "@/registry/hone/ui/masonry-lightbox/masonry-lightbox";
+import { fitRect, MasonryLightbox, shouldDismiss, type MasonryLightboxItem } from "@/registry/dxbh-ui/ui/masonry-lightbox/masonry-lightbox";
 
 const items: MasonryLightboxItem[] = [
   { src: "/a.jpg", thumb: "/a-s.jpg", alt: "A lake", width: 1200, height: 800, caption: "Lake" },

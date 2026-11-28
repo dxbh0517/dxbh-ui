@@ -1,9 +1,0 @@
-{
-  "name": "disclosure",
-  "type": "registry:ui",
-  "title": "Disclosure",
-  "description": "Native details with an interruptible height-and-opacity open and close, and exclusive groups through details name.",
-  "dependencies": ["lucide-react"],
-  "registryDependencies": ["@hone/utils", "@hone/style", "@hone/use-reduced-motion"],
-  "files": [{ "path": "disclosure.tsx", "type": "registry:ui" }]
-}

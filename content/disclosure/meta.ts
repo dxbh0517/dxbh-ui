@@ -12,8 +12,8 @@ export const meta = defineMeta({
   ],
   polishNotes: [
     "Native details and summary keep semantics, find-in-page and the no-JS fallback.",
-    "Open and close both interpolate height with opacity, the one place hone animates height. Clicking mid-flight reverses from the current height.",
-    "Exits run about 20% faster than enters (220ms in, 180ms out) on the hone ease-out curve.",
+    "Open and close both interpolate height with opacity, the one place dxbh-ui animates height. Clicking mid-flight reverses from the current height.",
+    "Exits run about 20% faster than enters (220ms in, 180ms out) on the dxbh-ui ease-out curve.",
     "Exclusive groups use details name; the closing sibling drops the name while it animates so the browser doesn't snap it shut.",
     "Keyboard toggles (Enter, Space) are instant: keyboard actions never animate.",
     "The chevron rotates with ease-out as soon as the state flips, not when the close finishes.",

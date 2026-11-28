@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { NotificationBell, type Notification } from "@/registry/hone/ui/notification-bell/notification-bell";
+import { NotificationBell, type Notification } from "@/registry/dxbh-ui/ui/notification-bell/notification-bell";
 
 const initial: Notification[] = [
   { id: "1", title: "Review requested", body: "A draft is waiting for your comments.", href: "#review", time: "2m" },

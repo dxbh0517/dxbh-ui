@@ -1,6 +1,6 @@
 "use client";
 
-import { Delta } from "@/registry/hone/ui/delta/delta";
+import { Delta } from "@/registry/dxbh-ui/ui/delta/delta";
 
 export default function DeltaDemo() {
   return (

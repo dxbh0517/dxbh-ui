@@ -1,7 +1,7 @@
 import { act, fireEvent, render, screen } from "@testing-library/react";
 import { renderToString } from "react-dom/server";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { Disclosure, DisclosureGroup } from "@/registry/hone/ui/disclosure/disclosure";
+import { Disclosure, DisclosureGroup } from "@/registry/dxbh-ui/ui/disclosure/disclosure";
 
 beforeEach(() => {
   vi.useFakeTimers();

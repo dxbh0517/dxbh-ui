@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { TierSlider, type Tier } from "@/registry/hone/ui/tier-slider/tier-slider";
+import { TierSlider, type Tier } from "@/registry/dxbh-ui/ui/tier-slider/tier-slider";
 
 const tiers: Tier[] = [
   { value: 5, price: 12, caption: "per month" },

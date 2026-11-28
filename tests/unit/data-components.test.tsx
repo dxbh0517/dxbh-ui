@@ -1,10 +1,10 @@
 import { render, screen, within } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
-import { Sparkline } from "@/registry/hone/ui/sparkline/sparkline";
-import { Delta } from "@/registry/hone/ui/delta/delta";
-import { Meter } from "@/registry/hone/ui/meter/meter";
-import { Stat, StatStrip } from "@/registry/hone/ui/stat/stat";
-import { Panel, PanelHeading, PanelSection } from "@/registry/hone/ui/panel/panel";
+import { Sparkline } from "@/registry/dxbh-ui/ui/sparkline/sparkline";
+import { Delta } from "@/registry/dxbh-ui/ui/delta/delta";
+import { Meter } from "@/registry/dxbh-ui/ui/meter/meter";
+import { Stat, StatStrip } from "@/registry/dxbh-ui/ui/stat/stat";
+import { Panel, PanelHeading, PanelSection } from "@/registry/dxbh-ui/ui/panel/panel";
 
 describe("Sparkline", () => {
   it("renders nothing without finite data", () => {

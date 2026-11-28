@@ -1,5 +1,5 @@
 // Guards the polish bar and the install contract for everything under
-// registry/hone. Fails with a list of problems; fix them, don't silence them.
+// registry/dxbh-ui. Fails with a list of problems; fix them, don't silence them.
 
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
@@ -53,7 +53,7 @@ const rules: Rule[] = [
   { pattern: /transition-all\b|transition:\s*all\b|transition-property:\s*all\b/, message: "name the properties; never transition all", css: true },
   { pattern: /(^|[\s"'`:])ease-in(?![-\w])/, message: "ease-in feels sluggish; use ease-out (enter/exit) or ease-in-out (move)", css: true },
   { pattern: /cubic-bezier\(\s*0?\.42\s*,\s*0\s*,\s*1\s*,\s*1\s*\)/, message: "that curve is ease-in; use --ease-out", css: true },
-  { pattern: /@(radix-ui|base-ui)\//, message: "no Radix/Base UI in hone items" },
+  { pattern: /@(radix-ui|base-ui)\//, message: "no Radix/Base UI in dxbh-ui items" },
 ];
 
 const stripComments = (src: string) =>
@@ -72,7 +72,7 @@ for (const file of sourceFiles) {
 }
 
 // 4. Imports resolve after install: npm deps are declared, registry imports
-//    use the @/registry/hone alias (shadcn rewrites it) and map to a declared
+//    use the @/registry/dxbh-ui alias (shadcn rewrites it) and map to a declared
 //    registryDependency, and relative imports stay inside the item.
 const builtins = new Set(["react", "react-dom", "react/jsx-runtime"]);
 const pkgName = (spec: string) => (spec.startsWith("@") ? spec.split("/").slice(0, 2).join("/") : spec.split("/")[0]);
@@ -109,17 +109,17 @@ for (const { fragment, item } of loaded) {
   }
 }
 
-// 5. The style item and hone.css define the same variables.
+// 5. The style item and dxbh-ui.css define the same variables.
 const style = byName.get("style");
-const cssPath = path.join(ROOT, REGISTRY_DIR, "style/hone.css");
+const cssPath = path.join(ROOT, REGISTRY_DIR, "style/dxbh-ui.css");
 if (style && existsSync(cssPath)) {
   const css = readFileSync(cssPath, "utf8");
   const inCss = new Set([...css.matchAll(/^\s*--([\w-]+)\s*:/gm)].map((m) => m[1]));
   const inJson = new Set(Object.values(style.item.cssVars ?? {}).flatMap((group) => Object.keys(group)));
   // Colour aliases Tailwind needs in the docs app; shadcn adds these itself.
   for (const alias of ["color-positive", "color-negative"]) inCss.delete(alias);
-  for (const v of inCss) if (!inJson.has(v)) fail(style.fragment, `--${v} is in hone.css but not in cssVars`);
-  for (const v of inJson) if (!inCss.has(v)) fail(style.fragment, `--${v} is in cssVars but not in hone.css`);
+  for (const v of inCss) if (!inJson.has(v)) fail(style.fragment, `--${v} is in dxbh-ui.css but not in cssVars`);
+  for (const v of inJson) if (!inCss.has(v)) fail(style.fragment, `--${v} is in cssVars but not in dxbh-ui.css`);
 }
 
 // 6. Every component has docs content, and vice versa.

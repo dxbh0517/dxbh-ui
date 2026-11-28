@@ -15,7 +15,7 @@ export const meta = defineMeta({
     "Brand blobs, brand shadows, the sticker and the live badge are gone. Overlays go in as children.",
     "Entrance animates transform only, never opacity, so a rail holding the LCP image doesn't delay it.",
     "Static tilt and offset use the individual rotate and translate properties; the entrance owns transform, so they never fight.",
-    "Hover transitions only scale and rotate with the popover duration and hone ease-out. Tailwind's hover: keeps it off touch screens.",
+    "Hover transitions only scale and rotate with the popover duration and dxbh-ui ease-out. Tailwind's hover: keeps it off touch screens.",
     "The infinite float loop was removed: a hero seen on every visit shouldn't bob forever.",
     "Card width defaults to min(15rem, 22vw) so five cards fit at 390px with no horizontal scroll.",
     "Reduced motion: no entrance, instant hover.",

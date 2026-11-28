@@ -1,6 +1,6 @@
 "use client";
 
-import { TrendChart } from "@/registry/hone/ui/trend-chart/trend-chart";
+import { TrendChart } from "@/registry/dxbh-ui/ui/trend-chart/trend-chart";
 
 const labels = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const revenue = [42, 45, 44, 51, 49, 56, 61, 59, 66, 71, 69, 78].map((v) => v * 1000);

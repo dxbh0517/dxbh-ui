@@ -8,7 +8,7 @@ export const meta = defineMeta({
   tier: 2,
   sources: [{ repo: "Apricot", path: "src/components/GalleryMasonry.tsx", sha: "ec7cef65a740ce0b943154be59e87b2a491ff51e" }],
   polishNotes: [
-    "Brand colours, logos and the hover lift removed; the grid and the lightbox use the shadcn palette and hone tokens only.",
+    "Brand colours, logos and the hover lift removed; the grid and the lightbox use the shadcn palette and dxbh-ui tokens only.",
     "FLIP open: the photo starts exactly over its tile (measured before first paint) and springs to its open rect. Close re-measures the tile and returns along the same path, about 15% quicker.",
     "The tile hides while its photo is lifted out, so there is only ever one copy on screen.",
     "Swipe down to dismiss: 1:1 tracking after a 10px hysteresis, rubber-band upwards, the backdrop fades and the photo shrinks with the pull.",

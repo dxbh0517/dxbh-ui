@@ -1,6 +1,6 @@
 import { act, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { CopyButton } from "@/registry/hone/ui/copy-button/copy-button";
+import { CopyButton } from "@/registry/dxbh-ui/ui/copy-button/copy-button";
 
 const writeText = vi.fn<(text: string) => Promise<void>>();
 

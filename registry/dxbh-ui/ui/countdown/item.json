@@ -1,0 +1,9 @@
+{
+  "name": "countdown",
+  "type": "registry:ui",
+  "title": "Countdown",
+  "description": "A deadline chip on a shared clock: UTC on the server, time left after hydration, tabular numbers and no per-tick animation.",
+  "dependencies": ["lucide-react"],
+  "registryDependencies": ["@dxbh-ui/utils", "@dxbh-ui/style", "@dxbh-ui/use-now", "@dxbh-ui/local-time"],
+  "files": [{ "path": "countdown.tsx", "type": "registry:ui" }]
+}

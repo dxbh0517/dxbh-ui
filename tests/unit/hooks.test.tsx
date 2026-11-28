@@ -1,10 +1,10 @@
 import { act, render, renderHook, screen } from "@testing-library/react";
 import { renderToString } from "react-dom/server";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { onWindowEvents, useClientValue } from "@/registry/hone/hooks/use-client-value";
-import { useNow } from "@/registry/hone/hooks/use-now";
-import { prefersReducedMotion, useReducedMotion } from "@/registry/hone/hooks/use-reduced-motion";
-import { releaseVelocity } from "@/registry/hone/hooks/use-snap-track";
+import { onWindowEvents, useClientValue } from "@/registry/dxbh-ui/hooks/use-client-value";
+import { useNow } from "@/registry/dxbh-ui/hooks/use-now";
+import { prefersReducedMotion, useReducedMotion } from "@/registry/dxbh-ui/hooks/use-reduced-motion";
+import { releaseVelocity } from "@/registry/dxbh-ui/hooks/use-snap-track";
 
 function mockMatchMedia(matches: boolean) {
   const listeners = new Set<() => void>();

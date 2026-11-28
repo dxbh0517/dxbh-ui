@@ -1,0 +1,9 @@
+{
+  "name": "scroll-choreo",
+  "type": "registry:ui",
+  "title": "Scroll Choreo",
+  "description": "GSAP ScrollTrigger choreography for a whole section: staggered rises, clip-path media reveals, parallax and hairline draws, opted into with data attributes. The heavy alternative to Reveal; pulls in gsap.",
+  "dependencies": ["gsap"],
+  "registryDependencies": ["@dxbh-ui/utils", "@dxbh-ui/style", "@dxbh-ui/use-reduced-motion"],
+  "files": [{ "path": "scroll-choreo.tsx", "type": "registry:ui" }]
+}

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { RatingDisplay, StarRating } from "@/registry/hone/ui/star-rating/star-rating";
+import { RatingDisplay, StarRating } from "@/registry/dxbh-ui/ui/star-rating/star-rating";
 
 export default function StarRatingDemo() {
   const [rating, setRating] = useState<number | null>(3.5);

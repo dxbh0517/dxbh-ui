@@ -1,6 +1,6 @@
 "use client";
 
-import { Disclosure, DisclosureGroup } from "@/registry/hone/ui/disclosure/disclosure";
+import { Disclosure, DisclosureGroup } from "@/registry/dxbh-ui/ui/disclosure/disclosure";
 
 const faqs = [
   {

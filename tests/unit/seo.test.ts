@@ -87,9 +87,9 @@ describe("discovery routes", () => {
 
   it("llms.txt links every component with an absolute URL", () => {
     const txt = buildLlmsTxt(metas);
-    expect(txt.startsWith("# hone\n")).toBe(true);
+    expect(txt.startsWith("# dxbh-ui\n")).toBe(true);
     for (const m of metas) expect(txt).toContain(`(${absoluteUrl(`/docs/${m.slug}`)})`);
-    expect(txt).toContain("npx shadcn@latest add @hone/copy-button");
+    expect(txt).toContain("npx shadcn@latest add @dxbh-ui/copy-button");
   });
 
   it("llms-full.txt carries install commands and polish notes", () => {

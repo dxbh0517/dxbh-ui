@@ -1,6 +1,6 @@
 import { fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
-import { TierSlider, tierIndexFor, type Tier } from "@/registry/hone/ui/tier-slider/tier-slider";
+import { TierSlider, tierIndexFor, type Tier } from "@/registry/dxbh-ui/ui/tier-slider/tier-slider";
 
 const tiers: Tier[] = [
   { value: 5, price: 12 },

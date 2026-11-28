@@ -17,5 +17,5 @@ export default async function PolishPage() {
   const markdown = await readFile(path.join(process.cwd(), "docs/POLISH.md"), "utf8");
   // Our own checked-in Markdown, rendered at build time.
   const html = await marked.parse(markdown, { gfm: true });
-  return <article className="prose-hone max-w-3xl" dangerouslySetInnerHTML={{ __html: html }} />;
+  return <article className="prose-dxbh-ui max-w-3xl" dangerouslySetInnerHTML={{ __html: html }} />;
 }

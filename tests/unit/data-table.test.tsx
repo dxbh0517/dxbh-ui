@@ -10,7 +10,7 @@ import {
   DataTh,
   sortRows,
   useDataSort,
-} from "@/registry/hone/ui/data-table/data-table";
+} from "@/registry/dxbh-ui/ui/data-table/data-table";
 
 type Row = { name: string; views: number | null };
 const data: Row[] = [

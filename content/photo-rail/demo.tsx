@@ -1,6 +1,6 @@
 "use client";
 
-import { PhotoRail } from "@/registry/hone/ui/photo-rail/photo-rail";
+import { PhotoRail } from "@/registry/dxbh-ui/ui/photo-rail/photo-rail";
 import { placeholder } from "./placeholder";
 
 const photos = Array.from({ length: 5 }, (_, i) => ({

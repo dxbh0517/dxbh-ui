@@ -1,0 +1,9 @@
+{
+  "name": "reveal",
+  "type": "registry:ui",
+  "title": "Reveal",
+  "description": "Scroll reveal with a 12px rise and fade on a CSS view timeline, an IntersectionObserver fallback, staggered groups, and no motion at all under reduced motion.",
+  "dependencies": [],
+  "registryDependencies": ["@dxbh-ui/utils", "@dxbh-ui/style", "@dxbh-ui/use-reduced-motion"],
+  "files": [{ "path": "reveal.tsx", "type": "registry:ui" }]
+}

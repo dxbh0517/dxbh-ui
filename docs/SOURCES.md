@@ -2,48 +2,49 @@
 
 # Sources
 
-Where each hone item was extracted from. Every item was rewritten to the hone polish bar
-([POLISH.md](./POLISH.md)) and stripped of product data and brand tokens.
+Where each **dxbh-ui** item was extracted from. Every item was rewritten to the polish bar
+([POLISH.md](./POLISH.md)) and stripped of product data and brand tokens. Live catalog:
+[ui.dxbh.dev](https://ui.dxbh.dev).
 
 | Item | Kind | Repo | Path | Commit |
 | --- | --- | --- | --- | --- |
-| `@hone/style` | style | (original) | | |
-| `@hone/chart-format` | lib | Vesrelle | `lib/charts/format.ts` | `4619651` |
-| `@hone/chart-geometry` | lib | Vesrelle | `lib/charts/geometry.ts` | `4619651` |
-| `@hone/spring` | lib | Kanshelf | `web/src/components/home/use-snap-track.ts` | `e889ab6` |
-| `@hone/utils` | lib | (original) | | |
-| `@hone/use-client-value` | hook | anidub | `apps/web/src/hooks/use-client-value.ts` | `a950c62` |
-| `@hone/use-now` | hook | koryaku | `src/components/challenge/use-now.ts` | `92a2356` |
-| `@hone/use-now` | hook | anidub | `apps/web/src/hooks/use-client-value.ts` | `a950c62` |
-| `@hone/use-reduced-motion` | hook | (original) | | |
-| `@hone/use-snap-track` | hook | Kanshelf | `web/src/components/home/use-snap-track.ts` | `e889ab6` |
-| `@hone/command-palette` | ui | portfolio | `src/components/CommandPalette.tsx` | `466696b` |
-| `@hone/command-palette` | ui | anidub | `apps/web/src/components/spotlight-search.tsx` | `a950c62` |
-| `@hone/command-palette` | ui | Vesrelle | `components/layout/command-palette.tsx` | `4619651` |
-| `@hone/copy-button` | ui | anidub | `apps/web/src/components/ui/copy-button.tsx` | `a950c62` |
-| `@hone/countdown` | ui | koryaku | `src/components/challenge/countdown.tsx` | `92a2356` |
-| `@hone/data-table` | ui | Vesrelle | `components/data/data-table.tsx` | `4619651` |
-| `@hone/delta` | ui | Vesrelle | `components/data/delta.tsx` | `4619651` |
-| `@hone/disclosure` | ui | moments-website | `components/marketing/faq-disclosure.tsx` | `f1d46a9` |
-| `@hone/disclosure` | ui | Apricot | `src/components/AboutAccordion.tsx` | `ec7cef6` |
-| `@hone/local-time` | ui | anidub | `apps/web/src/components/local-time.tsx` | `a950c62` |
-| `@hone/masonry-lightbox` | ui | Apricot | `src/components/GalleryMasonry.tsx` | `ec7cef6` |
-| `@hone/meter` | ui | Vesrelle | `components/data/meter.tsx` | `4619651` |
-| `@hone/notification-bell` | ui | Vesrelle | `components/layout/notification-bell.tsx` | `4619651` |
-| `@hone/og-image` | ui | hone | `registry/hone/ui/og-image` | `2c3f704` |
-| `@hone/page-states` | ui | Kanshelf | `web/src/components/kanshelf/page-states.tsx` | `e889ab6` |
-| `@hone/page-states` | ui | Kanshelf | `web/src/components/ui/skeleton.tsx` | `e889ab6` |
-| `@hone/panel` | ui | Vesrelle | `components/data/panel.tsx` | `4619651` |
-| `@hone/parallax-gallery` | ui | moments-website | `components/marketing/gallery-parallax-section.tsx` | `f1d46a9` |
-| `@hone/photo-rail` | ui | moments-website | `components/marketing/hero-photo-rail.tsx` | `f1d46a9` |
-| `@hone/reveal` | ui | moments-website | `components/marketing/scroll-reveal.tsx` | `f1d46a9` |
-| `@hone/reveal` | ui | aurora | `components/main/reveal.tsx` | `b587f66` |
-| `@hone/reveal` | ui | auptera-nuxt | `src/components/RevealGrid.tsx` | `eebdbfe` |
-| `@hone/scroll-choreo` | ui | anchor | `src/components/motion/PageMotion.tsx` | `aec8105` |
-| `@hone/segmented` | ui | Kanshelf | `web/src/components/kanshelf/segmented.tsx` | `e889ab6` |
-| `@hone/snap-rail` | ui | Kanshelf | `web/src/components/home/shelf-rail.tsx` | `e889ab6` |
-| `@hone/sparkline` | ui | Vesrelle | `components/data/sparkline.tsx` | `4619651` |
-| `@hone/star-rating` | ui | Kanshelf | `web/src/components/kanshelf/star-rating.tsx` | `e889ab6` |
-| `@hone/stat` | ui | Vesrelle | `components/data/stat.tsx` | `4619651` |
-| `@hone/tier-slider` | ui | moments-website | `components/billing/seating-pricing-slider.tsx` | `f1d46a9` |
-| `@hone/trend-chart` | ui | Vesrelle | `components/data/trend-chart.tsx` | `4619651` |
+| `@dxbh-ui/style` | style | (original) | | |
+| `@dxbh-ui/chart-format` | lib | Vesrelle | `lib/charts/format.ts` | `4619651` |
+| `@dxbh-ui/chart-geometry` | lib | Vesrelle | `lib/charts/geometry.ts` | `4619651` |
+| `@dxbh-ui/spring` | lib | Kanshelf | `web/src/components/home/use-snap-track.ts` | `e889ab6` |
+| `@dxbh-ui/utils` | lib | (original) | | |
+| `@dxbh-ui/use-client-value` | hook | anidub | `apps/web/src/hooks/use-client-value.ts` | `a950c62` |
+| `@dxbh-ui/use-now` | hook | koryaku | `src/components/challenge/use-now.ts` | `92a2356` |
+| `@dxbh-ui/use-now` | hook | anidub | `apps/web/src/hooks/use-client-value.ts` | `a950c62` |
+| `@dxbh-ui/use-reduced-motion` | hook | (original) | | |
+| `@dxbh-ui/use-snap-track` | hook | Kanshelf | `web/src/components/home/use-snap-track.ts` | `e889ab6` |
+| `@dxbh-ui/command-palette` | ui | portfolio | `src/components/CommandPalette.tsx` | `466696b` |
+| `@dxbh-ui/command-palette` | ui | anidub | `apps/web/src/components/spotlight-search.tsx` | `a950c62` |
+| `@dxbh-ui/command-palette` | ui | Vesrelle | `components/layout/command-palette.tsx` | `4619651` |
+| `@dxbh-ui/copy-button` | ui | anidub | `apps/web/src/components/ui/copy-button.tsx` | `a950c62` |
+| `@dxbh-ui/countdown` | ui | koryaku | `src/components/challenge/countdown.tsx` | `92a2356` |
+| `@dxbh-ui/data-table` | ui | Vesrelle | `components/data/data-table.tsx` | `4619651` |
+| `@dxbh-ui/delta` | ui | Vesrelle | `components/data/delta.tsx` | `4619651` |
+| `@dxbh-ui/disclosure` | ui | moments-website | `components/marketing/faq-disclosure.tsx` | `f1d46a9` |
+| `@dxbh-ui/disclosure` | ui | Apricot | `src/components/AboutAccordion.tsx` | `ec7cef6` |
+| `@dxbh-ui/local-time` | ui | anidub | `apps/web/src/components/local-time.tsx` | `a950c62` |
+| `@dxbh-ui/masonry-lightbox` | ui | Apricot | `src/components/GalleryMasonry.tsx` | `ec7cef6` |
+| `@dxbh-ui/meter` | ui | Vesrelle | `components/data/meter.tsx` | `4619651` |
+| `@dxbh-ui/notification-bell` | ui | Vesrelle | `components/layout/notification-bell.tsx` | `4619651` |
+| `@dxbh-ui/og-image` | ui | dxbh-ui | `registry/dxbh-ui/ui/og-image` | `2c3f704` |
+| `@dxbh-ui/page-states` | ui | Kanshelf | `web/src/components/kanshelf/page-states.tsx` | `e889ab6` |
+| `@dxbh-ui/page-states` | ui | Kanshelf | `web/src/components/ui/skeleton.tsx` | `e889ab6` |
+| `@dxbh-ui/panel` | ui | Vesrelle | `components/data/panel.tsx` | `4619651` |
+| `@dxbh-ui/parallax-gallery` | ui | moments-website | `components/marketing/gallery-parallax-section.tsx` | `f1d46a9` |
+| `@dxbh-ui/photo-rail` | ui | moments-website | `components/marketing/hero-photo-rail.tsx` | `f1d46a9` |
+| `@dxbh-ui/reveal` | ui | moments-website | `components/marketing/scroll-reveal.tsx` | `f1d46a9` |
+| `@dxbh-ui/reveal` | ui | aurora | `components/main/reveal.tsx` | `b587f66` |
+| `@dxbh-ui/reveal` | ui | auptera-nuxt | `src/components/RevealGrid.tsx` | `eebdbfe` |
+| `@dxbh-ui/scroll-choreo` | ui | anchor | `src/components/motion/PageMotion.tsx` | `aec8105` |
+| `@dxbh-ui/segmented` | ui | Kanshelf | `web/src/components/kanshelf/segmented.tsx` | `e889ab6` |
+| `@dxbh-ui/snap-rail` | ui | Kanshelf | `web/src/components/home/shelf-rail.tsx` | `e889ab6` |
+| `@dxbh-ui/sparkline` | ui | Vesrelle | `components/data/sparkline.tsx` | `4619651` |
+| `@dxbh-ui/star-rating` | ui | Kanshelf | `web/src/components/kanshelf/star-rating.tsx` | `e889ab6` |
+| `@dxbh-ui/stat` | ui | Vesrelle | `components/data/stat.tsx` | `4619651` |
+| `@dxbh-ui/tier-slider` | ui | moments-website | `components/billing/seating-pricing-slider.tsx` | `f1d46a9` |
+| `@dxbh-ui/trend-chart` | ui | Vesrelle | `components/data/trend-chart.tsx` | `4619651` |

@@ -1,9 +1,0 @@
-{
-  "name": "panel",
-  "type": "registry:ui",
-  "title": "Panel",
-  "description": "A report card whose sections split on hairlines instead of nesting cards, with a shared title-and-meta heading.",
-  "dependencies": [],
-  "registryDependencies": ["@hone/utils"],
-  "files": [{ "path": "panel.tsx", "type": "registry:ui" }]
-}

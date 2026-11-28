@@ -6,7 +6,7 @@ export function SiteHeader() {
     <header className="material-regular sticky top-0 z-40">
       <div className="mx-auto flex h-12 w-full max-w-5xl items-center gap-6 px-4 text-sm sm:px-6">
         <Link href="/" className="font-semibold tracking-tight">
-          hone
+          dxbh-ui
         </Link>
         <nav className="flex items-center gap-4 text-muted-foreground">
           <Link href="/" className="hover:text-foreground">

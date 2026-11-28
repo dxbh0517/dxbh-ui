@@ -2,7 +2,7 @@
 
 import { useEffect, type RefObject } from "react";
 import { RotateCcw } from "lucide-react";
-import { cn } from "@/registry/hone/lib/utils";
+import { cn } from "@/registry/dxbh-ui/lib/utils";
 
 export const SLOW_MO_RATE = 0.1;
 
@@ -18,7 +18,7 @@ type Props = {
 /**
  * Review tools for a demo: slow motion (every CSS/WAAPI animation inside the
  * preview runs at 0.1×), a reduced-motion switch (sets data-reduce-motion on
- * <html>, which hone's useReducedMotion and the docs' motion variants honour),
+ * <html>, which dxbh-ui's useReducedMotion and the docs' motion variants honour),
  * and replay (remounts the demo). JS springs are not slowed.
  */
 export function MotionControls({ target, slowMo, onSlowMoChange, reduceMotion, onReduceMotionChange, onReplay }: Props) {

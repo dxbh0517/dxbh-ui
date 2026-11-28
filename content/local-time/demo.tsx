@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { LocalTime, RelativeTime } from "@/registry/hone/ui/local-time/local-time";
+import { LocalTime, RelativeTime } from "@/registry/dxbh-ui/ui/local-time/local-time";
 
 export default function LocalTimeDemo() {
   // Fixed per mount so the demo shows a stable event a few hours out.

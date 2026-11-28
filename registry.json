@@ -1,12 +1,12 @@
 {
   "$schema": "https://ui.shadcn.com/schema/registry.json",
-  "name": "hone",
-  "homepage": "https://github.com/dxbh0517/hone",
+  "name": "dxbh-ui",
+  "homepage": "https://github.com/dxbh0517/dxbh-ui",
   "items": [
     {
       "name": "style",
       "type": "registry:style",
-      "title": "hone tokens",
+      "title": "dxbh-ui tokens",
       "description": "Easing curves, durations, positive/negative colours, translucent materials and a reduced-motion base. Neutral palette only.",
       "dependencies": [],
       "registryDependencies": [],
@@ -72,7 +72,7 @@
       "registryDependencies": [],
       "files": [
         {
-          "path": "registry/hone/lib/chart-format.ts",
+          "path": "registry/dxbh-ui/lib/chart-format.ts",
           "type": "registry:lib"
         }
       ]
@@ -86,7 +86,7 @@
       "registryDependencies": [],
       "files": [
         {
-          "path": "registry/hone/lib/chart-geometry.ts",
+          "path": "registry/dxbh-ui/lib/chart-geometry.ts",
           "type": "registry:lib"
         }
       ]
@@ -100,7 +100,7 @@
       "registryDependencies": [],
       "files": [
         {
-          "path": "registry/hone/lib/spring.ts",
+          "path": "registry/dxbh-ui/lib/spring.ts",
           "type": "registry:lib"
         }
       ]
@@ -117,7 +117,7 @@
       "registryDependencies": [],
       "files": [
         {
-          "path": "registry/hone/lib/utils.ts",
+          "path": "registry/dxbh-ui/lib/utils.ts",
           "type": "registry:lib"
         }
       ]
@@ -131,7 +131,7 @@
       "registryDependencies": [],
       "files": [
         {
-          "path": "registry/hone/hooks/use-client-value.ts",
+          "path": "registry/dxbh-ui/hooks/use-client-value.ts",
           "type": "registry:hook"
         }
       ]
@@ -145,7 +145,7 @@
       "registryDependencies": [],
       "files": [
         {
-          "path": "registry/hone/hooks/use-now.ts",
+          "path": "registry/dxbh-ui/hooks/use-now.ts",
           "type": "registry:hook"
         }
       ]
@@ -159,7 +159,7 @@
       "registryDependencies": [],
       "files": [
         {
-          "path": "registry/hone/hooks/use-reduced-motion.ts",
+          "path": "registry/dxbh-ui/hooks/use-reduced-motion.ts",
           "type": "registry:hook"
         }
       ]
@@ -171,12 +171,12 @@
       "description": "Drag, flick and wheel a horizontal track onto snap points with velocity handoff, projection and rubber-banding.",
       "dependencies": [],
       "registryDependencies": [
-        "@hone/spring",
-        "@hone/use-reduced-motion"
+        "@dxbh-ui/spring",
+        "@dxbh-ui/use-reduced-motion"
       ],
       "files": [
         {
-          "path": "registry/hone/hooks/use-snap-track.ts",
+          "path": "registry/dxbh-ui/hooks/use-snap-track.ts",
           "type": "registry:hook"
         }
       ]
@@ -190,12 +190,12 @@
         "lucide-react"
       ],
       "registryDependencies": [
-        "@hone/utils",
-        "@hone/style"
+        "@dxbh-ui/utils",
+        "@dxbh-ui/style"
       ],
       "files": [
         {
-          "path": "registry/hone/ui/command-palette/command-palette.tsx",
+          "path": "registry/dxbh-ui/ui/command-palette/command-palette.tsx",
           "type": "registry:ui"
         }
       ]
@@ -209,12 +209,12 @@
         "lucide-react"
       ],
       "registryDependencies": [
-        "@hone/utils",
-        "@hone/style"
+        "@dxbh-ui/utils",
+        "@dxbh-ui/style"
       ],
       "files": [
         {
-          "path": "registry/hone/ui/copy-button/copy-button.tsx",
+          "path": "registry/dxbh-ui/ui/copy-button/copy-button.tsx",
           "type": "registry:ui"
         }
       ]
@@ -228,14 +228,14 @@
         "lucide-react"
       ],
       "registryDependencies": [
-        "@hone/utils",
-        "@hone/style",
-        "@hone/use-now",
-        "@hone/local-time"
+        "@dxbh-ui/utils",
+        "@dxbh-ui/style",
+        "@dxbh-ui/use-now",
+        "@dxbh-ui/local-time"
       ],
       "files": [
         {
-          "path": "registry/hone/ui/countdown/countdown.tsx",
+          "path": "registry/dxbh-ui/ui/countdown/countdown.tsx",
           "type": "registry:ui"
         }
       ]
@@ -249,12 +249,12 @@
         "lucide-react"
       ],
       "registryDependencies": [
-        "@hone/utils",
-        "@hone/style"
+        "@dxbh-ui/utils",
+        "@dxbh-ui/style"
       ],
       "files": [
         {
-          "path": "registry/hone/ui/data-table/data-table.tsx",
+          "path": "registry/dxbh-ui/ui/data-table/data-table.tsx",
           "type": "registry:ui"
         }
       ]
@@ -268,12 +268,12 @@
         "lucide-react"
       ],
       "registryDependencies": [
-        "@hone/utils",
-        "@hone/style"
+        "@dxbh-ui/utils",
+        "@dxbh-ui/style"
       ],
       "files": [
         {
-          "path": "registry/hone/ui/delta/delta.tsx",
+          "path": "registry/dxbh-ui/ui/delta/delta.tsx",
           "type": "registry:ui"
         }
       ]
@@ -287,13 +287,13 @@
         "lucide-react"
       ],
       "registryDependencies": [
-        "@hone/utils",
-        "@hone/style",
-        "@hone/use-reduced-motion"
+        "@dxbh-ui/utils",
+        "@dxbh-ui/style",
+        "@dxbh-ui/use-reduced-motion"
       ],
       "files": [
         {
-          "path": "registry/hone/ui/disclosure/disclosure.tsx",
+          "path": "registry/dxbh-ui/ui/disclosure/disclosure.tsx",
           "type": "registry:ui"
         }
       ]
@@ -305,13 +305,13 @@
       "description": "Timestamps in the viewer's time zone, and relative times, with a stable UTC server render inside time dateTime.",
       "dependencies": [],
       "registryDependencies": [
-        "@hone/utils",
-        "@hone/use-client-value",
-        "@hone/use-now"
+        "@dxbh-ui/utils",
+        "@dxbh-ui/use-client-value",
+        "@dxbh-ui/use-now"
       ],
       "files": [
         {
-          "path": "registry/hone/ui/local-time/local-time.tsx",
+          "path": "registry/dxbh-ui/ui/local-time/local-time.tsx",
           "type": "registry:ui"
         }
       ]
@@ -325,15 +325,15 @@
         "lucide-react"
       ],
       "registryDependencies": [
-        "@hone/spring",
-        "@hone/use-snap-track",
-        "@hone/use-reduced-motion",
-        "@hone/utils",
-        "@hone/style"
+        "@dxbh-ui/spring",
+        "@dxbh-ui/use-snap-track",
+        "@dxbh-ui/use-reduced-motion",
+        "@dxbh-ui/utils",
+        "@dxbh-ui/style"
       ],
       "files": [
         {
-          "path": "registry/hone/ui/masonry-lightbox/masonry-lightbox.tsx",
+          "path": "registry/dxbh-ui/ui/masonry-lightbox/masonry-lightbox.tsx",
           "type": "registry:ui"
         }
       ]
@@ -345,13 +345,13 @@
       "description": "A hairline share-of-a-whole bar with an expected-position tick. The fill scales from the left on the compositor, never animates width.",
       "dependencies": [],
       "registryDependencies": [
-        "@hone/utils",
-        "@hone/chart-geometry",
-        "@hone/style"
+        "@dxbh-ui/utils",
+        "@dxbh-ui/chart-geometry",
+        "@dxbh-ui/style"
       ],
       "files": [
         {
-          "path": "registry/hone/ui/meter/meter.tsx",
+          "path": "registry/dxbh-ui/ui/meter/meter.tsx",
           "type": "registry:ui"
         }
       ]
@@ -365,12 +365,12 @@
         "lucide-react"
       ],
       "registryDependencies": [
-        "@hone/utils",
-        "@hone/style"
+        "@dxbh-ui/utils",
+        "@dxbh-ui/style"
       ],
       "files": [
         {
-          "path": "registry/hone/ui/notification-bell/notification-bell.tsx",
+          "path": "registry/dxbh-ui/ui/notification-bell/notification-bell.tsx",
           "type": "registry:ui"
         }
       ]
@@ -386,19 +386,19 @@
       "registryDependencies": [],
       "files": [
         {
-          "path": "registry/hone/ui/og-image/og-image.tsx",
+          "path": "registry/dxbh-ui/ui/og-image/og-image.tsx",
           "type": "registry:ui"
         },
         {
-          "path": "registry/hone/ui/og-image/og-primitives.tsx",
+          "path": "registry/dxbh-ui/ui/og-image/og-primitives.tsx",
           "type": "registry:ui"
         },
         {
-          "path": "registry/hone/ui/og-image/og-recipes.tsx",
+          "path": "registry/dxbh-ui/ui/og-image/og-recipes.tsx",
           "type": "registry:ui"
         },
         {
-          "path": "registry/hone/ui/og-image/og-tokens.ts",
+          "path": "registry/dxbh-ui/ui/og-image/og-tokens.ts",
           "type": "registry:ui"
         }
       ]
@@ -412,13 +412,13 @@
         "lucide-react"
       ],
       "registryDependencies": [
-        "@hone/utils",
-        "@hone/style",
-        "@hone/use-reduced-motion"
+        "@dxbh-ui/utils",
+        "@dxbh-ui/style",
+        "@dxbh-ui/use-reduced-motion"
       ],
       "files": [
         {
-          "path": "registry/hone/ui/page-states/page-states.tsx",
+          "path": "registry/dxbh-ui/ui/page-states/page-states.tsx",
           "type": "registry:ui"
         }
       ]
@@ -430,11 +430,11 @@
       "description": "A report card whose sections split on hairlines instead of nesting cards, with a shared title-and-meta heading.",
       "dependencies": [],
       "registryDependencies": [
-        "@hone/utils"
+        "@dxbh-ui/utils"
       ],
       "files": [
         {
-          "path": "registry/hone/ui/panel/panel.tsx",
+          "path": "registry/dxbh-ui/ui/panel/panel.tsx",
           "type": "registry:ui"
         }
       ]
@@ -446,12 +446,12 @@
       "description": "Photo columns that drift at different speeds on a CSS view timeline. No JS, static under reduced motion, bring your own image component.",
       "dependencies": [],
       "registryDependencies": [
-        "@hone/utils",
-        "@hone/style"
+        "@dxbh-ui/utils",
+        "@dxbh-ui/style"
       ],
       "files": [
         {
-          "path": "registry/hone/ui/parallax-gallery/parallax-gallery.tsx",
+          "path": "registry/dxbh-ui/ui/parallax-gallery/parallax-gallery.tsx",
           "type": "registry:ui"
         }
       ]
@@ -463,12 +463,12 @@
       "description": "A fanned rail of overlapping photo cards with a transform-only entrance and a hover-gated straighten. Bring your own image component.",
       "dependencies": [],
       "registryDependencies": [
-        "@hone/utils",
-        "@hone/style"
+        "@dxbh-ui/utils",
+        "@dxbh-ui/style"
       ],
       "files": [
         {
-          "path": "registry/hone/ui/photo-rail/photo-rail.tsx",
+          "path": "registry/dxbh-ui/ui/photo-rail/photo-rail.tsx",
           "type": "registry:ui"
         }
       ]
@@ -480,13 +480,13 @@
       "description": "Scroll reveal with a 12px rise and fade on a CSS view timeline, an IntersectionObserver fallback, staggered groups, and no motion at all under reduced motion.",
       "dependencies": [],
       "registryDependencies": [
-        "@hone/utils",
-        "@hone/style",
-        "@hone/use-reduced-motion"
+        "@dxbh-ui/utils",
+        "@dxbh-ui/style",
+        "@dxbh-ui/use-reduced-motion"
       ],
       "files": [
         {
-          "path": "registry/hone/ui/reveal/reveal.tsx",
+          "path": "registry/dxbh-ui/ui/reveal/reveal.tsx",
           "type": "registry:ui"
         }
       ]
@@ -500,13 +500,13 @@
         "gsap"
       ],
       "registryDependencies": [
-        "@hone/utils",
-        "@hone/style",
-        "@hone/use-reduced-motion"
+        "@dxbh-ui/utils",
+        "@dxbh-ui/style",
+        "@dxbh-ui/use-reduced-motion"
       ],
       "files": [
         {
-          "path": "registry/hone/ui/scroll-choreo/scroll-choreo.tsx",
+          "path": "registry/dxbh-ui/ui/scroll-choreo/scroll-choreo.tsx",
           "type": "registry:ui"
         }
       ]
@@ -518,13 +518,13 @@
       "description": "Single-choice segmented control with a sliding thumb, radio-group semantics, roving focus and a 0.97 press.",
       "dependencies": [],
       "registryDependencies": [
-        "@hone/utils",
-        "@hone/style",
-        "@hone/use-reduced-motion"
+        "@dxbh-ui/utils",
+        "@dxbh-ui/style",
+        "@dxbh-ui/use-reduced-motion"
       ],
       "files": [
         {
-          "path": "registry/hone/ui/segmented/segmented.tsx",
+          "path": "registry/dxbh-ui/ui/segmented/segmented.tsx",
           "type": "registry:ui"
         }
       ]
@@ -538,13 +538,13 @@
         "lucide-react"
       ],
       "registryDependencies": [
-        "@hone/use-snap-track",
-        "@hone/utils",
-        "@hone/style"
+        "@dxbh-ui/use-snap-track",
+        "@dxbh-ui/utils",
+        "@dxbh-ui/style"
       ],
       "files": [
         {
-          "path": "registry/hone/ui/snap-rail/snap-rail.tsx",
+          "path": "registry/dxbh-ui/ui/snap-rail/snap-rail.tsx",
           "type": "registry:ui"
         }
       ]
@@ -556,13 +556,13 @@
       "description": "A bare, server-renderable trend line with a round end marker and positive/negative tones. No chart library.",
       "dependencies": [],
       "registryDependencies": [
-        "@hone/utils",
-        "@hone/chart-geometry",
-        "@hone/style"
+        "@dxbh-ui/utils",
+        "@dxbh-ui/chart-geometry",
+        "@dxbh-ui/style"
       ],
       "files": [
         {
-          "path": "registry/hone/ui/sparkline/sparkline.tsx",
+          "path": "registry/dxbh-ui/ui/sparkline/sparkline.tsx",
           "type": "registry:ui"
         }
       ]
@@ -576,12 +576,12 @@
         "lucide-react"
       ],
       "registryDependencies": [
-        "@hone/utils",
-        "@hone/style"
+        "@dxbh-ui/utils",
+        "@dxbh-ui/style"
       ],
       "files": [
         {
-          "path": "registry/hone/ui/star-rating/star-rating.tsx",
+          "path": "registry/dxbh-ui/ui/star-rating/star-rating.tsx",
           "type": "registry:ui"
         }
       ]
@@ -593,13 +593,13 @@
       "description": "Label, tabular figure and delta, plus a hairline StatStrip and a dense StatRow. The figure ticks only when it changes on the client.",
       "dependencies": [],
       "registryDependencies": [
-        "@hone/utils",
-        "@hone/delta",
-        "@hone/style"
+        "@dxbh-ui/utils",
+        "@dxbh-ui/delta",
+        "@dxbh-ui/style"
       ],
       "files": [
         {
-          "path": "registry/hone/ui/stat/stat.tsx",
+          "path": "registry/dxbh-ui/ui/stat/stat.tsx",
           "type": "registry:ui"
         }
       ]
@@ -611,13 +611,13 @@
       "description": "Native range input that snaps between price tiers, with a blurred price cross-fade and a 0.97 thumb press.",
       "dependencies": [],
       "registryDependencies": [
-        "@hone/utils",
-        "@hone/style",
-        "@hone/use-reduced-motion"
+        "@dxbh-ui/utils",
+        "@dxbh-ui/style",
+        "@dxbh-ui/use-reduced-motion"
       ],
       "files": [
         {
-          "path": "registry/hone/ui/tier-slider/tier-slider.tsx",
+          "path": "registry/dxbh-ui/ui/tier-slider/tier-slider.tsx",
           "type": "registry:ui"
         }
       ]
@@ -629,14 +629,14 @@
       "description": "A smoothed line chart with no chart library: 1:1 crosshair, a tooltip that skips its fade once warm, arrow-key inspection and a polite readout.",
       "dependencies": [],
       "registryDependencies": [
-        "@hone/utils",
-        "@hone/chart-geometry",
-        "@hone/chart-format",
-        "@hone/style"
+        "@dxbh-ui/utils",
+        "@dxbh-ui/chart-geometry",
+        "@dxbh-ui/chart-format",
+        "@dxbh-ui/style"
       ],
       "files": [
         {
-          "path": "registry/hone/ui/trend-chart/trend-chart.tsx",
+          "path": "registry/dxbh-ui/ui/trend-chart/trend-chart.tsx",
           "type": "registry:ui"
         }
       ]

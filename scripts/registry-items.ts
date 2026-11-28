@@ -1,6 +1,6 @@
 // Shared loading for gen.ts and check-registry.ts. Item fragments live next to
-// their source: `registry/hone/ui/<slug>/item.json` for components and
-// `registry/hone/{lib,hooks}/<name>.item.json` for flat files. Paths inside a
+// their source: `registry/dxbh-ui/ui/<slug>/item.json` for components and
+// `registry/dxbh-ui/{lib,hooks}/<name>.item.json` for flat files. Paths inside a
 // fragment are relative to the fragment.
 
 import fg from "fast-glob";
@@ -10,8 +10,8 @@ import { pathToFileURL } from "node:url";
 import type { ItemMeta, Source } from "../content/types";
 
 export const ROOT = path.resolve(import.meta.dirname, "..");
-export const REGISTRY_DIR = "registry/hone";
-export const NAMESPACE = "@hone";
+export const REGISTRY_DIR = "registry/dxbh-ui";
+export const NAMESPACE = "@dxbh-ui";
 
 export const ITEM_TYPES = ["registry:style", "registry:lib", "registry:hook", "registry:ui"] as const;
 type ItemType = (typeof ITEM_TYPES)[number];

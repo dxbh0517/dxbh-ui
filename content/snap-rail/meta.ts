@@ -9,7 +9,7 @@ export const meta = defineMeta({
   sources: [{ repo: "Kanshelf", path: "web/src/components/home/shelf-rail.tsx", sha: "e889ab68f8ad16997e03624407f52accbf6c3084" }],
   polishNotes: [
     "Book and manga domain removed: slides are a children slot, one slide per child.",
-    "Physics come from @hone/use-snap-track: 1:1 tracking after a 10px hysteresis, grab-to-stop mid-flight, release velocity handed to the spring, momentum projection to pick the snap, rubber-banding past both ends.",
+    "Physics come from @dxbh-ui/use-snap-track: 1:1 tracking after a 10px hysteresis, grab-to-stop mid-flight, release velocity handed to the spring, momentum projection to pick the snap, rubber-banding past both ends.",
     "A flick settles with damping 0.8; a slow release settles critically damped.",
     "Multi-touch guard: a second finger is ignored while one is dragging, and a drag never fires a click on the slide under the finger.",
     "Mostly vertical drags are handed back to the page (touch-action: pan-y), so the rail never traps scrolling.",

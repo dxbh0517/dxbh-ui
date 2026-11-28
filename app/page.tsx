@@ -20,7 +20,7 @@ export default function Home() {
     <div className="space-y-16">
       <JsonLd data={websiteJsonLd(entries.map((e) => e.meta))} />
       <section className="max-w-2xl space-y-4">
-        <h1 className="text-4xl leading-[1.05] font-semibold tracking-[-0.02em] sm:text-5xl">hone</h1>
+        <h1 className="text-4xl leading-[1.05] font-semibold tracking-[-0.02em] sm:text-5xl">dxbh-ui</h1>
         <p className="text-lg text-muted-foreground">
           A shadcn registry of React components lifted from real products and finished to one bar:
           interruptible motion, honest feedback, reduced-motion paths. You install the source and own it.
@@ -61,7 +61,7 @@ export default function Home() {
         <ul className="divide-y rounded-xl border">
           {foundations.map((item) => (
             <li key={item.name} className="flex flex-col gap-1 p-4 sm:flex-row sm:items-baseline sm:gap-4">
-              <code className="shrink-0 font-mono text-sm sm:w-48">@hone/{item.name}</code>
+              <code className="shrink-0 font-mono text-sm sm:w-48">@dxbh-ui/{item.name}</code>
               <p className="text-sm text-muted-foreground">{item.description}</p>
             </li>
           ))}

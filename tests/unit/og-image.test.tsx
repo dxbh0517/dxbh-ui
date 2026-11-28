@@ -9,14 +9,14 @@ import {
   OgHomeCard,
   OgStatus,
   renderOgTree,
-} from "@/registry/hone/ui/og-image/og-image";
+} from "@/registry/dxbh-ui/ui/og-image/og-image";
 
 describe("og-image", () => {
   it("renders the home card at 1200×630 on the blueprint sheet", () => {
-    const { container } = render(<OgHomeCard title="Components, honed." description="Polish already done." />);
-    expect(screen.getByText("Components, honed.")).toBeInTheDocument();
+    const { container } = render(<OgHomeCard title="Components, finished." description="Polish already done." />);
+    expect(screen.getByText("Components, finished.")).toBeInTheDocument();
     expect(screen.getByText("Polish already done.")).toBeInTheDocument();
-    expect(screen.getByText("hone")).toBeInTheDocument();
+    expect(screen.getByText("dxbh-ui")).toBeInTheDocument();
     const root = container.firstElementChild as HTMLElement;
     expect(root.style.width).toBe(`${OG_SIZE.width}px`);
     expect(root.style.height).toBe(`${OG_SIZE.height}px`);

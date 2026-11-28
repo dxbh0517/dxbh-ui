@@ -1,9 +1,0 @@
-{
-  "name": "stat",
-  "type": "registry:ui",
-  "title": "Stat",
-  "description": "Label, tabular figure and delta, plus a hairline StatStrip and a dense StatRow. The figure ticks only when it changes on the client.",
-  "dependencies": [],
-  "registryDependencies": ["@hone/utils", "@hone/delta", "@hone/style"],
-  "files": [{ "path": "stat.tsx", "type": "registry:ui" }]
-}

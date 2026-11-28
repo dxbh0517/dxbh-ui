@@ -1,7 +1,7 @@
 "use client";
 
-import { DataBody, DataCell, DataHead, DataRow, DataTable, DataTh, useDataSort } from "@/registry/hone/ui/data-table/data-table";
-import { Delta } from "@/registry/hone/ui/delta/delta";
+import { DataBody, DataCell, DataHead, DataRow, DataTable, DataTh, useDataSort } from "@/registry/dxbh-ui/ui/data-table/data-table";
+import { Delta } from "@/registry/dxbh-ui/ui/delta/delta";
 
 type Row = { page: string; views: number; visitors: number; bounce: number; change: number };
 

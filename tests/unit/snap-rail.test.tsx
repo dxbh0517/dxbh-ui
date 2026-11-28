@@ -1,6 +1,6 @@
 import { act, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
-import { SnapRail } from "@/registry/hone/ui/snap-rail/snap-rail";
+import { SnapRail } from "@/registry/dxbh-ui/ui/snap-rail/snap-rail";
 
 // jsdom has no layout: give the viewport, track and slides real geometry.
 const VIEWPORT = 300;

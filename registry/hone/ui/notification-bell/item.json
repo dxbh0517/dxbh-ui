@@ -1,9 +1,0 @@
-{
-  "name": "notification-bell",
-  "type": "registry:ui",
-  "title": "Notification Bell",
-  "description": "A bell with an unread badge and a popover list that scales from its trigger. Bring your own data and router link.",
-  "dependencies": ["lucide-react"],
-  "registryDependencies": ["@hone/utils", "@hone/style"],
-  "files": [{ "path": "notification-bell.tsx", "type": "registry:ui" }]
-}

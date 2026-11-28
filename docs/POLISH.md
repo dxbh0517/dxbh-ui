@@ -1,6 +1,8 @@
 # Polish
 
-The bar every hone item meets before it ships. It distills Emil Kowalski's design-engineering practice and Apple's *Designing Fluid Interfaces*. `pnpm registry:check` enforces the mechanical rules (marked **checked**). Reviewers enforce the rest.
+The bar every **dxbh-ui** item meets before it ships. It distills Emil Kowalski's design-engineering practice and Apple's *Designing Fluid Interfaces*. `pnpm registry:check` enforces the mechanical rules (marked **checked**). Reviewers enforce the rest.
+
+Live docs: [ui.dxbh.dev/docs/polish](https://ui.dxbh.dev/docs/polish). Install any item with `npx shadcn@latest add @dxbh-ui/<name>`.
 
 Read this before you build or review an item.
 
@@ -19,7 +21,7 @@ Read this before you build or review an item.
 
 ## 2. Tokens
 
-The `@hone/style` item ships these. Components use them through Tailwind (`ease-out`, `duration-(--duration-press)`).
+The `@dxbh-ui/style` item ships these. Components use them through Tailwind (`ease-out`, `duration-(--duration-press)`).
 
 ```css
 --ease-out: cubic-bezier(0.23, 1, 0.32, 1);     /* enter and exit */
@@ -35,7 +37,7 @@ The `@hone/style` item ships these. Components use them through Tailwind (`ease-
 - UI motion stays **under 300ms**.
 - **Never use `ease-in`** on UI. It starts slowly, at the moment the user is watching. **Checked.**
 - Colours: `--positive` and `--negative` for deltas and status. Pair colour with a glyph or text so meaning never depends on colour alone.
-- Everything else comes from the consumer's shadcn palette. hone ships no brand colours.
+- Everything else comes from the consumer's shadcn palette. dxbh-ui ships no brand colours.
 
 ## 3. Press and hover
 
@@ -72,7 +74,7 @@ className="transition-transform duration-(--duration-press) ease-out active:scal
 
 ## 6. Gesture UI
 
-Use `@hone/spring` and `@hone/use-snap-track`. Don't write a new physics loop.
+Use `@dxbh-ui/spring` and `@dxbh-ui/use-snap-track`. Don't write a new physics loop.
 
 | Interaction | Damping | Response |
 | --- | --- | --- |
@@ -131,7 +133,7 @@ These rules are **checked**:
 - No `next/*` imports in registry code. Links and images come through `asChild`, a render prop, or a plain `<a>` / `<img>`.
 - `lucide-react` for icons. No `react-icons`.
 - No Radix or Base UI unless it is unavoidable.
-- Import other hone items through `@/registry/hone/...`, which shadcn rewrites on install. Relative imports may only point inside the same item. Every import must be a declared `dependency` or `registryDependency`.
+- Import other dxbh-ui items through `@/registry/dxbh-ui/...`, which shadcn rewrites on install. Relative imports may only point inside the same item. Every import must be a declared `dependency` or `registryDependency`.
 
 ## Review routine
 

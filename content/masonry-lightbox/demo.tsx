@@ -1,6 +1,6 @@
 "use client";
 
-import { MasonryLightbox, type MasonryLightboxItem } from "@/registry/hone/ui/masonry-lightbox/masonry-lightbox";
+import { MasonryLightbox, type MasonryLightboxItem } from "@/registry/dxbh-ui/ui/masonry-lightbox/masonry-lightbox";
 
 // Neutral stock photography from Lorem Picsum (Unsplash licence).
 const photos: [id: number, w: number, h: number, alt: string][] = [

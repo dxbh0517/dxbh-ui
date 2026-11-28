@@ -7,7 +7,7 @@ import {
   springCoefficients,
   stepSpring,
   type FrameScheduler,
-} from "@/registry/hone/lib/spring";
+} from "@/registry/dxbh-ui/lib/spring";
 
 /** A manual frame clock: each `tick()` runs one 60fps frame. */
 function fakeScheduler() {

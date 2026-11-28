@@ -1,6 +1,6 @@
 import { act, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { EmptyState, ErrorState, LoadingState, Skeleton } from "@/registry/hone/ui/page-states/page-states";
+import { EmptyState, ErrorState, LoadingState, Skeleton } from "@/registry/dxbh-ui/ui/page-states/page-states";
 
 function mockReducedMotion(matches: boolean) {
   window.matchMedia = vi.fn(() => ({ matches, addEventListener() {}, removeEventListener() {} })) as unknown as typeof window.matchMedia;

@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 import Link from "next/link";
-import { ErrorState } from "@/registry/hone/ui/page-states/page-states";
+import { ErrorState } from "@/registry/dxbh-ui/ui/page-states/page-states";
 
 // Error boundaries are Client Components, so they can't export `metadata`.
 // React 19 hoists the <title> and <meta> below into <head>. Crawlers that hit
@@ -15,7 +15,7 @@ export default function Error({ error, retry }: { error: Error & { digest?: stri
 
   return (
     <div className="space-y-6">
-      <title>Something went wrong · hone</title>
+      <title>Something went wrong · dxbh-ui</title>
       <meta name="robots" content="noindex, nofollow" />
       <ErrorState
         title="Something went wrong"

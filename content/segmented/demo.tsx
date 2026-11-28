@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Segmented } from "@/registry/hone/ui/segmented/segmented";
+import { Segmented } from "@/registry/dxbh-ui/ui/segmented/segmented";
 
 type View = "board" | "list" | "calendar" | "timeline";
 const views = [

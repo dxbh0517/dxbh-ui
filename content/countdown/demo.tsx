@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Countdown } from "@/registry/hone/ui/countdown/countdown";
+import { Countdown } from "@/registry/dxbh-ui/ui/countdown/countdown";
 
 export default function CountdownDemo() {
   const [ends] = useState(() => {

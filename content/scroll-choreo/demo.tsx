@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ScrollChoreo } from "@/registry/hone/ui/scroll-choreo/scroll-choreo";
+import { ScrollChoreo } from "@/registry/dxbh-ui/ui/scroll-choreo/scroll-choreo";
 import { placeholder } from "../photo-rail/placeholder";
 
 export default function ScrollChoreoDemo() {

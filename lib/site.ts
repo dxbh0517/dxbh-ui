@@ -19,8 +19,8 @@ function resolveSiteUrl(): string {
 
 /** Where the registry is served. Set NEXT_PUBLIC_SITE_URL in production when possible. */
 export const SITE_URL = resolveSiteUrl();
-export const REPO_URL = "https://github.com/dxbh0517/hone";
-export const NAMESPACE = "@hone";
+export const REPO_URL = "https://github.com/dxbh0517/dxbh-ui";
+export const NAMESPACE = "@dxbh-ui";
 
 export const installCommand = (name: string) => `npx shadcn@latest add ${NAMESPACE}/${name}`;
 export const urlInstallCommand = (origin: string, name: string) => `npx shadcn@latest add ${origin}/r/${name}.json`;
@@ -31,6 +31,6 @@ export const registriesSnippet = (origin: string) =>
 /** Show registry imports the way they read after `shadcn add` (default aliases). */
 export const toConsumerImports = (source: string) =>
   source
-    .replace(/@\/registry\/hone\/ui\//g, "@/components/ui/")
-    .replace(/@\/registry\/hone\/lib\//g, "@/lib/")
-    .replace(/@\/registry\/hone\/hooks\//g, "@/hooks/");
+    .replace(/@\/registry\/dxbh-ui\/ui\//g, "@/components/ui/")
+    .replace(/@\/registry\/dxbh-ui\/lib\//g, "@/lib/")
+    .replace(/@\/registry\/dxbh-ui\/hooks\//g, "@/hooks/");
