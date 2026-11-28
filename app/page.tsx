@@ -1,8 +1,16 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { entries } from "@/content/generated";
 import registry from "@/registry.json";
 import { Command } from "@/components/docs/command";
+import { JsonLd } from "@/components/seo/json-ld";
+import { pageMetadata, SITE_DESCRIPTION, SITE_TITLE, websiteJsonLd } from "@/lib/seo";
 import { installCommand } from "@/lib/site";
+
+export const metadata: Metadata = {
+  ...pageMetadata({ title: SITE_TITLE, description: SITE_DESCRIPTION, path: "/" }),
+  title: { absolute: SITE_TITLE },
+};
 
 const foundations = registry.items.filter((item) => item.type !== "registry:ui");
 
@@ -10,11 +18,12 @@ export default function Home() {
   const tiers = [1, 2] as const;
   return (
     <div className="space-y-16">
+      <JsonLd data={websiteJsonLd(entries.map((e) => e.meta))} />
       <section className="max-w-2xl space-y-4">
         <h1 className="text-4xl leading-[1.05] font-semibold tracking-[-0.02em] sm:text-5xl">hone</h1>
         <p className="text-lg text-muted-foreground">
-          Components lifted from real products and finished to one bar: interruptible motion, honest
-          feedback, reduced-motion paths. You install the source and own it.
+          A shadcn registry of React components lifted from real products and finished to one bar:
+          interruptible motion, honest feedback, reduced-motion paths. You install the source and own it.
         </p>
         <Command value={installCommand("copy-button")} />
       </section>

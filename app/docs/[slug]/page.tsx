@@ -6,7 +6,9 @@ import { CodeBlock } from "@/components/docs/code-block";
 import { InstallTabs } from "@/components/docs/install-tabs";
 import { Preview } from "@/components/docs/preview";
 import { PropsTable } from "@/components/docs/props-table";
+import { JsonLd } from "@/components/seo/json-ld";
 import { entries, getEntry } from "@/content/generated";
+import { clampDescription, componentJsonLd, docPath, pageMetadata } from "@/lib/seo";
 import { toConsumerImports } from "@/lib/site";
 
 export const dynamicParams = false;
@@ -18,7 +20,14 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<"/docs/[slug]">): Promise<Metadata> {
   const { slug } = await params;
   const entry = getEntry(slug);
-  return entry ? { title: entry.meta.title, description: entry.meta.description } : {};
+  if (!entry) return {};
+  // The card comes from ./opengraph-image.tsx.
+  return pageMetadata({
+    title: entry.meta.title,
+    description: clampDescription(entry.meta.description),
+    path: docPath(slug),
+    type: "article",
+  });
 }
 
 // Pages are prerendered, so the source files are read at build time only.
@@ -33,6 +42,7 @@ export default async function ComponentPage({ params }: PageProps<"/docs/[slug]"
 
   return (
     <article className="space-y-12">
+      <JsonLd data={componentJsonLd(meta)} />
       <header className="max-w-2xl space-y-3">
         <h1 className="text-3xl leading-tight font-semibold tracking-[-0.02em]">{meta.title}</h1>
         <p className="text-muted-foreground">{meta.description}</p>
