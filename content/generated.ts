@@ -37,12 +37,16 @@ import { meta as meta16 } from "./tier-slider/meta";
 import Demo16 from "./tier-slider/demo";
 import { meta as meta17 } from "./trend-chart/meta";
 import Demo17 from "./trend-chart/demo";
-import { meta as meta18 } from "./parallax-gallery/meta";
-import Demo18 from "./parallax-gallery/demo";
-import { meta as meta19 } from "./photo-rail/meta";
-import Demo19 from "./photo-rail/demo";
-import { meta as meta20 } from "./scroll-choreo/meta";
-import Demo20 from "./scroll-choreo/demo";
+import { meta as meta18 } from "./masonry-lightbox/meta";
+import Demo18 from "./masonry-lightbox/demo";
+import { meta as meta19 } from "./parallax-gallery/meta";
+import Demo19 from "./parallax-gallery/demo";
+import { meta as meta20 } from "./photo-rail/meta";
+import Demo20 from "./photo-rail/demo";
+import { meta as meta21 } from "./scroll-choreo/meta";
+import Demo21 from "./scroll-choreo/demo";
+import { meta as meta22 } from "./snap-rail/meta";
+import Demo22 from "./snap-rail/demo";
 
 export const entries: Entry[] = [
   {
@@ -192,26 +196,42 @@ export const entries: Entry[] = [
   {
     meta: meta18,
     Demo: Demo18,
+    files: ["registry/hone/ui/masonry-lightbox/masonry-lightbox.tsx"],
+    demoFile: "content/masonry-lightbox/demo.tsx",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["@hone/spring","@hone/use-snap-track","@hone/use-reduced-motion","@hone/utils","@hone/style"],
+  },
+  {
+    meta: meta19,
+    Demo: Demo19,
     files: ["registry/hone/ui/parallax-gallery/parallax-gallery.tsx"],
     demoFile: "content/parallax-gallery/demo.tsx",
     dependencies: [],
     registryDependencies: ["@hone/utils","@hone/style"],
   },
   {
-    meta: meta19,
-    Demo: Demo19,
+    meta: meta20,
+    Demo: Demo20,
     files: ["registry/hone/ui/photo-rail/photo-rail.tsx"],
     demoFile: "content/photo-rail/demo.tsx",
     dependencies: [],
     registryDependencies: ["@hone/utils","@hone/style"],
   },
   {
-    meta: meta20,
-    Demo: Demo20,
+    meta: meta21,
+    Demo: Demo21,
     files: ["registry/hone/ui/scroll-choreo/scroll-choreo.tsx"],
     demoFile: "content/scroll-choreo/demo.tsx",
     dependencies: ["gsap"],
     registryDependencies: ["@hone/utils","@hone/style","@hone/use-reduced-motion"],
+  },
+  {
+    meta: meta22,
+    Demo: Demo22,
+    files: ["registry/hone/ui/snap-rail/snap-rail.tsx"],
+    demoFile: "content/snap-rail/demo.tsx",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["@hone/use-snap-track","@hone/utils","@hone/style"],
   },
 ];
 
