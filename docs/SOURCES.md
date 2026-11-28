@@ -15,4 +15,8 @@ Where each hone item was extracted from. Every item was rewritten to the hone po
 | `@hone/use-now` | hook | anidub | `apps/web/src/hooks/use-client-value.ts` | `a950c62` |
 | `@hone/use-reduced-motion` | hook | (original) | | |
 | `@hone/use-snap-track` | hook | Kanshelf | `web/src/components/home/use-snap-track.ts` | `e889ab6` |
+| `@hone/command-palette` | ui | portfolio | `src/components/CommandPalette.tsx` | `466696b` |
+| `@hone/command-palette` | ui | anidub | `apps/web/src/components/spotlight-search.tsx` | `a950c62` |
+| `@hone/command-palette` | ui | Vesrelle | `components/layout/command-palette.tsx` | `4619651` |
 | `@hone/copy-button` | ui | anidub | `apps/web/src/components/ui/copy-button.tsx` | `a950c62` |
+| `@hone/notification-bell` | ui | Vesrelle | `components/layout/notification-bell.tsx` | `4619651` |
