@@ -13,9 +13,21 @@ test("catalog lists components and foundations", async ({ page }) => {
   const errors = collectErrors(page);
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 1, name: "dxbh-ui" })).toBeVisible();
+  await expect(page.getByRole("banner").getByRole("link", { name: "LLM.txt" })).toBeVisible();
+  await expect(page.getByRole("contentinfo").getByRole("link", { name: "LLM.txt" }).first()).toBeVisible();
   await expect(page.getByRole("link", { name: /Copy Button/ })).toBeVisible();
   await expect(page.getByText("@dxbh-ui/spring")).toBeVisible();
   expect(errors).toEqual([]);
+});
+
+test("llms.txt and LLM.txt alias are served", async ({ request }) => {
+  for (const path of ["/llms.txt", "/LLM.txt"]) {
+    const res = await request.get(path);
+    expect(res.ok(), path).toBe(true);
+    const body = await res.text();
+    expect(body.startsWith("# dxbh-ui\n")).toBe(true);
+    expect(body).toContain("npx shadcn@latest add @dxbh-ui/copy-button");
+  }
 });
 
 test("copy-button docs page renders a working demo", async ({ page, context }) => {

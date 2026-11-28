@@ -64,9 +64,10 @@ describe("seo helpers", () => {
 });
 
 describe("discovery routes", () => {
-  it("sitemap covers home, polish and every docs page, and no error URLs", () => {
+  it("sitemap covers home, docs hub, polish and every docs page, and no error URLs", () => {
     const urls = sitemap().map((s) => s.url);
     expect(urls).toContain(absoluteUrl("/"));
+    expect(urls).toContain(absoluteUrl("/docs"));
     expect(urls).toContain(absoluteUrl("/docs/polish"));
     for (const m of metas) expect(urls).toContain(absoluteUrl(`/docs/${m.slug}`));
     expect(urls.some((u) => /\/og\/|\/(404|500|_not-found)$/.test(u))).toBe(false);
