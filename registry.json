@@ -154,6 +154,25 @@
       ]
     },
     {
+      "name": "command-palette",
+      "type": "registry:ui",
+      "title": "Command Palette",
+      "description": "A ⌘K and / palette with grouped commands, focus trap, scroll lock and no motion when opened from the keyboard.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "@hone/utils",
+        "@hone/style"
+      ],
+      "files": [
+        {
+          "path": "registry/hone/ui/command-palette/command-palette.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "copy-button",
       "type": "registry:ui",
       "title": "Copy Button",
@@ -168,6 +187,25 @@
       "files": [
         {
           "path": "registry/hone/ui/copy-button/copy-button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "notification-bell",
+      "type": "registry:ui",
+      "title": "Notification Bell",
+      "description": "A bell with an unread badge and a popover list that scales from its trigger. Bring your own data and router link.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "@hone/utils",
+        "@hone/style"
+      ],
+      "files": [
+        {
+          "path": "registry/hone/ui/notification-bell/notification-bell.tsx",
           "type": "registry:ui"
         }
       ]
