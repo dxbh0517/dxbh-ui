@@ -1,6 +1,8 @@
 # Polish
 
-The bar every dxbh-ui item meets before it ships. It distills Emil Kowalski's design-engineering practice and Apple's *Designing Fluid Interfaces*. `pnpm registry:check` enforces the mechanical rules (marked **checked**). Reviewers enforce the rest.
+The bar every **dxbh-ui** item meets before it ships. It distills Emil Kowalski's design-engineering practice and Apple's *Designing Fluid Interfaces*. `pnpm registry:check` enforces the mechanical rules (marked **checked**). Reviewers enforce the rest.
+
+Live docs: [ui.dxbh.dev/docs/polish](https://ui.dxbh.dev/docs/polish). Install any item with `npx shadcn@latest add @dxbh-ui/<name>`.
 
 Read this before you build or review an item.
 

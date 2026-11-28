@@ -2,12 +2,14 @@
 
 Polished React components lifted from real products and finished to one bar: interruptible motion, honest feedback, reduced-motion paths, and no framework lock-in. dxbh-ui is a [shadcn registry](https://ui.shadcn.com/docs/registry). You install the source, and then it's yours to change.
 
+- **Docs + registry:** [ui.dxbh.dev](https://ui.dxbh.dev)
+- **GitHub:** [dxbh0517/dxbh-ui](https://github.com/dxbh0517/dxbh-ui)
 - **Tailwind v4 + React 19.** Components use shadcn's semantic tokens and add a few of their own (`@dxbh-ui/style`).
 - **Portable.** Nothing imports `next/*`. Icons come from `lucide-react`. No Radix or Base UI (except where a consumer already has them — dxbh-ui itself does not depend on them).
 - **Held to [docs/POLISH.md](docs/POLISH.md),** and `pnpm registry:check` enforces the mechanical rules.
 - **Provenance** for every item is in [docs/SOURCES.md](docs/SOURCES.md).
 
-Live docs + registry: set `NEXT_PUBLIC_SITE_URL` on the deploy (Vercel project `hone` (docs at [ui.dxbh.dev](https://ui.dxbh.dev))). Until then, use a local `pnpm build && pnpm start` and point installs at `http://localhost:3000`.
+Production builds should set `NEXT_PUBLIC_SITE_URL=https://ui.dxbh.dev`. Locally, `pnpm build && pnpm start` serves the docs and `/r/*.json` on `http://localhost:3000`.
 
 ## Install
 
@@ -33,7 +35,7 @@ Or install by URL with no configuration:
 npx shadcn@latest add https://ui.dxbh.dev/r/copy-button.json
 ```
 
-The registry is public — no auth headers. Replace `https://ui.dxbh.dev` with the deployed docs URL (or `http://localhost:3000` while developing).
+The registry is public — no auth headers. Point the registry URL at `http://localhost:3000` while developing against a local server.
 
 ## Components
 
@@ -63,6 +65,7 @@ The registry is public — no auth headers. Replace `https://ui.dxbh.dev` with t
 | Item | What it is |
 | --- | --- |
 | `@dxbh-ui/masonry-lightbox` | Masonry grid → FLIP lightbox with swipe-down dismiss |
+| `@dxbh-ui/og-image` | Blueprint Open Graph cards (home / docs / error) for `next/og` |
 | `@dxbh-ui/parallax-gallery` | CSS scroll-driven column drift; still under reduced motion |
 | `@dxbh-ui/photo-rail` | Fanned hero photo cards; `renderImage`, no `next/image` |
 | `@dxbh-ui/scroll-choreo` | GSAP ScrollTrigger section choreography (optional; needs `gsap`) |
@@ -84,6 +87,16 @@ Pulled in automatically as registry dependencies; install directly to build your
 | `@dxbh-ui/use-now` | Shared, boundary-aligned clock |
 | `@dxbh-ui/use-client-value` | Browser-only values without hydration mismatch |
 
+## Docs
+
+| Doc | What it covers |
+| --- | --- |
+| [docs/POLISH.md](docs/POLISH.md) | Motion, feedback, materials, reduced-motion, accessibility, and portability rules |
+| [docs/SOURCES.md](docs/SOURCES.md) | Provenance table (generated — do not hand-edit) |
+| [ui.dxbh.dev](https://ui.dxbh.dev) | Live demos, install snippets, and registry JSON |
+| [ui.dxbh.dev/llms.txt](https://ui.dxbh.dev/llms.txt) | Agent-readable catalog overview |
+| [ui.dxbh.dev/docs/polish](https://ui.dxbh.dev/docs/polish) | The polish bar rendered on the site |
+
 ## Develop
 
 ```sh
@@ -94,7 +107,7 @@ pnpm registry:check      # polish and portability rules
 pnpm typecheck && pnpm lint && pnpm test
 pnpm build               # shadcn build (public/r) + next build
 pnpm test:e2e            # Playwright against the production build
-pnpm smoke               # install every item into a fresh app (needs HONE_REGISTRY_URL + server)
+pnpm smoke               # install every item into a fresh app (needs DXBH_UI_REGISTRY_URL + server)
 ```
 
 ### Adding a component
@@ -104,9 +117,9 @@ A component owns exactly these paths, so several can be built in parallel withou
 ```
 registry/dxbh-ui/ui/<slug>/<slug>.tsx   source (import other items via @/registry/dxbh-ui/...)
 registry/dxbh-ui/ui/<slug>/item.json    registry item fragment; file paths are relative to it
-content/<slug>/meta.ts               title, tier, sources (full SHAs), polish notes, props
-content/<slug>/demo.tsx              default-export demo ("use client"), live + usage snippet
-tests/unit/<slug>.test.tsx           unit tests
+content/<slug>/meta.ts                  title, tier, sources (full SHAs), polish notes, props
+content/<slug>/demo.tsx                 default-export demo ("use client"), live + usage snippet
+tests/unit/<slug>.test.tsx              unit tests
 ```
 
 Then run `pnpm gen && pnpm registry:check`. Never hand-edit `registry.json`, `content/generated.ts` or `docs/SOURCES.md`.
