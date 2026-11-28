@@ -51,13 +51,21 @@ export function ScrollChoreo({ as: Tag = "div", refreshKey, scroller, className,
     const root = ref.current;
     if (!root || reduced) return;
     gsap.registerPlugin(ScrollTrigger);
-    const scrollerOpt = scroller ? { scroller } : {};
+
+    // Resolve the scroller against the document. Do not pass a string into
+    // ScrollTrigger while matchMedia/context is scoped — GSAP would look for
+    // `#id` only under `root`, miss a parent scroll box, and warn/fail.
+    const scrollerEl =
+      typeof scroller === "string" ? document.querySelector(scroller) : (scroller ?? null);
+    if (typeof scroller === "string" && !scrollerEl) return;
+    const scrollerOpt = scrollerEl ? { scroller: scrollerEl } : {};
 
     const q = (kind: ChoreoKind) => Array.from(root.querySelectorAll<HTMLElement>(`[data-choreo~="${kind}"]`));
 
-    // matchMedia scopes selectors to root, re-runs when the OS setting flips,
-    // and records every tween and trigger so revert() undoes all of them.
-    const mm = gsap.matchMedia(root);
+    // matchMedia re-runs when the OS setting flips and records every tween /
+    // trigger so revert() undoes all of them. Scope is not passed: targets are
+    // already Element arrays from `root.querySelectorAll`.
+    const mm = gsap.matchMedia();
     mm.add("(prefers-reduced-motion: no-preference)", () => {
       const rises = q("rise");
       if (rises.length) {
