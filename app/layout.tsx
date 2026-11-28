@@ -1,8 +1,12 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { SiteHeader } from "@/components/docs/site-header";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_TITLE } from "@/lib/seo";
 import { REPO_URL, SITE_URL } from "@/lib/site";
 import "./globals.css";
+
+const UMAMI_HOST = "https://umami.elshazly.dev";
+const UMAMI_WEBSITE_ID = "b89369e3-27cb-4154-baf1-98138db4d02a";
 
 // Shared defaults. Each page sets its own canonical and og:url (so nothing
 // inherits the home canonical), and opengraph-image files supply the cards.
@@ -44,6 +48,18 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="flex min-h-full flex-col">
         <SiteHeader />
         <main className="mx-auto w-full max-w-5xl flex-1 px-4 pt-10 pb-24 sm:px-6">{children}</main>
+        <Script
+          defer
+          src={`${UMAMI_HOST}/script.js`}
+          data-website-id={UMAMI_WEBSITE_ID}
+          strategy="afterInteractive"
+        />
+        <Script
+          defer
+          src={`${UMAMI_HOST}/recorder.js`}
+          data-website-id={UMAMI_WEBSITE_ID}
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
