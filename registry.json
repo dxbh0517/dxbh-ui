@@ -209,6 +209,61 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "segmented",
+      "type": "registry:ui",
+      "title": "Segmented",
+      "description": "Single-choice segmented control with a sliding thumb, radio-group semantics, roving focus and a 0.97 press.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@hone/utils",
+        "@hone/style",
+        "@hone/use-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/hone/ui/segmented/segmented.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "star-rating",
+      "type": "registry:ui",
+      "title": "Star Rating",
+      "description": "Star rating slider with 1:1 pointer scrubbing, commit on release, configurable max and step, plus a read-only RatingDisplay.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "@hone/utils",
+        "@hone/style"
+      ],
+      "files": [
+        {
+          "path": "registry/hone/ui/star-rating/star-rating.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tier-slider",
+      "type": "registry:ui",
+      "title": "Tier Slider",
+      "description": "Native range input that snaps between price tiers, with a blurred price cross-fade and a 0.97 thumb press.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@hone/utils",
+        "@hone/style",
+        "@hone/use-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/hone/ui/tier-slider/tier-slider.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }
