@@ -1,0 +1,9 @@
+{
+  "name": "command-palette",
+  "type": "registry:ui",
+  "title": "Command Palette",
+  "description": "A ⌘K and / palette with grouped commands, focus trap, scroll lock and no motion when opened from the keyboard.",
+  "dependencies": ["lucide-react"],
+  "registryDependencies": ["@dxbh-ui/utils", "@dxbh-ui/style"],
+  "files": [{ "path": "command-palette.tsx", "type": "registry:ui" }]
+}

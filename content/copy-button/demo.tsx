@@ -1,11 +1,11 @@
 "use client";
 
 import { useState } from "react";
-import { CopyButton } from "@/registry/hone/ui/copy-button/copy-button";
+import { CopyButton } from "@/registry/dxbh-ui/ui/copy-button/copy-button";
 
 export default function CopyButtonDemo() {
   const [count, setCount] = useState(0);
-  const command = "npx shadcn@latest add @hone/copy-button";
+  const command = "npx shadcn@latest add @dxbh-ui/copy-button";
 
   return (
     <div className="flex w-full max-w-md flex-col items-center gap-6">
@@ -14,7 +14,7 @@ export default function CopyButtonDemo() {
         <CopyButton value={command} className="ml-auto" onCopy={() => setCount((n) => n + 1)} />
       </div>
       <div className="flex items-center gap-3">
-        <CopyButton value="hone" showLabel className="border" />
+        <CopyButton value="dxbh-ui" showLabel className="border" />
         <span className="text-xs text-muted-foreground tabular-nums">Copied {count}×</span>
       </div>
     </div>

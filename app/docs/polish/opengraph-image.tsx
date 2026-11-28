@@ -1,9 +1,9 @@
 import { ImageResponse } from "next/og";
 import { OG_SIZE, siteHost } from "@/lib/seo";
-import { OgDocCard } from "@/registry/hone/ui/og-image/og-image";
+import { OgDocCard } from "@/registry/dxbh-ui/ui/og-image/og-image";
 import { POLISH_DESCRIPTION } from "./copy";
 
-export const alt = "The hone polish bar";
+export const alt = "The dxbh-ui polish bar";
 export const size = OG_SIZE;
 export const contentType = "image/png";
 

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Meter } from "@/registry/hone/ui/meter/meter";
+import { Meter } from "@/registry/dxbh-ui/ui/meter/meter";
 
 export default function MeterDemo() {
   const [spent, setSpent] = useState(42);

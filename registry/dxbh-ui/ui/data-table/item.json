@@ -1,0 +1,9 @@
+{
+  "name": "data-table",
+  "type": "registry:ui",
+  "title": "Data Table",
+  "description": "Table primitives for figures: sticky header with a scroll-edge fade, side fades only while there's more to scroll, aria-sort headers and tabular digits.",
+  "dependencies": ["lucide-react"],
+  "registryDependencies": ["@dxbh-ui/utils", "@dxbh-ui/style"],
+  "files": [{ "path": "data-table.tsx", "type": "registry:ui" }]
+}

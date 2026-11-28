@@ -1,6 +1,6 @@
 import { act, render, screen } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { Reveal, RevealGroup } from "@/registry/hone/ui/reveal/reveal";
+import { Reveal, RevealGroup } from "@/registry/dxbh-ui/ui/reveal/reveal";
 
 type Callback = (records: { isIntersecting: boolean }[]) => void;
 let observers: { cb: Callback; disconnect: ReturnType<typeof vi.fn> }[] = [];
@@ -47,7 +47,7 @@ describe("Reveal", () => {
     render(<Reveal>Hello</Reveal>);
     const el = screen.getByText("Hello");
     expect(el).toHaveAttribute("data-reveal", "");
-    expect(document.querySelector('style[data-href="hone-reveal"], style[href="hone-reveal"]')?.textContent).toContain(
+    expect(document.querySelector('style[data-href="dxbh-ui-reveal"], style[href="dxbh-ui-reveal"]')?.textContent).toContain(
       "animation-timeline: view()",
     );
   });

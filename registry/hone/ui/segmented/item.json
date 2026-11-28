@@ -1,9 +1,0 @@
-{
-  "name": "segmented",
-  "type": "registry:ui",
-  "title": "Segmented",
-  "description": "Single-choice segmented control with a sliding thumb, radio-group semantics, roving focus and a 0.97 press.",
-  "dependencies": [],
-  "registryDependencies": ["@hone/utils", "@hone/style", "@hone/use-reduced-motion"],
-  "files": [{ "path": "segmented.tsx", "type": "registry:ui" }]
-}

@@ -1,6 +1,6 @@
 "use client";
 
-import { ParallaxGallery } from "@/registry/hone/ui/parallax-gallery/parallax-gallery";
+import { ParallaxGallery } from "@/registry/dxbh-ui/ui/parallax-gallery/parallax-gallery";
 import { placeholder } from "../photo-rail/placeholder";
 
 const photos = Array.from({ length: 9 }, (_, i) => ({

@@ -1,6 +1,6 @@
 "use client";
 
-import { SnapRail } from "@/registry/hone/ui/snap-rail/snap-rail";
+import { SnapRail } from "@/registry/dxbh-ui/ui/snap-rail/snap-rail";
 
 const cards = [
   { title: "Field notes", kind: "Collection", count: 24, hue: 25 },

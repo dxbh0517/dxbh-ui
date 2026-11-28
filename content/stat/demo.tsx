@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { Stat, StatRow, StatStrip } from "@/registry/hone/ui/stat/stat";
-import { Meter } from "@/registry/hone/ui/meter/meter";
+import { Stat, StatRow, StatStrip } from "@/registry/dxbh-ui/ui/stat/stat";
+import { Meter } from "@/registry/dxbh-ui/ui/meter/meter";
 
 const fmt = new Intl.NumberFormat("en-US");
 

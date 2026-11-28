@@ -1,13 +1,13 @@
-# hone
+# dxbh-ui
 
-Polished React components lifted from real products and finished to one bar: interruptible motion, honest feedback, reduced-motion paths, and no framework lock-in. hone is a [shadcn registry](https://ui.shadcn.com/docs/registry). You install the source, and then it's yours to change.
+Polished React components lifted from real products and finished to one bar: interruptible motion, honest feedback, reduced-motion paths, and no framework lock-in. dxbh-ui is a [shadcn registry](https://ui.shadcn.com/docs/registry). You install the source, and then it's yours to change.
 
-- **Tailwind v4 + React 19.** Components use shadcn's semantic tokens and add a few of their own (`@hone/style`).
-- **Portable.** Nothing imports `next/*`. Icons come from `lucide-react`. No Radix or Base UI (except where a consumer already has them — hone itself does not depend on them).
+- **Tailwind v4 + React 19.** Components use shadcn's semantic tokens and add a few of their own (`@dxbh-ui/style`).
+- **Portable.** Nothing imports `next/*`. Icons come from `lucide-react`. No Radix or Base UI (except where a consumer already has them — dxbh-ui itself does not depend on them).
 - **Held to [docs/POLISH.md](docs/POLISH.md),** and `pnpm registry:check` enforces the mechanical rules.
 - **Provenance** for every item is in [docs/SOURCES.md](docs/SOURCES.md).
 
-Live docs + registry: set `NEXT_PUBLIC_SITE_URL` on the deploy (Vercel project `hone`). Until then, use a local `pnpm build && pnpm start` and point installs at `http://localhost:3000`.
+Live docs + registry: set `NEXT_PUBLIC_SITE_URL` on the deploy (Vercel project `hone` (docs at [ui.dxbh.dev](https://ui.dxbh.dev))). Until then, use a local `pnpm build && pnpm start` and point installs at `http://localhost:3000`.
 
 ## Install
 
@@ -16,7 +16,7 @@ Add the registry to your `components.json` once:
 ```json
 {
   "registries": {
-    "@hone": "https://<hone-site>/r/{name}.json"
+    "@dxbh-ui": "https://ui.dxbh.dev/r/{name}.json"
   }
 }
 ```
@@ -24,49 +24,49 @@ Add the registry to your `components.json` once:
 Then add items by name:
 
 ```sh
-npx shadcn@latest add @hone/copy-button
+npx shadcn@latest add @dxbh-ui/copy-button
 ```
 
 Or install by URL with no configuration:
 
 ```sh
-npx shadcn@latest add https://<hone-site>/r/copy-button.json
+npx shadcn@latest add https://ui.dxbh.dev/r/copy-button.json
 ```
 
-The registry is public — no auth headers. Replace `<hone-site>` with the deployed docs URL (or `http://localhost:3000` while developing).
+The registry is public — no auth headers. Replace `https://ui.dxbh.dev` with the deployed docs URL (or `http://localhost:3000` while developing).
 
 ## Components
 
 | Item | What it is |
 | --- | --- |
-| `@hone/command-palette` | Grouped ⌘K / `/` palette — instant on keyboard, material panel + scrim |
-| `@hone/copy-button` | Clipboard copy with blurred icon cross-fade and a live-region announce |
-| `@hone/countdown` | Deadline chip on a shared clock; urgent near the end |
-| `@hone/data-table` | Sticky header, scroll-edge fades, `aria-sort`, tabular figures |
-| `@hone/delta` | Signed change chip; direction and sentiment are separate |
-| `@hone/disclosure` | Native `<details>` with interruptible height; optional exclusive group |
-| `@hone/local-time` | Hydration-safe local / relative time via `<time dateTime>` |
-| `@hone/meter` | Share-of-whole bar; fill animates with `scaleX`, not width |
-| `@hone/notification-bell` | Bell + badge + origin-aware popover; `renderLink` for your router |
-| `@hone/page-states` | Empty / error / loading shell; shimmer stops under reduced motion |
-| `@hone/panel` | Report surface that stacks sections on hairlines |
-| `@hone/reveal` | Scroll-in fade+rise; CSS view-timeline with IO fallback |
-| `@hone/segmented` | Single-choice control with a sliding thumb; radiogroup semantics |
-| `@hone/sparkline` | Server-renderable trend line, no chart library |
-| `@hone/star-rating` | Scrubbable stars with pointer capture; `RatingDisplay` for read-only |
-| `@hone/stat` | Label + figure + delta tile / strip / row |
-| `@hone/tier-slider` | Native range over fixed price tiers; price cross-fades |
-| `@hone/trend-chart` | Smoothed line chart; 1:1 crosshair, keyboard inspection |
+| `@dxbh-ui/command-palette` | Grouped ⌘K / `/` palette — instant on keyboard, material panel + scrim |
+| `@dxbh-ui/copy-button` | Clipboard copy with blurred icon cross-fade and a live-region announce |
+| `@dxbh-ui/countdown` | Deadline chip on a shared clock; urgent near the end |
+| `@dxbh-ui/data-table` | Sticky header, scroll-edge fades, `aria-sort`, tabular figures |
+| `@dxbh-ui/delta` | Signed change chip; direction and sentiment are separate |
+| `@dxbh-ui/disclosure` | Native `<details>` with interruptible height; optional exclusive group |
+| `@dxbh-ui/local-time` | Hydration-safe local / relative time via `<time dateTime>` |
+| `@dxbh-ui/meter` | Share-of-whole bar; fill animates with `scaleX`, not width |
+| `@dxbh-ui/notification-bell` | Bell + badge + origin-aware popover; `renderLink` for your router |
+| `@dxbh-ui/page-states` | Empty / error / loading shell; shimmer stops under reduced motion |
+| `@dxbh-ui/panel` | Report surface that stacks sections on hairlines |
+| `@dxbh-ui/reveal` | Scroll-in fade+rise; CSS view-timeline with IO fallback |
+| `@dxbh-ui/segmented` | Single-choice control with a sliding thumb; radiogroup semantics |
+| `@dxbh-ui/sparkline` | Server-renderable trend line, no chart library |
+| `@dxbh-ui/star-rating` | Scrubbable stars with pointer capture; `RatingDisplay` for read-only |
+| `@dxbh-ui/stat` | Label + figure + delta tile / strip / row |
+| `@dxbh-ui/tier-slider` | Native range over fixed price tiers; price cross-fades |
+| `@dxbh-ui/trend-chart` | Smoothed line chart; 1:1 crosshair, keyboard inspection |
 
 ### More components
 
 | Item | What it is |
 | --- | --- |
-| `@hone/masonry-lightbox` | Masonry grid → FLIP lightbox with swipe-down dismiss |
-| `@hone/parallax-gallery` | CSS scroll-driven column drift; still under reduced motion |
-| `@hone/photo-rail` | Fanned hero photo cards; `renderImage`, no `next/image` |
-| `@hone/scroll-choreo` | GSAP ScrollTrigger section choreography (optional; needs `gsap`) |
-| `@hone/snap-rail` | Drag / flick / wheel / keys onto snap points with velocity handoff |
+| `@dxbh-ui/masonry-lightbox` | Masonry grid → FLIP lightbox with swipe-down dismiss |
+| `@dxbh-ui/parallax-gallery` | CSS scroll-driven column drift; still under reduced motion |
+| `@dxbh-ui/photo-rail` | Fanned hero photo cards; `renderImage`, no `next/image` |
+| `@dxbh-ui/scroll-choreo` | GSAP ScrollTrigger section choreography (optional; needs `gsap`) |
+| `@dxbh-ui/snap-rail` | Drag / flick / wheel / keys onto snap points with velocity handoff |
 
 ## Foundations
 
@@ -74,15 +74,15 @@ Pulled in automatically as registry dependencies; install directly to build your
 
 | Item | What it is |
 | --- | --- |
-| `@hone/style` | Easing, duration, material, positive/negative tokens |
-| `@hone/spring` | Interruptible spring, `project()`, `rubberband()` |
-| `@hone/utils` | `cn()` |
-| `@hone/chart-geometry` | Path helpers for sparklines and trend charts |
-| `@hone/chart-format` | Locale-aware value formatting for charts |
-| `@hone/use-snap-track` | Drag / flick / wheel a track onto snap points |
-| `@hone/use-reduced-motion` | Hydration-safe reduced-motion flag |
-| `@hone/use-now` | Shared, boundary-aligned clock |
-| `@hone/use-client-value` | Browser-only values without hydration mismatch |
+| `@dxbh-ui/style` | Easing, duration, material, positive/negative tokens |
+| `@dxbh-ui/spring` | Interruptible spring, `project()`, `rubberband()` |
+| `@dxbh-ui/utils` | `cn()` |
+| `@dxbh-ui/chart-geometry` | Path helpers for sparklines and trend charts |
+| `@dxbh-ui/chart-format` | Locale-aware value formatting for charts |
+| `@dxbh-ui/use-snap-track` | Drag / flick / wheel a track onto snap points |
+| `@dxbh-ui/use-reduced-motion` | Hydration-safe reduced-motion flag |
+| `@dxbh-ui/use-now` | Shared, boundary-aligned clock |
+| `@dxbh-ui/use-client-value` | Browser-only values without hydration mismatch |
 
 ## Develop
 
@@ -102,8 +102,8 @@ pnpm smoke               # install every item into a fresh app (needs HONE_REGIS
 A component owns exactly these paths, so several can be built in parallel without conflicts:
 
 ```
-registry/hone/ui/<slug>/<slug>.tsx   source (import other items via @/registry/hone/...)
-registry/hone/ui/<slug>/item.json    registry item fragment; file paths are relative to it
+registry/dxbh-ui/ui/<slug>/<slug>.tsx   source (import other items via @/registry/dxbh-ui/...)
+registry/dxbh-ui/ui/<slug>/item.json    registry item fragment; file paths are relative to it
 content/<slug>/meta.ts               title, tier, sources (full SHAs), polish notes, props
 content/<slug>/demo.tsx              default-export demo ("use client"), live + usage snippet
 tests/unit/<slug>.test.tsx           unit tests

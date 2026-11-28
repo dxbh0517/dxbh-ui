@@ -5,11 +5,11 @@ import { NAMESPACE, REPO_URL, installCommand, registriesSnippet, SITE_URL } from
 type Meta = Pick<ItemMeta, "slug" | "title" | "description" | "tier" | "polishNotes">;
 type Foundation = { name: string; description?: string };
 
-const header = () => `# hone
+const header = () => `# dxbh-ui
 
 > ${SITE_DESCRIPTION}
 
-hone is for React and Next.js developers who use shadcn/ui and want finished, accessible interaction components (motion, feedback, empty and error states, data display) without adopting a component library. Every item installs as source code through the shadcn CLI, so you own and edit it.
+dxbh-ui is for React and Next.js developers who use shadcn/ui and want finished, accessible interaction components (motion, feedback, empty and error states, data display) without adopting a component library. Every item installs as source code through the shadcn CLI, so you own and edit it.
 
 Install any component by name once the ${NAMESPACE} registry is in components.json:
 

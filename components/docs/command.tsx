@@ -1,4 +1,4 @@
-import { CopyButton } from "@/registry/hone/ui/copy-button/copy-button";
+import { CopyButton } from "@/registry/dxbh-ui/ui/copy-button/copy-button";
 
 /** One shell command with a copy button. */
 export function Command({ value }: { value: string }) {

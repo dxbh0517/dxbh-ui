@@ -1,9 +1,0 @@
-{
-  "name": "delta",
-  "type": "registry:ui",
-  "title": "Delta",
-  "description": "A signed change with separate direction and sentiment, an arrow glyph so meaning never rests on colour, and a spoken direction.",
-  "dependencies": ["lucide-react"],
-  "registryDependencies": ["@hone/utils", "@hone/style"],
-  "files": [{ "path": "delta.tsx", "type": "registry:ui" }]
-}

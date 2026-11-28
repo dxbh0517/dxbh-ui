@@ -1,6 +1,6 @@
 "use client";
 
-import { Sparkline } from "@/registry/hone/ui/sparkline/sparkline";
+import { Sparkline } from "@/registry/dxbh-ui/ui/sparkline/sparkline";
 
 const rows = [
   { label: "Requests", value: "48.2k", tone: "neutral" as const, values: [31, 34, 33, 38, 36, 41, 44, 43, 47, 48] },

@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import type { ItemMeta } from "@/content/types";
 import { NAMESPACE, REPO_URL, SITE_URL, installCommand } from "@/lib/site";
-import { OG_SIZE } from "@/registry/hone/ui/og-image/og-tokens";
+import { OG_SIZE } from "@/registry/dxbh-ui/ui/og-image/og-tokens";
 
-export const SITE_NAME = "hone";
-export const SITE_TITLE = "hone: polished React components for shadcn";
+export const SITE_NAME = "dxbh-ui";
+export const SITE_TITLE = "dxbh-ui: polished React components for shadcn";
 export const SITE_DESCRIPTION =
-  "hone is a shadcn registry of polished React components: interruptible motion, honest feedback and reduced-motion paths. Install the source and own it.";
+  "dxbh-ui is a shadcn registry of polished React components: interruptible motion, honest feedback and reduced-motion paths. Install the source and own it.";
 
 export { OG_SIZE };
 
@@ -86,7 +86,7 @@ export function websiteJsonLd(items: { title: string; slug: string; description:
     {
       "@context": "https://schema.org",
       "@type": "ItemList",
-      name: "hone components",
+      name: "dxbh-ui components",
       numberOfItems: items.length,
       itemListElement: items.map((item, i) => ({
         "@type": "ListItem",
@@ -126,7 +126,7 @@ export function componentJsonLd(meta: Pick<ItemMeta, "slug" | "title" | "descrip
   };
 }
 
-/** SITE_URL without the protocol, for the OG card footer (e.g. "hone.dev"). */
+/** SITE_URL without the protocol, for the OG card footer (e.g. "dxbh-ui.dev"). */
 export const siteHost = () => SITE_URL.replace(/^https?:\/\//, "");
 
 /**

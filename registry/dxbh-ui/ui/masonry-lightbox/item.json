@@ -1,0 +1,9 @@
+{
+  "name": "masonry-lightbox",
+  "type": "registry:ui",
+  "title": "Masonry Lightbox",
+  "description": "A masonry photo grid whose photos grow out of their tile into a thick-material lightbox, return along the same path, and dismiss with a swipe down.",
+  "dependencies": ["lucide-react"],
+  "registryDependencies": ["@dxbh-ui/spring", "@dxbh-ui/use-snap-track", "@dxbh-ui/use-reduced-motion", "@dxbh-ui/utils", "@dxbh-ui/style"],
+  "files": [{ "path": "masonry-lightbox.tsx", "type": "registry:ui" }]
+}

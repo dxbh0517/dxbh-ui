@@ -1,6 +1,6 @@
 import { fireEvent, render, screen } from "@testing-library/react";
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { RatingDisplay, StarRating, ratingText, snapRating } from "@/registry/hone/ui/star-rating/star-rating";
+import { RatingDisplay, StarRating, ratingText, snapRating } from "@/registry/dxbh-ui/ui/star-rating/star-rating";
 
 // The track is 100px wide starting at x = 0.
 beforeEach(() => {

@@ -1,6 +1,6 @@
 "use client";
 
-import { Reveal, RevealGroup } from "@/registry/hone/ui/reveal/reveal";
+import { Reveal, RevealGroup } from "@/registry/dxbh-ui/ui/reveal/reveal";
 
 const notes = ["Visible by default", "Scroll-driven first", "Observer fallback", "Still under reduced motion", "Stagger 50ms", "12px, never more"];
 

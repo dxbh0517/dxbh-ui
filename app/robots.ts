@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { absoluteUrl } from "@/lib/seo";
 
-// Search and AI citation crawlers are welcome: hone is public documentation.
+// Search and AI citation crawlers are welcome: dxbh-ui is public documentation.
 export const AI_CRAWLERS = [
   "GPTBot",
   "ChatGPT-User",

@@ -12,9 +12,9 @@ function collectErrors(page: Page) {
 test("catalog lists components and foundations", async ({ page }) => {
   const errors = collectErrors(page);
   await page.goto("/");
-  await expect(page.getByRole("heading", { level: 1, name: "hone" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 1, name: "dxbh-ui" })).toBeVisible();
   await expect(page.getByRole("link", { name: /Copy Button/ })).toBeVisible();
-  await expect(page.getByText("@hone/spring")).toBeVisible();
+  await expect(page.getByText("@dxbh-ui/spring")).toBeVisible();
   expect(errors).toEqual([]);
 });
 
@@ -27,10 +27,10 @@ test("copy-button docs page renders a working demo", async ({ page, context }) =
   const preview = page.getByRole("region", { name: "Copy Button preview" });
   await preview.getByRole("button", { name: "Copy" }).first().click();
   await expect(preview.getByRole("status").first()).toHaveText("Copied");
-  expect(await page.evaluate(() => navigator.clipboard.readText())).toBe("npx shadcn@latest add @hone/copy-button");
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toBe("npx shadcn@latest add @dxbh-ui/copy-button");
 
   await expect(page.getByRole("tab", { name: "Namespace" })).toHaveAttribute("aria-selected", "true");
-  await expect(page.getByText("npx shadcn@latest add @hone/copy-button").first()).toBeVisible();
+  await expect(page.getByText("npx shadcn@latest add @dxbh-ui/copy-button").first()).toBeVisible();
   expect(errors).toEqual([]);
 });
 

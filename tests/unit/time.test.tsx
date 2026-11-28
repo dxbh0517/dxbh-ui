@@ -1,8 +1,8 @@
 import { act, render, screen } from "@testing-library/react";
 import { renderToString } from "react-dom/server";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { Countdown, formatRemaining } from "@/registry/hone/ui/countdown/countdown";
-import { formatRelative, formatUtc, LocalTime, RelativeTime } from "@/registry/hone/ui/local-time/local-time";
+import { Countdown, formatRemaining } from "@/registry/dxbh-ui/ui/countdown/countdown";
+import { formatRelative, formatUtc, LocalTime, RelativeTime } from "@/registry/dxbh-ui/ui/local-time/local-time";
 
 const START = Date.UTC(2026, 10, 28, 12, 0, 0);
 

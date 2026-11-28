@@ -4,8 +4,8 @@ import { entries } from "@/content/generated";
 import { absoluteUrl, docPath, errorOgImagePath, noIndex, OG_SIZE } from "@/lib/seo";
 import { REPO_URL } from "@/lib/site";
 
-const description = "This page isn't part of hone. Browse the component catalog, open a popular component, or read the polish bar.";
-const image = { url: absoluteUrl(errorOgImagePath("404")), alt: "hone: page not found", ...OG_SIZE };
+const description = "This page isn't part of dxbh-ui. Browse the component catalog, open a popular component, or read the polish bar.";
+const image = { url: absoluteUrl(errorOgImagePath("404")), alt: "dxbh-ui: page not found", ...OG_SIZE };
 
 // Next also injects noindex for not-found responses; this makes it explicit
 // and stops the page from inheriting the home canonical.
@@ -13,8 +13,8 @@ export const metadata: Metadata = {
   title: "Page not found",
   description,
   robots: noIndex,
-  openGraph: { type: "website", title: "Page not found · hone", description, images: [image] },
-  twitter: { card: "summary_large_image", title: "Page not found · hone", description, images: [image.url] },
+  openGraph: { type: "website", title: "Page not found · dxbh-ui", description, images: [image] },
+  twitter: { card: "summary_large_image", title: "Page not found · dxbh-ui", description, images: [image.url] },
 };
 
 // Server-only on purpose: the root not-found ships with every route, so it
@@ -37,7 +37,7 @@ export default function NotFound() {
           Page not found
         </h1>
         <p className="max-w-lg text-sm text-pretty text-muted-foreground">
-          The page you asked for isn&rsquo;t part of hone. It may have been renamed, folded into another component,
+          The page you asked for isn&rsquo;t part of dxbh-ui. It may have been renamed, folded into another component,
           or the link has a typo. Every component lives at <code className="font-mono">/docs/</code> followed by its
           name, so start from the catalog, open a popular component below, or read the polish bar every component
           meets.

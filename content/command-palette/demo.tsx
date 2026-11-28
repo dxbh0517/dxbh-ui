@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { FilePlus, Folder, LayoutGrid, Moon, Search, Settings, Users } from "lucide-react";
-import { CommandPalette, type CommandGroup } from "@/registry/hone/ui/command-palette/command-palette";
+import { CommandPalette, type CommandGroup } from "@/registry/dxbh-ui/ui/command-palette/command-palette";
 
 const groups: CommandGroup[] = [
   {

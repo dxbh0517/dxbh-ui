@@ -6,7 +6,7 @@ import {
   PALETTE_EXIT_MS,
   type CommandGroup,
   type CommandPaletteProps,
-} from "@/registry/hone/ui/command-palette/command-palette";
+} from "@/registry/dxbh-ui/ui/command-palette/command-palette";
 
 const groups: CommandGroup[] = [
   {

@@ -1,0 +1,9 @@
+{
+  "name": "local-time",
+  "type": "registry:ui",
+  "title": "Local Time",
+  "description": "Timestamps in the viewer's time zone, and relative times, with a stable UTC server render inside time dateTime.",
+  "dependencies": [],
+  "registryDependencies": ["@dxbh-ui/utils", "@dxbh-ui/use-client-value", "@dxbh-ui/use-now"],
+  "files": [{ "path": "local-time.tsx", "type": "registry:ui" }]
+}

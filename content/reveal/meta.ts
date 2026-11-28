@@ -16,7 +16,7 @@ export const meta = defineMeta({
     "Visible by default. Without JS, or before hydration, content is simply there; motion is progressive enhancement.",
     "View timeline first, so supporting browsers run it on the compositor with no JS. Others get a one-shot IntersectionObserver.",
     "Anything already on screen at hydration is left alone instead of being hidden and re-shown.",
-    "Travel cut from 40–44px with 10px blur to a 12px rise with opacity, on the hone ease-out curve. Blur is gone: it's expensive while scrolling.",
+    "Travel cut from 40–44px with 10px blur to a 12px rise with opacity, on the dxbh-ui ease-out curve. Blur is gone: it's expensive while scrolling.",
     "RevealGroup staggers children 50ms apart (stagger prop, 40–60ms reads as one gesture) and stops adding delay after six items so long lists never wait.",
     "Reduced motion means none: no fade, no rise. The OS setting and data-reduce-motion on <html> both count.",
     "The stylesheet is a React 19 hoisted <style>, rendered once however many Reveals mount. No global CSS to install.",

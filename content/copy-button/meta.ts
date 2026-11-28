@@ -10,7 +10,7 @@ export const meta = defineMeta({
   polishNotes: [
     "Analytics coupling removed; an onCopy callback reports the copied text instead.",
     "Icon swap is a cross-fade with 2px blur and scale 0.95 → 1, never from scale 0.",
-    "Press feedback at active:scale-[0.97] with the press duration token and the hone ease-out curve.",
+    "Press feedback at active:scale-[0.97] with the press duration token and the dxbh-ui ease-out curve.",
     "Only transform, opacity and filter animate. Hover colour changes are instant.",
     "Result announced through an aria-live status region; the accessible name stays stable.",
     "Labelled variant stacks both labels in one grid cell so the width never jumps.",

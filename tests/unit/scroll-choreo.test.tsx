@@ -1,6 +1,6 @@
 import { render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { ScrollChoreo } from "@/registry/hone/ui/scroll-choreo/scroll-choreo";
+import { ScrollChoreo } from "@/registry/dxbh-ui/ui/scroll-choreo/scroll-choreo";
 
 const setMotion = (reduce: boolean) =>
   vi.stubGlobal(

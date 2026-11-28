@@ -1,9 +1,9 @@
 "use client";
 
 import { useId, useRef, useState, type KeyboardEvent } from "react";
-import { useClientValue } from "@/registry/hone/hooks/use-client-value";
-import { CopyButton } from "@/registry/hone/ui/copy-button/copy-button";
-import { cn } from "@/registry/hone/lib/utils";
+import { useClientValue } from "@/registry/dxbh-ui/hooks/use-client-value";
+import { CopyButton } from "@/registry/dxbh-ui/ui/copy-button/copy-button";
+import { cn } from "@/registry/dxbh-ui/lib/utils";
 import { installCommand, registriesSnippet, SITE_URL, urlInstallCommand } from "@/lib/site";
 
 const TABS = ["Namespace", "URL", "Manual"] as const;
@@ -74,14 +74,14 @@ export function InstallTabs({
           <>
             <Line value={installCommand(name)} />
             <p className="text-muted-foreground">
-              Add the <code className="font-mono text-foreground">@hone</code> registry to <code className="font-mono text-foreground">components.json</code> once:
+              Add the <code className="font-mono text-foreground">@dxbh-ui</code> registry to <code className="font-mono text-foreground">components.json</code> once:
             </p>
             <Snippet value={registriesSnippet(site)} />
           </>
         ) : tab === "URL" ? (
           <>
             <Line value={urlInstallCommand(site, name)} />
-            <p className="text-muted-foreground">No configuration needed. Registry dependencies still resolve through the <code className="font-mono text-foreground">@hone</code> namespace.</p>
+            <p className="text-muted-foreground">No configuration needed. Registry dependencies still resolve through the <code className="font-mono text-foreground">@dxbh-ui</code> namespace.</p>
           </>
         ) : (
           <ol className="list-decimal space-y-2 pl-5 text-muted-foreground">

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { changeDirection, EMPTY_VALUE, formatChange, formatValue, percentChange } from "@/registry/hone/lib/chart-format";
+import { changeDirection, EMPTY_VALUE, formatChange, formatValue, percentChange } from "@/registry/dxbh-ui/lib/chart-format";
 
 describe("formatValue", () => {
   it("formats each kind", () => {

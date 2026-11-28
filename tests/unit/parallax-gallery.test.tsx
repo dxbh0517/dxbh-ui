@@ -1,6 +1,6 @@
 import { render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
-import { dealColumns, ParallaxGallery } from "@/registry/hone/ui/parallax-gallery/parallax-gallery";
+import { dealColumns, ParallaxGallery } from "@/registry/dxbh-ui/ui/parallax-gallery/parallax-gallery";
 
 const photos = Array.from({ length: 7 }, (_, i) => ({ src: `/p${i}.jpg`, alt: `Photo ${i}` }));
 

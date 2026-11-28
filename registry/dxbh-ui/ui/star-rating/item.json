@@ -1,0 +1,9 @@
+{
+  "name": "star-rating",
+  "type": "registry:ui",
+  "title": "Star Rating",
+  "description": "Star rating slider with 1:1 pointer scrubbing, commit on release, configurable max and step, plus a read-only RatingDisplay.",
+  "dependencies": ["lucide-react"],
+  "registryDependencies": ["@dxbh-ui/utils", "@dxbh-ui/style"],
+  "files": [{ "path": "star-rating.tsx", "type": "registry:ui" }]
+}

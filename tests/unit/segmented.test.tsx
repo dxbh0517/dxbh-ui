@@ -1,6 +1,6 @@
 import { fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
-import { Segmented } from "@/registry/hone/ui/segmented/segmented";
+import { Segmented } from "@/registry/dxbh-ui/ui/segmented/segmented";
 
 const options = [
   { value: "a", label: "Alpha" },

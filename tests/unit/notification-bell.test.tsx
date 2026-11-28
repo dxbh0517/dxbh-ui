@@ -4,7 +4,7 @@ import {
   BELL_EXIT_MS,
   NotificationBell,
   type Notification,
-} from "@/registry/hone/ui/notification-bell/notification-bell";
+} from "@/registry/dxbh-ui/ui/notification-bell/notification-bell";
 
 const items: Notification[] = [
   { id: "1", title: "Review requested", body: "Waiting on you", href: "/review", time: "2m" },

@@ -1,6 +1,6 @@
 import { codeToHtml } from "shiki";
-import { CopyButton } from "@/registry/hone/ui/copy-button/copy-button";
-import { cn } from "@/registry/hone/lib/utils";
+import { CopyButton } from "@/registry/dxbh-ui/ui/copy-button/copy-button";
+import { cn } from "@/registry/dxbh-ui/lib/utils";
 
 const langFor = (filename: string) => {
   const ext = filename.split(".").pop() ?? "";

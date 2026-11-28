@@ -9,7 +9,7 @@ import {
   seriesToPoints,
   smoothPath,
   valueToY,
-} from "@/registry/hone/lib/chart-geometry";
+} from "@/registry/dxbh-ui/lib/chart-geometry";
 
 describe("chartDomain", () => {
   it("adds more headroom below than above", () => {

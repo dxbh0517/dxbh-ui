@@ -2,9 +2,9 @@ import { ImageResponse } from "next/og";
 import { entries, getEntry } from "@/content/generated";
 import { clampDescription, OG_SIZE, ogText, siteHost } from "@/lib/seo";
 import { NAMESPACE } from "@/lib/site";
-import { OgDocCard } from "@/registry/hone/ui/og-image/og-image";
+import { OgDocCard } from "@/registry/dxbh-ui/ui/og-image/og-image";
 
-export const alt = "Component card from the hone registry";
+export const alt = "Component card from the dxbh-ui registry";
 export const size = OG_SIZE;
 export const contentType = "image/png";
 export const dynamicParams = false;

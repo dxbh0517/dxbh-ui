@@ -1,8 +1,8 @@
 "use client";
 
 import { useLayoutEffect, useRef, useState } from "react";
-import { Segmented } from "@/registry/hone/ui/segmented/segmented";
-import { OG_SIZE, renderOgTree } from "@/registry/hone/ui/og-image/og-image";
+import { Segmented } from "@/registry/dxbh-ui/ui/segmented/segmented";
+import { OG_SIZE, renderOgTree } from "@/registry/dxbh-ui/ui/og-image/og-image";
 
 type Variant = "home" | "doc" | "404" | "500";
 const variants = [
@@ -16,7 +16,7 @@ function tree(variant: Variant) {
   switch (variant) {
     case "home":
       return renderOgTree("home", {
-        title: "Components, honed.",
+        title: "Components, finished.",
         description: "A shadcn registry of interface pieces with the polish already done.",
       });
     case "doc":

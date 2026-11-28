@@ -8,10 +8,10 @@ import "./globals.css";
 // inherits the home canonical), and opengraph-image files supply the cards.
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: SITE_TITLE, template: "%s · hone" },
+  title: { default: SITE_TITLE, template: "%s · dxbh-ui" },
   description: SITE_DESCRIPTION,
   applicationName: SITE_NAME,
-  authors: [{ name: "hone", url: REPO_URL }],
+  authors: [{ name: "dxbh-ui", url: REPO_URL }],
   creator: SITE_NAME,
   openGraph: {
     type: "website",

@@ -1,6 +1,6 @@
 import { render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
-import { PhotoRail } from "@/registry/hone/ui/photo-rail/photo-rail";
+import { PhotoRail } from "@/registry/dxbh-ui/ui/photo-rail/photo-rail";
 
 const photos = Array.from({ length: 5 }, (_, i) => ({ src: `/p${i}.jpg`, alt: `Photo ${i}` }));
 

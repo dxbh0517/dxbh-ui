@@ -15,7 +15,7 @@ export const meta = defineMeta({
     "Server and hydration render the UTC end date in <time dateTime>, then swap to time left, with no hydration mismatch.",
     "Urgency pairs the --negative colour with the text itself, so meaning never depends on colour alone.",
     "Minute precision rounds up so the last minute reads “1m left”, never “0m left”; opt into seconds with precision=\"second\".",
-    "Product-specific warning colours replaced with the shadcn palette and hone status tokens; onEnd and format hooks added.",
+    "Product-specific warning colours replaced with the shadcn palette and dxbh-ui status tokens; onEnd and format hooks added.",
   ],
   props: [
     { name: "to", type: "Date | string | number", required: true, description: "When it ends." },

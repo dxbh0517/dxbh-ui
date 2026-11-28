@@ -1,9 +1,0 @@
-{
-  "name": "tier-slider",
-  "type": "registry:ui",
-  "title": "Tier Slider",
-  "description": "Native range input that snaps between price tiers, with a blurred price cross-fade and a 0.97 thumb press.",
-  "dependencies": [],
-  "registryDependencies": ["@hone/utils", "@hone/style", "@hone/use-reduced-motion"],
-  "files": [{ "path": "tier-slider.tsx", "type": "registry:ui" }]
-}

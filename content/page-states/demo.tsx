@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Inbox } from "lucide-react";
-import { EmptyState, ErrorState, LoadingState } from "@/registry/hone/ui/page-states/page-states";
+import { EmptyState, ErrorState, LoadingState } from "@/registry/dxbh-ui/ui/page-states/page-states";
 
 const states = ["loading", "empty", "error"] as const;
 type State = (typeof states)[number];
