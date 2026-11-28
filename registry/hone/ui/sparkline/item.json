@@ -1,0 +1,9 @@
+{
+  "name": "sparkline",
+  "type": "registry:ui",
+  "title": "Sparkline",
+  "description": "A bare, server-renderable trend line with a round end marker and positive/negative tones. No chart library.",
+  "dependencies": [],
+  "registryDependencies": ["@hone/utils", "@hone/chart-geometry", "@hone/style"],
+  "files": [{ "path": "sparkline.tsx", "type": "registry:ui" }]
+}

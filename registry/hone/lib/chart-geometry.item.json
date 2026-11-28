@@ -1,0 +1,14 @@
+{
+  "name": "chart-geometry",
+  "type": "registry:lib",
+  "title": "Chart geometry",
+  "description": "Pure, dependency-free chart maths: padded domains, unit-box points, smooth and area paths, scrub index and axis label picking.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "files": [{ "path": "chart-geometry.ts", "type": "registry:lib" }],
+  "meta": {
+    "sources": [
+      { "repo": "Vesrelle", "path": "lib/charts/geometry.ts", "sha": "4619651f805b58c148c5a8eb9a4148ed261bb38e" }
+    ]
+  }
+}

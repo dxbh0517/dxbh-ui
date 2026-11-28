@@ -8,6 +8,8 @@ Where each hone item was extracted from. Every item was rewritten to the hone po
 | Item | Kind | Repo | Path | Commit |
 | --- | --- | --- | --- | --- |
 | `@hone/style` | style | (original) | | |
+| `@hone/chart-format` | lib | Vesrelle | `lib/charts/format.ts` | `4619651` |
+| `@hone/chart-geometry` | lib | Vesrelle | `lib/charts/geometry.ts` | `4619651` |
 | `@hone/spring` | lib | Kanshelf | `web/src/components/home/use-snap-track.ts` | `e889ab6` |
 | `@hone/utils` | lib | (original) | | |
 | `@hone/use-client-value` | hook | anidub | `apps/web/src/hooks/use-client-value.ts` | `a950c62` |
@@ -19,7 +21,14 @@ Where each hone item was extracted from. Every item was rewritten to the hone po
 | `@hone/command-palette` | ui | anidub | `apps/web/src/components/spotlight-search.tsx` | `a950c62` |
 | `@hone/command-palette` | ui | Vesrelle | `components/layout/command-palette.tsx` | `4619651` |
 | `@hone/copy-button` | ui | anidub | `apps/web/src/components/ui/copy-button.tsx` | `a950c62` |
+| `@hone/data-table` | ui | Vesrelle | `components/data/data-table.tsx` | `4619651` |
+| `@hone/delta` | ui | Vesrelle | `components/data/delta.tsx` | `4619651` |
+| `@hone/meter` | ui | Vesrelle | `components/data/meter.tsx` | `4619651` |
 | `@hone/notification-bell` | ui | Vesrelle | `components/layout/notification-bell.tsx` | `4619651` |
+| `@hone/panel` | ui | Vesrelle | `components/data/panel.tsx` | `4619651` |
 | `@hone/segmented` | ui | Kanshelf | `web/src/components/kanshelf/segmented.tsx` | `e889ab6` |
+| `@hone/sparkline` | ui | Vesrelle | `components/data/sparkline.tsx` | `4619651` |
 | `@hone/star-rating` | ui | Kanshelf | `web/src/components/kanshelf/star-rating.tsx` | `e889ab6` |
+| `@hone/stat` | ui | Vesrelle | `components/data/stat.tsx` | `4619651` |
 | `@hone/tier-slider` | ui | moments-website | `components/billing/seating-pricing-slider.tsx` | `f1d46a9` |
+| `@hone/trend-chart` | ui | Vesrelle | `components/data/trend-chart.tsx` | `4619651` |

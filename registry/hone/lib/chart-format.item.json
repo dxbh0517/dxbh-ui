@@ -1,0 +1,14 @@
+{
+  "name": "chart-format",
+  "type": "registry:lib",
+  "title": "Chart format",
+  "description": "Cached Intl number formatting for data components, plus percent change helpers that return null instead of lying.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "files": [{ "path": "chart-format.ts", "type": "registry:lib" }],
+  "meta": {
+    "sources": [
+      { "repo": "Vesrelle", "path": "lib/charts/format.ts", "sha": "4619651f805b58c148c5a8eb9a4148ed261bb38e" }
+    ]
+  }
+}

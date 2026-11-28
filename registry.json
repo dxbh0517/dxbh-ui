@@ -64,6 +64,34 @@
       }
     },
     {
+      "name": "chart-format",
+      "type": "registry:lib",
+      "title": "Chart format",
+      "description": "Cached Intl number formatting for data components, plus percent change helpers that return null instead of lying.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/hone/lib/chart-format.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "chart-geometry",
+      "type": "registry:lib",
+      "title": "Chart geometry",
+      "description": "Pure, dependency-free chart maths: padded domains, unit-box points, smooth and area paths, scrub index and axis label picking.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/hone/lib/chart-geometry.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
       "name": "spring",
       "type": "registry:lib",
       "title": "spring",
@@ -192,6 +220,62 @@
       ]
     },
     {
+      "name": "data-table",
+      "type": "registry:ui",
+      "title": "Data Table",
+      "description": "Table primitives for figures: sticky header with a scroll-edge fade, side fades only while there's more to scroll, aria-sort headers and tabular digits.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "@hone/utils",
+        "@hone/style"
+      ],
+      "files": [
+        {
+          "path": "registry/hone/ui/data-table/data-table.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "delta",
+      "type": "registry:ui",
+      "title": "Delta",
+      "description": "A signed change with separate direction and sentiment, an arrow glyph so meaning never rests on colour, and a spoken direction.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "@hone/utils",
+        "@hone/style"
+      ],
+      "files": [
+        {
+          "path": "registry/hone/ui/delta/delta.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "meter",
+      "type": "registry:ui",
+      "title": "Meter",
+      "description": "A hairline share-of-a-whole bar with an expected-position tick. The fill scales from the left on the compositor, never animates width.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@hone/utils",
+        "@hone/chart-geometry",
+        "@hone/style"
+      ],
+      "files": [
+        {
+          "path": "registry/hone/ui/meter/meter.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "notification-bell",
       "type": "registry:ui",
       "title": "Notification Bell",
@@ -211,6 +295,22 @@
       ]
     },
     {
+      "name": "panel",
+      "type": "registry:ui",
+      "title": "Panel",
+      "description": "A report card whose sections split on hairlines instead of nesting cards, with a shared title-and-meta heading.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@hone/utils"
+      ],
+      "files": [
+        {
+          "path": "registry/hone/ui/panel/panel.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "segmented",
       "type": "registry:ui",
       "title": "Segmented",
@@ -224,6 +324,24 @@
       "files": [
         {
           "path": "registry/hone/ui/segmented/segmented.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sparkline",
+      "type": "registry:ui",
+      "title": "Sparkline",
+      "description": "A bare, server-renderable trend line with a round end marker and positive/negative tones. No chart library.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@hone/utils",
+        "@hone/chart-geometry",
+        "@hone/style"
+      ],
+      "files": [
+        {
+          "path": "registry/hone/ui/sparkline/sparkline.tsx",
           "type": "registry:ui"
         }
       ]
@@ -248,6 +366,24 @@
       ]
     },
     {
+      "name": "stat",
+      "type": "registry:ui",
+      "title": "Stat",
+      "description": "Label, tabular figure and delta, plus a hairline StatStrip and a dense StatRow. The figure ticks only when it changes on the client.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@hone/utils",
+        "@hone/delta",
+        "@hone/style"
+      ],
+      "files": [
+        {
+          "path": "registry/hone/ui/stat/stat.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "tier-slider",
       "type": "registry:ui",
       "title": "Tier Slider",
@@ -261,6 +397,25 @@
       "files": [
         {
           "path": "registry/hone/ui/tier-slider/tier-slider.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "trend-chart",
+      "type": "registry:ui",
+      "title": "Trend Chart",
+      "description": "A smoothed line chart with no chart library: 1:1 crosshair, a tooltip that skips its fade once warm, arrow-key inspection and a polite readout.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@hone/utils",
+        "@hone/chart-geometry",
+        "@hone/chart-format",
+        "@hone/style"
+      ],
+      "files": [
+        {
+          "path": "registry/hone/ui/trend-chart/trend-chart.tsx",
           "type": "registry:ui"
         }
       ]
