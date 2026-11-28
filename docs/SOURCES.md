@@ -32,6 +32,12 @@ Where each hone item was extracted from. Every item was rewritten to the hone po
 | `@hone/page-states` | ui | Kanshelf | `web/src/components/kanshelf/page-states.tsx` | `e889ab6` |
 | `@hone/page-states` | ui | Kanshelf | `web/src/components/ui/skeleton.tsx` | `e889ab6` |
 | `@hone/panel` | ui | Vesrelle | `components/data/panel.tsx` | `4619651` |
+| `@hone/parallax-gallery` | ui | moments-website | `components/marketing/gallery-parallax-section.tsx` | `f1d46a9` |
+| `@hone/photo-rail` | ui | moments-website | `components/marketing/hero-photo-rail.tsx` | `f1d46a9` |
+| `@hone/reveal` | ui | moments-website | `components/marketing/scroll-reveal.tsx` | `f1d46a9` |
+| `@hone/reveal` | ui | aurora | `components/main/reveal.tsx` | `b587f66` |
+| `@hone/reveal` | ui | auptera-nuxt | `src/components/RevealGrid.tsx` | `eebdbfe` |
+| `@hone/scroll-choreo` | ui | anchor | `src/components/motion/PageMotion.tsx` | `aec8105` |
 | `@hone/segmented` | ui | Kanshelf | `web/src/components/kanshelf/segmented.tsx` | `e889ab6` |
 | `@hone/sparkline` | ui | Vesrelle | `components/data/sparkline.tsx` | `4619651` |
 | `@hone/star-rating` | ui | Kanshelf | `web/src/components/kanshelf/star-rating.tsx` | `e889ab6` |
