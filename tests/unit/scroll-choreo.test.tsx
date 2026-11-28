@@ -41,4 +41,20 @@ describe("ScrollChoreo", () => {
     unmount();
     expect(title.style.opacity).not.toBe("0");
   });
+
+  it("accepts a parent scroll box as a string selector without throwing", () => {
+    setMotion(false);
+    const warn = vi.spyOn(console, "warn").mockImplementation(() => {});
+    expect(() =>
+      render(
+        <div id="outer-scroller">
+          <ScrollChoreo scroller="#outer-scroller" as="section" aria-label="nested">
+            <p data-choreo="rise">Inside</p>
+          </ScrollChoreo>
+        </div>,
+      ),
+    ).not.toThrow();
+    expect(warn.mock.calls.flat().join(" ")).not.toMatch(/Element not found/i);
+    warn.mockRestore();
+  });
 });
