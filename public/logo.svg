@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" role="img" aria-label="dxbh-ui">
+  <!--
+    dxbh-ui mark: a rounded tile with a geometric "d" — the stem and bowl
+    read as a UI panel, sharp enough to hold at 16px.
+  -->
+  <style>
+    .tile { fill: #111111; }
+    .ink { fill: #f5f5f5; }
+    @media (prefers-color-scheme: dark) {
+      .tile { fill: #f5f5f5; }
+      .ink { fill: #111111; }
+    }
+  </style>
+  <rect class="tile" width="32" height="32" rx="8" />
+  <!-- stem -->
+  <rect class="ink" x="9" y="7" width="3.25" height="18" rx="0.5" />
+  <!-- bowl (outer) -->
+  <path
+    class="ink"
+    fill-rule="evenodd"
+    d="M12.25 7H16c5.247 0 9 3.582 9 9s-3.753 9-9 9h-3.75V7Zm3.25 3.25V21.75H16c3.314 0 5.75-2.574 5.75-5.75S19.314 10.25 16 10.25h-.5Z"
+  />
+</svg>
