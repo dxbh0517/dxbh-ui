@@ -20,3 +20,6 @@ Where each hone item was extracted from. Every item was rewritten to the hone po
 | `@hone/command-palette` | ui | Vesrelle | `components/layout/command-palette.tsx` | `4619651` |
 | `@hone/copy-button` | ui | anidub | `apps/web/src/components/ui/copy-button.tsx` | `a950c62` |
 | `@hone/notification-bell` | ui | Vesrelle | `components/layout/notification-bell.tsx` | `4619651` |
+| `@hone/segmented` | ui | Kanshelf | `web/src/components/kanshelf/segmented.tsx` | `e889ab6` |
+| `@hone/star-rating` | ui | Kanshelf | `web/src/components/kanshelf/star-rating.tsx` | `e889ab6` |
+| `@hone/tier-slider` | ui | moments-website | `components/billing/seating-pricing-slider.tsx` | `f1d46a9` |

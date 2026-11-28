@@ -7,6 +7,12 @@ import { meta as meta1 } from "./copy-button/meta";
 import Demo1 from "./copy-button/demo";
 import { meta as meta2 } from "./notification-bell/meta";
 import Demo2 from "./notification-bell/demo";
+import { meta as meta3 } from "./segmented/meta";
+import Demo3 from "./segmented/demo";
+import { meta as meta4 } from "./star-rating/meta";
+import Demo4 from "./star-rating/demo";
+import { meta as meta5 } from "./tier-slider/meta";
+import Demo5 from "./tier-slider/demo";
 
 export const entries: Entry[] = [
   {
@@ -32,6 +38,30 @@ export const entries: Entry[] = [
     demoFile: "content/notification-bell/demo.tsx",
     dependencies: ["lucide-react"],
     registryDependencies: ["@hone/utils","@hone/style"],
+  },
+  {
+    meta: meta3,
+    Demo: Demo3,
+    files: ["registry/hone/ui/segmented/segmented.tsx"],
+    demoFile: "content/segmented/demo.tsx",
+    dependencies: [],
+    registryDependencies: ["@hone/utils","@hone/style","@hone/use-reduced-motion"],
+  },
+  {
+    meta: meta4,
+    Demo: Demo4,
+    files: ["registry/hone/ui/star-rating/star-rating.tsx"],
+    demoFile: "content/star-rating/demo.tsx",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["@hone/utils","@hone/style"],
+  },
+  {
+    meta: meta5,
+    Demo: Demo5,
+    files: ["registry/hone/ui/tier-slider/tier-slider.tsx"],
+    demoFile: "content/tier-slider/demo.tsx",
+    dependencies: [],
+    registryDependencies: ["@hone/utils","@hone/style","@hone/use-reduced-motion"],
   },
 ];
 
