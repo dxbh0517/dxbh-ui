@@ -23,18 +23,26 @@ import { meta as meta9 } from "./page-states/meta";
 import Demo9 from "./page-states/demo";
 import { meta as meta10 } from "./panel/meta";
 import Demo10 from "./panel/demo";
-import { meta as meta11 } from "./segmented/meta";
-import Demo11 from "./segmented/demo";
-import { meta as meta12 } from "./sparkline/meta";
-import Demo12 from "./sparkline/demo";
-import { meta as meta13 } from "./star-rating/meta";
-import Demo13 from "./star-rating/demo";
-import { meta as meta14 } from "./stat/meta";
-import Demo14 from "./stat/demo";
-import { meta as meta15 } from "./tier-slider/meta";
-import Demo15 from "./tier-slider/demo";
-import { meta as meta16 } from "./trend-chart/meta";
-import Demo16 from "./trend-chart/demo";
+import { meta as meta11 } from "./reveal/meta";
+import Demo11 from "./reveal/demo";
+import { meta as meta12 } from "./segmented/meta";
+import Demo12 from "./segmented/demo";
+import { meta as meta13 } from "./sparkline/meta";
+import Demo13 from "./sparkline/demo";
+import { meta as meta14 } from "./star-rating/meta";
+import Demo14 from "./star-rating/demo";
+import { meta as meta15 } from "./stat/meta";
+import Demo15 from "./stat/demo";
+import { meta as meta16 } from "./tier-slider/meta";
+import Demo16 from "./tier-slider/demo";
+import { meta as meta17 } from "./trend-chart/meta";
+import Demo17 from "./trend-chart/demo";
+import { meta as meta18 } from "./parallax-gallery/meta";
+import Demo18 from "./parallax-gallery/demo";
+import { meta as meta19 } from "./photo-rail/meta";
+import Demo19 from "./photo-rail/demo";
+import { meta as meta20 } from "./scroll-choreo/meta";
+import Demo20 from "./scroll-choreo/demo";
 
 export const entries: Entry[] = [
   {
@@ -128,50 +136,82 @@ export const entries: Entry[] = [
   {
     meta: meta11,
     Demo: Demo11,
-    files: ["registry/hone/ui/segmented/segmented.tsx"],
-    demoFile: "content/segmented/demo.tsx",
+    files: ["registry/hone/ui/reveal/reveal.tsx"],
+    demoFile: "content/reveal/demo.tsx",
     dependencies: [],
     registryDependencies: ["@hone/utils","@hone/style","@hone/use-reduced-motion"],
   },
   {
     meta: meta12,
     Demo: Demo12,
+    files: ["registry/hone/ui/segmented/segmented.tsx"],
+    demoFile: "content/segmented/demo.tsx",
+    dependencies: [],
+    registryDependencies: ["@hone/utils","@hone/style","@hone/use-reduced-motion"],
+  },
+  {
+    meta: meta13,
+    Demo: Demo13,
     files: ["registry/hone/ui/sparkline/sparkline.tsx"],
     demoFile: "content/sparkline/demo.tsx",
     dependencies: [],
     registryDependencies: ["@hone/utils","@hone/chart-geometry","@hone/style"],
   },
   {
-    meta: meta13,
-    Demo: Demo13,
+    meta: meta14,
+    Demo: Demo14,
     files: ["registry/hone/ui/star-rating/star-rating.tsx"],
     demoFile: "content/star-rating/demo.tsx",
     dependencies: ["lucide-react"],
     registryDependencies: ["@hone/utils","@hone/style"],
   },
   {
-    meta: meta14,
-    Demo: Demo14,
+    meta: meta15,
+    Demo: Demo15,
     files: ["registry/hone/ui/stat/stat.tsx"],
     demoFile: "content/stat/demo.tsx",
     dependencies: [],
     registryDependencies: ["@hone/utils","@hone/delta","@hone/style"],
   },
   {
-    meta: meta15,
-    Demo: Demo15,
+    meta: meta16,
+    Demo: Demo16,
     files: ["registry/hone/ui/tier-slider/tier-slider.tsx"],
     demoFile: "content/tier-slider/demo.tsx",
     dependencies: [],
     registryDependencies: ["@hone/utils","@hone/style","@hone/use-reduced-motion"],
   },
   {
-    meta: meta16,
-    Demo: Demo16,
+    meta: meta17,
+    Demo: Demo17,
     files: ["registry/hone/ui/trend-chart/trend-chart.tsx"],
     demoFile: "content/trend-chart/demo.tsx",
     dependencies: [],
     registryDependencies: ["@hone/utils","@hone/chart-geometry","@hone/chart-format","@hone/style"],
+  },
+  {
+    meta: meta18,
+    Demo: Demo18,
+    files: ["registry/hone/ui/parallax-gallery/parallax-gallery.tsx"],
+    demoFile: "content/parallax-gallery/demo.tsx",
+    dependencies: [],
+    registryDependencies: ["@hone/utils","@hone/style"],
+  },
+  {
+    meta: meta19,
+    Demo: Demo19,
+    files: ["registry/hone/ui/photo-rail/photo-rail.tsx"],
+    demoFile: "content/photo-rail/demo.tsx",
+    dependencies: [],
+    registryDependencies: ["@hone/utils","@hone/style"],
+  },
+  {
+    meta: meta20,
+    Demo: Demo20,
+    files: ["registry/hone/ui/scroll-choreo/scroll-choreo.tsx"],
+    demoFile: "content/scroll-choreo/demo.tsx",
+    dependencies: ["gsap"],
+    registryDependencies: ["@hone/utils","@hone/style","@hone/use-reduced-motion"],
   },
 ];
 
