@@ -5,28 +5,36 @@ import { meta as meta0 } from "./command-palette/meta";
 import Demo0 from "./command-palette/demo";
 import { meta as meta1 } from "./copy-button/meta";
 import Demo1 from "./copy-button/demo";
-import { meta as meta2 } from "./data-table/meta";
-import Demo2 from "./data-table/demo";
-import { meta as meta3 } from "./delta/meta";
-import Demo3 from "./delta/demo";
-import { meta as meta4 } from "./meter/meta";
-import Demo4 from "./meter/demo";
-import { meta as meta5 } from "./notification-bell/meta";
-import Demo5 from "./notification-bell/demo";
-import { meta as meta6 } from "./panel/meta";
-import Demo6 from "./panel/demo";
-import { meta as meta7 } from "./segmented/meta";
-import Demo7 from "./segmented/demo";
-import { meta as meta8 } from "./sparkline/meta";
-import Demo8 from "./sparkline/demo";
-import { meta as meta9 } from "./star-rating/meta";
-import Demo9 from "./star-rating/demo";
-import { meta as meta10 } from "./stat/meta";
-import Demo10 from "./stat/demo";
-import { meta as meta11 } from "./tier-slider/meta";
-import Demo11 from "./tier-slider/demo";
-import { meta as meta12 } from "./trend-chart/meta";
-import Demo12 from "./trend-chart/demo";
+import { meta as meta2 } from "./countdown/meta";
+import Demo2 from "./countdown/demo";
+import { meta as meta3 } from "./data-table/meta";
+import Demo3 from "./data-table/demo";
+import { meta as meta4 } from "./delta/meta";
+import Demo4 from "./delta/demo";
+import { meta as meta5 } from "./disclosure/meta";
+import Demo5 from "./disclosure/demo";
+import { meta as meta6 } from "./local-time/meta";
+import Demo6 from "./local-time/demo";
+import { meta as meta7 } from "./meter/meta";
+import Demo7 from "./meter/demo";
+import { meta as meta8 } from "./notification-bell/meta";
+import Demo8 from "./notification-bell/demo";
+import { meta as meta9 } from "./page-states/meta";
+import Demo9 from "./page-states/demo";
+import { meta as meta10 } from "./panel/meta";
+import Demo10 from "./panel/demo";
+import { meta as meta11 } from "./segmented/meta";
+import Demo11 from "./segmented/demo";
+import { meta as meta12 } from "./sparkline/meta";
+import Demo12 from "./sparkline/demo";
+import { meta as meta13 } from "./star-rating/meta";
+import Demo13 from "./star-rating/demo";
+import { meta as meta14 } from "./stat/meta";
+import Demo14 from "./stat/demo";
+import { meta as meta15 } from "./tier-slider/meta";
+import Demo15 from "./tier-slider/demo";
+import { meta as meta16 } from "./trend-chart/meta";
+import Demo16 from "./trend-chart/demo";
 
 export const entries: Entry[] = [
   {
@@ -48,86 +56,118 @@ export const entries: Entry[] = [
   {
     meta: meta2,
     Demo: Demo2,
+    files: ["registry/hone/ui/countdown/countdown.tsx"],
+    demoFile: "content/countdown/demo.tsx",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["@hone/utils","@hone/style","@hone/use-now","@hone/local-time"],
+  },
+  {
+    meta: meta3,
+    Demo: Demo3,
     files: ["registry/hone/ui/data-table/data-table.tsx"],
     demoFile: "content/data-table/demo.tsx",
     dependencies: ["lucide-react"],
     registryDependencies: ["@hone/utils","@hone/style"],
   },
   {
-    meta: meta3,
-    Demo: Demo3,
+    meta: meta4,
+    Demo: Demo4,
     files: ["registry/hone/ui/delta/delta.tsx"],
     demoFile: "content/delta/demo.tsx",
     dependencies: ["lucide-react"],
     registryDependencies: ["@hone/utils","@hone/style"],
   },
   {
-    meta: meta4,
-    Demo: Demo4,
+    meta: meta5,
+    Demo: Demo5,
+    files: ["registry/hone/ui/disclosure/disclosure.tsx"],
+    demoFile: "content/disclosure/demo.tsx",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["@hone/utils","@hone/style","@hone/use-reduced-motion"],
+  },
+  {
+    meta: meta6,
+    Demo: Demo6,
+    files: ["registry/hone/ui/local-time/local-time.tsx"],
+    demoFile: "content/local-time/demo.tsx",
+    dependencies: [],
+    registryDependencies: ["@hone/utils","@hone/use-client-value","@hone/use-now"],
+  },
+  {
+    meta: meta7,
+    Demo: Demo7,
     files: ["registry/hone/ui/meter/meter.tsx"],
     demoFile: "content/meter/demo.tsx",
     dependencies: [],
     registryDependencies: ["@hone/utils","@hone/chart-geometry","@hone/style"],
   },
   {
-    meta: meta5,
-    Demo: Demo5,
+    meta: meta8,
+    Demo: Demo8,
     files: ["registry/hone/ui/notification-bell/notification-bell.tsx"],
     demoFile: "content/notification-bell/demo.tsx",
     dependencies: ["lucide-react"],
     registryDependencies: ["@hone/utils","@hone/style"],
   },
   {
-    meta: meta6,
-    Demo: Demo6,
+    meta: meta9,
+    Demo: Demo9,
+    files: ["registry/hone/ui/page-states/page-states.tsx"],
+    demoFile: "content/page-states/demo.tsx",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["@hone/utils","@hone/style","@hone/use-reduced-motion"],
+  },
+  {
+    meta: meta10,
+    Demo: Demo10,
     files: ["registry/hone/ui/panel/panel.tsx"],
     demoFile: "content/panel/demo.tsx",
     dependencies: [],
     registryDependencies: ["@hone/utils"],
   },
   {
-    meta: meta7,
-    Demo: Demo7,
+    meta: meta11,
+    Demo: Demo11,
     files: ["registry/hone/ui/segmented/segmented.tsx"],
     demoFile: "content/segmented/demo.tsx",
     dependencies: [],
     registryDependencies: ["@hone/utils","@hone/style","@hone/use-reduced-motion"],
   },
   {
-    meta: meta8,
-    Demo: Demo8,
+    meta: meta12,
+    Demo: Demo12,
     files: ["registry/hone/ui/sparkline/sparkline.tsx"],
     demoFile: "content/sparkline/demo.tsx",
     dependencies: [],
     registryDependencies: ["@hone/utils","@hone/chart-geometry","@hone/style"],
   },
   {
-    meta: meta9,
-    Demo: Demo9,
+    meta: meta13,
+    Demo: Demo13,
     files: ["registry/hone/ui/star-rating/star-rating.tsx"],
     demoFile: "content/star-rating/demo.tsx",
     dependencies: ["lucide-react"],
     registryDependencies: ["@hone/utils","@hone/style"],
   },
   {
-    meta: meta10,
-    Demo: Demo10,
+    meta: meta14,
+    Demo: Demo14,
     files: ["registry/hone/ui/stat/stat.tsx"],
     demoFile: "content/stat/demo.tsx",
     dependencies: [],
     registryDependencies: ["@hone/utils","@hone/delta","@hone/style"],
   },
   {
-    meta: meta11,
-    Demo: Demo11,
+    meta: meta15,
+    Demo: Demo15,
     files: ["registry/hone/ui/tier-slider/tier-slider.tsx"],
     demoFile: "content/tier-slider/demo.tsx",
     dependencies: [],
     registryDependencies: ["@hone/utils","@hone/style","@hone/use-reduced-motion"],
   },
   {
-    meta: meta12,
-    Demo: Demo12,
+    meta: meta16,
+    Demo: Demo16,
     files: ["registry/hone/ui/trend-chart/trend-chart.tsx"],
     demoFile: "content/trend-chart/demo.tsx",
     dependencies: [],
