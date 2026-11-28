@@ -1,0 +1,9 @@
+{
+  "name": "parallax-gallery",
+  "type": "registry:ui",
+  "title": "Parallax Gallery",
+  "description": "Photo columns that drift at different speeds on a CSS view timeline. No JS, static under reduced motion, bring your own image component.",
+  "dependencies": [],
+  "registryDependencies": ["@hone/utils", "@hone/style"],
+  "files": [{ "path": "parallax-gallery.tsx", "type": "registry:ui" }]
+}

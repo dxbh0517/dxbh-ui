@@ -1,0 +1,9 @@
+{
+  "name": "photo-rail",
+  "type": "registry:ui",
+  "title": "Photo Rail",
+  "description": "A fanned rail of overlapping photo cards with a transform-only entrance and a hover-gated straighten. Bring your own image component.",
+  "dependencies": [],
+  "registryDependencies": ["@hone/utils", "@hone/style"],
+  "files": [{ "path": "photo-rail.tsx", "type": "registry:ui" }]
+}
