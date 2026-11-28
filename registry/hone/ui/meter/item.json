@@ -1,0 +1,9 @@
+{
+  "name": "meter",
+  "type": "registry:ui",
+  "title": "Meter",
+  "description": "A hairline share-of-a-whole bar with an expected-position tick. The fill scales from the left on the compositor, never animates width.",
+  "dependencies": [],
+  "registryDependencies": ["@hone/utils", "@hone/chart-geometry", "@hone/style"],
+  "files": [{ "path": "meter.tsx", "type": "registry:ui" }]
+}

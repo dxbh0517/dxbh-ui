@@ -1,0 +1,9 @@
+{
+  "name": "trend-chart",
+  "type": "registry:ui",
+  "title": "Trend Chart",
+  "description": "A smoothed line chart with no chart library: 1:1 crosshair, a tooltip that skips its fade once warm, arrow-key inspection and a polite readout.",
+  "dependencies": [],
+  "registryDependencies": ["@hone/utils", "@hone/chart-geometry", "@hone/chart-format", "@hone/style"],
+  "files": [{ "path": "trend-chart.tsx", "type": "registry:ui" }]
+}
