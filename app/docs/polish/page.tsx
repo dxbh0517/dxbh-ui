@@ -2,11 +2,16 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import type { Metadata } from "next";
 import { marked } from "marked";
+import { pageMetadata } from "@/lib/seo";
+import { POLISH_DESCRIPTION } from "./copy";
 
-export const metadata: Metadata = {
+// The card comes from ./opengraph-image.tsx.
+export const metadata: Metadata = pageMetadata({
   title: "Polish",
-  description: "The motion, feedback and accessibility bar every hone component meets.",
-};
+  description: POLISH_DESCRIPTION,
+  path: "/docs/polish",
+  type: "article",
+});
 
 export default async function PolishPage() {
   const markdown = await readFile(path.join(process.cwd(), "docs/POLISH.md"), "utf8");

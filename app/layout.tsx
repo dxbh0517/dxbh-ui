@@ -1,10 +1,30 @@
 import type { Metadata } from "next";
 import { SiteHeader } from "@/components/docs/site-header";
+import { SITE_DESCRIPTION, SITE_NAME, SITE_TITLE } from "@/lib/seo";
+import { REPO_URL, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
+// Shared defaults. Each page sets its own canonical and og:url (so nothing
+// inherits the home canonical), and opengraph-image files supply the cards.
 export const metadata: Metadata = {
-  title: { default: "hone", template: "%s · hone" },
-  description: "Polished React components curated from real projects. Install with the shadcn CLI.",
+  metadataBase: new URL(SITE_URL),
+  title: { default: SITE_TITLE, template: "%s · hone" },
+  description: SITE_DESCRIPTION,
+  applicationName: SITE_NAME,
+  authors: [{ name: "hone", url: REPO_URL }],
+  creator: SITE_NAME,
+  openGraph: {
+    type: "website",
+    siteName: SITE_NAME,
+    locale: "en_US",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+  },
 };
 
 // Follow the OS appearance before first paint, and keep following it.
