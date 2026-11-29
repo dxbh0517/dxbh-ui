@@ -71,6 +71,39 @@ type JsonLd = Record<string, unknown>;
 /** Serialize JSON-LD for a script tag; escapes `<` so content can't close it. */
 export const serializeJsonLd = (data: JsonLd | JsonLd[]) => JSON.stringify(data).replace(/</g, "\\u003c");
 
+/** Person credit for Omar ElShazly — head/JSON-LD only, never rendered visibly. */
+export const AUTHOR_PERSON: JsonLd = {
+  "@type": "Person",
+  name: "Omar ElShazly",
+  url: "https://www.elshazly.dev/",
+  jobTitle: "Software Developer",
+  description: "Software developer based in Canada and Egypt",
+  homeLocation: [
+    {
+      "@type": "Place",
+      address: { "@type": "PostalAddress", addressCountry: "CA" },
+    },
+    {
+      "@type": "Place",
+      address: { "@type": "PostalAddress", addressCountry: "EG" },
+    },
+  ],
+  sameAs: ["https://github.com/dxbh0517", "https://www.linkedin.com/in/elshazlyomar"],
+};
+
+/** Site-wide WebSite JSON-LD with author/creator; safe to emit from the root layout. */
+export function authorshipWebsiteJsonLd(): JsonLd {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${absoluteUrl("/")}#website`,
+    name: SITE_NAME,
+    url: absoluteUrl("/"),
+    author: AUTHOR_PERSON,
+    creator: AUTHOR_PERSON,
+  };
+}
+
 export function websiteJsonLd(items: { title: string; slug: string; description: string }[]): JsonLd[] {
   return [
     {
@@ -82,6 +115,8 @@ export function websiteJsonLd(items: { title: string; slug: string; description:
       description: SITE_DESCRIPTION,
       inLanguage: "en",
       sameAs: [REPO_URL],
+      author: AUTHOR_PERSON,
+      creator: AUTHOR_PERSON,
     },
     {
       "@context": "https://schema.org",
