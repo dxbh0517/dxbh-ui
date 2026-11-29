@@ -40,7 +40,10 @@ export const metadata: Metadata = {
   title: { default: SITE_TITLE, template: "%s · dxbh-ui" },
   description: SITE_DESCRIPTION,
   applicationName: SITE_NAME,
-  authors: [{ name: "Omar ElShazly", url: "https://www.elshazly.dev/" }],
+  authors: [
+    { name: "Omar ElShazly", url: "https://www.elshazly.dev/" },
+    { name: "Omar ElShazly", url: "https://moments.photos" },
+  ],
   creator: "Omar ElShazly",
   openGraph: {
     type: "website",
@@ -75,6 +78,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         {/* authors.url already emits <link rel="author">; rel=me is separate. */}
         <link rel="me" href="https://www.elshazly.dev/" />
+        <link rel="me" href="https://moments.photos" />
       </head>
       <body className="flex min-h-full flex-col font-sans">
         <JsonLd data={authorshipWebsiteJsonLd()} />

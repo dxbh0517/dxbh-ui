@@ -88,7 +88,16 @@ export const AUTHOR_PERSON: JsonLd = {
       address: { "@type": "PostalAddress", addressCountry: "EG" },
     },
   ],
-  sameAs: ["https://github.com/dxbh0517", "https://www.linkedin.com/in/elshazlyomar"],
+  sameAs: [
+    "https://github.com/dxbh0517",
+    "https://www.linkedin.com/in/elshazlyomar",
+    "https://moments.photos",
+  ],
+  owns: {
+    "@type": "CreativeWork",
+    name: "moments.photos",
+    url: "https://moments.photos",
+  },
 };
 
 /** Site-wide WebSite JSON-LD with author/creator; safe to emit from the root layout. */
