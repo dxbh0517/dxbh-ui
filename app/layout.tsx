@@ -3,9 +3,10 @@ import { Familjen_Grotesk, IBM_Plex_Sans, JetBrains_Mono } from "next/font/googl
 import Script from "next/script";
 import { SiteFooter } from "@/components/docs/site-footer";
 import { SiteHeader } from "@/components/docs/site-header";
+import { JsonLd } from "@/components/seo/json-ld";
 import { LLMS_TXT } from "@/lib/paths";
-import { SITE_DESCRIPTION, SITE_NAME, SITE_TITLE } from "@/lib/seo";
-import { REPO_URL, SITE_URL } from "@/lib/site";
+import { authorshipWebsiteJsonLd, SITE_DESCRIPTION, SITE_NAME, SITE_TITLE } from "@/lib/seo";
+import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 const display = Familjen_Grotesk({
@@ -39,8 +40,8 @@ export const metadata: Metadata = {
   title: { default: SITE_TITLE, template: "%s · dxbh-ui" },
   description: SITE_DESCRIPTION,
   applicationName: SITE_NAME,
-  authors: [{ name: "dxbh-ui", url: REPO_URL }],
-  creator: SITE_NAME,
+  authors: [{ name: "Omar ElShazly", url: "https://www.elshazly.dev/" }],
+  creator: "Omar ElShazly",
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
@@ -72,8 +73,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        {/* authors.url already emits <link rel="author">; rel=me is separate. */}
+        <link rel="me" href="https://www.elshazly.dev/" />
       </head>
       <body className="flex min-h-full flex-col font-sans">
+        <JsonLd data={authorshipWebsiteJsonLd()} />
         <p className="border-b border-[var(--hm-rule)] bg-[var(--color-accent-wash)] px-4 py-2 text-center text-sm text-[var(--color-ink-2)] sm:px-6">
           For agents:{" "}
           <a href={LLMS_TXT} className="font-mono text-[var(--color-signal)] underline-offset-2 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50">
