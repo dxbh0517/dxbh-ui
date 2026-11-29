@@ -2,11 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { entries } from "@/content/generated";
 import registry from "@/registry.json";
-import { Command } from "@/components/docs/command";
+import { HomeHero } from "@/components/docs/home-hero";
 import { JsonLd } from "@/components/seo/json-ld";
-import { LLMS_TXT } from "@/lib/paths";
 import { pageMetadata, SITE_DESCRIPTION, SITE_TITLE, websiteJsonLd } from "@/lib/seo";
-import { installCommand } from "@/lib/site";
 
 export const metadata: Metadata = {
   ...pageMetadata({ title: SITE_TITLE, description: SITE_DESCRIPTION, path: "/" }),
@@ -15,47 +13,20 @@ export const metadata: Metadata = {
 
 const foundations = registry.items.filter((item) => item.type !== "registry:ui");
 
+/** Real tier-1 components, in catalog order, for the hero's registry field. */
+const heroItems = entries
+  .filter((e) => e.meta.tier === 1)
+  .slice(0, 8)
+  .map(({ meta }) => ({ slug: meta.slug, title: meta.title }));
+
 export default function Home() {
   const tiers = [1, 2] as const;
   return (
-    <div className="space-y-16">
+    <div data-bleed>
       <JsonLd data={websiteJsonLd(entries.map((e) => e.meta))} />
+      <HomeHero items={heroItems} initial="copy-button" />
 
-      <section className="hm-field relative -mx-4 overflow-hidden border-y border-[var(--hm-rule)] px-4 py-12 sm:-mx-6 sm:px-6 sm:py-14">
-        <div className="relative grid gap-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:items-end lg:gap-12">
-          <div className="space-y-5">
-            <h1 className="hm-display font-heading">dxbh-ui</h1>
-            <p className="hm-lead">
-              Polished React components for the shadcn CLI. Install the source and own it.
-            </p>
-            <div className="flex flex-wrap items-center gap-3">
-              <Link
-                href="/docs"
-                className="key key-primary inline-flex h-11 items-center justify-center px-5 font-heading text-sm font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50"
-              >
-                Get started
-              </Link>
-              <Link
-                href="#components"
-                className="key inline-flex h-11 items-center justify-center px-5 font-heading text-sm font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50"
-              >
-                Browse components
-              </Link>
-            </div>
-          </div>
-          <div className="space-y-3">
-            <p className="text-sm text-muted-foreground">Install one component</p>
-            <Command value={installCommand("copy-button")} />
-            <p className="text-sm text-muted-foreground">
-              Agents: read{" "}
-              <a href={LLMS_TXT} className="font-mono text-[var(--color-accent)] underline-offset-2 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50">
-                llms.txt
-              </a>
-              .
-            </p>
-          </div>
-        </div>
-      </section>
+      <div className="mx-auto w-full max-w-5xl space-y-16 px-4 pt-16 sm:px-6">
 
       {tiers.map((tier) => {
         const items = entries.filter((e) => e.meta.tier === tier);
@@ -102,6 +73,7 @@ export default function Home() {
           ))}
         </ul>
       </section>
+      </div>
     </div>
   );
 }

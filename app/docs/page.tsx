@@ -73,13 +73,13 @@ export default function DocsIndex() {
           <li className="flex flex-col gap-1 p-4 sm:flex-row sm:items-baseline sm:gap-4">
             <span className="font-heading font-medium sm:w-40">For agents</span>
             <span className="flex flex-wrap gap-x-4 gap-y-1 text-sm text-muted-foreground">
-              <a href={LLMS_TXT} className="font-mono text-[var(--color-accent)] underline-offset-2 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50">
+              <a href={LLMS_TXT} className="font-mono text-[var(--color-signal)] underline-offset-2 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50">
                 {LLMS_TXT}
               </a>
-              <a href={LLM_TXT_ALIAS} className="font-mono text-[var(--color-accent)] underline-offset-2 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50">
+              <a href={LLM_TXT_ALIAS} className="font-mono text-[var(--color-signal)] underline-offset-2 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50">
                 {LLM_TXT_ALIAS}
               </a>
-              <a href={LLMS_FULL_TXT} className="font-mono text-[var(--color-accent)] underline-offset-2 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50">
+              <a href={LLMS_FULL_TXT} className="font-mono text-[var(--color-signal)] underline-offset-2 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50">
                 {LLMS_FULL_TXT}
               </a>
             </span>

@@ -76,12 +76,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="flex min-h-full flex-col font-sans">
         <p className="border-b border-[var(--hm-rule)] bg-[var(--color-accent-wash)] px-4 py-2 text-center text-sm text-[var(--color-ink-2)] sm:px-6">
           For agents:{" "}
-          <a href={LLMS_TXT} className="font-mono text-[var(--color-accent)] underline-offset-2 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50">
+          <a href={LLMS_TXT} className="font-mono text-[var(--color-signal)] underline-offset-2 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50">
             {LLMS_TXT}
           </a>
         </p>
         <SiteHeader />
-        <main className="mx-auto w-full max-w-5xl flex-1 px-4 pt-10 pb-24 sm:px-6">{children}</main>
+        <main className="mx-auto w-full max-w-5xl flex-1 px-4 pt-10 pb-24 sm:px-6 has-[[data-bleed]]:max-w-none has-[[data-bleed]]:px-0 has-[[data-bleed]]:pt-0">{children}</main>
         <SiteFooter />
         <Script
           defer

@@ -12,11 +12,28 @@ function collectErrors(page: Page) {
 test("catalog lists components and foundations", async ({ page }) => {
   const errors = collectErrors(page);
   await page.goto("/");
-  await expect(page.getByRole("heading", { level: 1, name: "dxbh-ui" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 1, name: "Components you install, then own." })).toBeVisible();
   await expect(page.getByRole("banner").getByRole("link", { name: "LLM.txt" })).toBeVisible();
   await expect(page.getByRole("contentinfo").getByRole("link", { name: "LLM.txt" }).first()).toBeVisible();
   await expect(page.getByRole("link", { name: /Copy Button/ })).toBeVisible();
   await expect(page.getByText("@dxbh-ui/spring")).toBeVisible();
+  expect(errors).toEqual([]);
+});
+
+test("hero field picks the component the install command copies", async ({ page }) => {
+  const errors = collectErrors(page);
+  await page.goto("/");
+  const picker = page.getByRole("radiogroup", { name: "Pick a component" });
+  await expect(picker.getByRole("radio", { name: "Copy Button" })).toHaveAttribute("aria-checked", "true");
+  await expect(page.getByText("npx shadcn@latest add @dxbh-ui/copy-button", { exact: true })).toBeVisible();
+
+  await picker.getByRole("radio", { name: "Countdown" }).click();
+  await expect(picker.getByRole("radio", { name: "Countdown" })).toHaveAttribute("aria-checked", "true");
+  await expect(page.getByText("npx shadcn@latest add @dxbh-ui/countdown", { exact: true })).toBeVisible();
+
+  await page.keyboard.press("ArrowDown");
+  await expect(picker.getByRole("radio", { name: "Data Table" })).toBeFocused();
+  await expect(page.getByText("npx shadcn@latest add @dxbh-ui/data-table", { exact: true })).toBeVisible();
   expect(errors).toEqual([]);
 });
 
