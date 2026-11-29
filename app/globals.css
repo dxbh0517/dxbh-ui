@@ -1,8 +1,8 @@
 /* Hallmark · shape: Bento Grid · genre: modern-minimal · theme: Cobalt (deal 1/3, seed developer-tool-shadcn-component-1549·6cc78b53·2026-11-28·r0) · redesign: full
- * hero: Corridor · nav: edge-aligned · footer: letter close · imagery: the product · signature: install command with copy key · draw: 20e958
+ * hero: Settled (/), the live registry field · nav: edge-aligned · footer: letter close · imagery: the product · signature: pick a component in the field, copy its install command · draw: 20e958
  * axes: light/grotesk-sans/cool · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P1 H1 E1 S1 R1 V1 · weakest: S, ASCII field deferred to a quiet glyph wash so demos stay readable */
-/* Hallmark · waive 11 purple · Cobalt cool accent is hue 258, not a purple-to-blue gradient */
+/* Hallmark · pre-emit critique: P1 H1 E1 S1 R1 V1 · weakest: S, the field is decorative to screen readers; the picker beside it is the accessible path */
+/* Hallmark · waive 11 · one flat accent at hue 258, no gradient anywhere · Cobalt's own signal colour */
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
@@ -55,7 +55,7 @@
   --color-input: var(--input);
   --color-border: var(--border);
   --color-destructive: var(--destructive);
-  /* shadcn surface roles — Hallmark signal/ink stay on --color-accent / paper scale in tokens.css */
+  /* shadcn surface roles — Hallmark signal/ink stay on --color-signal / paper scale in tokens.css */
   --color-accent-foreground: var(--accent-foreground);
   --color-accent: var(--accent);
   --color-muted-foreground: var(--muted-foreground);
@@ -85,7 +85,7 @@
   --card-foreground: var(--color-ink);
   --popover: var(--color-paper);
   --popover-foreground: var(--color-ink);
-  --primary: var(--color-accent);
+  --primary: var(--color-signal);
   --primary-foreground: var(--color-accent-ink);
   --secondary: var(--color-paper-3);
   --secondary-foreground: var(--color-ink);
@@ -97,7 +97,7 @@
   --border: var(--color-rule);
   --input: var(--color-rule);
   --ring: var(--color-focus);
-  --chart-1: var(--color-accent);
+  --chart-1: var(--color-signal);
   --chart-2: var(--color-accent-2);
   --chart-3: var(--color-ink-2);
   --chart-4: var(--color-rule-2);
@@ -105,7 +105,7 @@
   --radius: var(--radius-card);
   --sidebar: var(--color-paper-2);
   --sidebar-foreground: var(--color-ink);
-  --sidebar-primary: var(--color-accent);
+  --sidebar-primary: var(--color-signal);
   --sidebar-primary-foreground: var(--color-accent-ink);
   --sidebar-accent: var(--color-paper-3);
   --sidebar-accent-foreground: var(--color-ink);
@@ -128,17 +128,22 @@
   --color-paper-3: oklch(26% 0.024 262);
   --color-ink: oklch(96% 0.01 250);
   --color-ink-2: oklch(78% 0.02 256);
-  --color-muted: oklch(68% 0.02 256);
+  --color-quiet: oklch(68% 0.02 256);
   --color-rule: oklch(32% 0.02 262);
   --color-rule-2: oklch(40% 0.022 260);
   --color-key-face: oklch(24% 0.022 262);
   --color-key-edge: oklch(14% 0.02 262);
-  --color-accent: oklch(68% 0.16 258);
+  --color-signal: oklch(68% 0.16 258);
   --color-accent-2: oklch(78% 0.12 254);
   --color-accent-wash: oklch(28% 0.04 258);
   --color-accent-ink: oklch(18% 0.02 262);
   --color-accent-edge: oklch(48% 0.14 260);
   --color-focus: oklch(68% 0.16 258);
+  --color-glyph-1: oklch(27% 0.028 262);
+  --color-glyph-2: oklch(34% 0.045 260);
+  --color-glyph-3: oklch(51% 0.1 258);
+  --color-glyph-4: oklch(61% 0.13 257);
+  --color-accent-deep: oklch(74% 0.15 256);
   --shadow-key: 0 3px 0 0 var(--color-key-edge), 0 6px 8px -4px oklch(0% 0 0 / 0.45), inset 0 1px 0 oklch(100% 0 0 / 0.08);
   --shadow-key-accent: 0 3px 0 0 var(--color-accent-edge), 0 6px 8px -4px oklch(0% 0 0 / 0.5), inset 0 1px 0 oklch(100% 0 0 / 0.12);
   --destructive: oklch(0.704 0.191 22.216);
@@ -161,24 +166,38 @@
   }
 }
 
-/* Quiet glyph wash behind the home hero — Cobalt field, still under reduced motion. */
-.hm-field {
-  background-color: var(--color-paper);
-  background-image:
-    radial-gradient(ellipse 80% 60% at 70% 40%, var(--color-accent-wash), transparent 55%),
-    repeating-linear-gradient(
-      0deg,
-      transparent,
-      transparent calc(var(--cell-h) - 1px),
-      color-mix(in oklab, var(--color-glyph-1) 55%, transparent) var(--cell-h)
-    ),
-    repeating-linear-gradient(
-      90deg,
-      transparent,
-      transparent calc(var(--cell-w) - 1px),
-      color-mix(in oklab, var(--color-glyph-2) 35%, transparent) var(--cell-w)
-    );
+/* Home hero: the Cobalt registry field. Raw JSON on the left of the CLI
+ * hairline, resolved names on the right; a dot grid on the 8x16 cell stands
+ * in until the canvas draws (and with scripting off). */
+.home-hero .hm-display {
+  max-width: 13ch;
+  font-size: clamp(2.5rem, 2.6vw + 1.25rem, 4rem);
 }
+.home-hero .hm-lead { max-width: 34ch; }
+.registry-field { --field-hair: 43%; }
+.registry-field[data-field="static"] {
+  background-image: radial-gradient(circle at 1px 1px, var(--color-glyph-2) 1px, transparent 1.5px);
+  background-size: var(--cell-w) var(--cell-h);
+  mask-image: linear-gradient(90deg, transparent, var(--color-ink) 30%);
+}
+.registry-field-hair { left: var(--field-hair); }
+.registry-field-label { left: calc(var(--field-hair) + var(--space-md)); }
+.registry-row { left: var(--field-hair); }
+.registry-row-name {
+  border-radius: var(--radius-input);
+  transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+}
+.registry-row-ns { color: var(--color-quiet); }
+.registry-row-lead { transition: background-color var(--dur-micro) var(--ease-out); }
+.registry-row:hover .registry-row-name { color: var(--color-ink); background: var(--color-paper-2); }
+.registry-row[data-on] .registry-row-name {
+  color: var(--color-signal);
+  background: var(--color-accent-wash);
+}
+.registry-row[data-on] .registry-row-ns { color: color-mix(in oklab, var(--color-signal) 70%, var(--color-quiet)); }
+.registry-row[data-on] .registry-row-lead { background: var(--color-signal); }
+.registry-row:focus-visible .registry-row-name { outline: 2px solid var(--color-focus); outline-offset: 1px; }
+.registry-row:active .registry-row-name { transform: translateY(1px); }
 
 /* Shiki dual themes: light by default, dark under .dark. */
 .shiki,

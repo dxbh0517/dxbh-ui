@@ -21,14 +21,14 @@
   --color-paper-3: oklch(93% 0.011 252);
   --color-ink: oklch(21% 0.028 262);
   --color-ink-2: oklch(36% 0.022 260);
-  --color-muted: oklch(50% 0.018 258);
+  --color-quiet: oklch(50% 0.018 258);
   --color-rule: oklch(90% 0.009 252);
   --color-rule-2: oklch(83% 0.012 252);
   --color-graphite: oklch(21% 0.024 262);
   --color-graphite-2: oklch(26.5% 0.026 262);
   --color-graphite-ink: oklch(93% 0.010 250);
   --color-graphite-muted: oklch(69% 0.022 256);
-  --color-accent: oklch(52% 0.19 258);
+  --color-signal: oklch(52% 0.19 258);
   --color-accent-2: oklch(76% 0.13 254);
   --color-accent-wash: oklch(95% 0.028 256);
   --color-accent-ink: oklch(98.6% 0.005 250);

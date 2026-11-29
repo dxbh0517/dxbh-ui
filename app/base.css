@@ -2,7 +2,7 @@
 html, body { overflow-x: clip; }
 html { scrollbar-color: var(--color-ink-2) var(--color-paper); scroll-padding-top: 4.5rem; }
 body { margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; -webkit-font-smoothing: antialiased; caret-color: var(--color-focus); }
-::selection { background: color-mix(in oklab, var(--color-accent) 22%, transparent); color: var(--color-ink); }
+::selection { background: color-mix(in oklab, var(--color-signal) 22%, transparent); color: var(--color-ink); }
 :focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
 h1, h2, h3 {
@@ -51,7 +51,7 @@ button, input, select, textarea { font: inherit; }
 .key:hover { transform: translateY(-1px); }
 .key:active { transform: translateY(2px); box-shadow: var(--shadow-key-press); }
 .key-primary {
-  background: var(--color-accent);
+  background: var(--color-signal);
   border-color: var(--color-accent-edge);
   color: var(--color-accent-ink);
   box-shadow: var(--shadow-key-accent);
