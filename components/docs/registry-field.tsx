@@ -13,7 +13,7 @@ import { NAMESPACE } from "@/lib/site";
 
 const CELL_W = 8;
 const CELL_H = 16;
-const ROW_STEP = 3; // cells between resolved rows
+const DEFAULT_ROW_STEP = 3; // cells between resolved rows; CSS --row-step tightens it on small screens
 const FIRST_ROW = 5; // cell row of the first resolved name
 const RAMP = " .:-=+*#%@";
 const FPS = 30;
@@ -47,7 +47,7 @@ function noise(x: number, y: number) {
 
 /** Column of the CLI boundary for a given width, snapped to the cell. */
 function boundaryCol(cols: number) {
-  return Math.round(cols * (cols < 56 ? 0.36 : 0.43));
+  return Math.round(cols * (cols < 56 ? 0.3 : 0.43));
 }
 
 export function RegistryField({ items, selected, onSelect }: Props) {
@@ -71,6 +71,7 @@ export function RegistryField({ items, selected, onSelect }: Props) {
     let cols = 0;
     let rows = 0;
     let hair = 0;
+    let step = DEFAULT_ROW_STEP;
     let raf = 0;
     let last = 0;
     let t = 0;
@@ -95,6 +96,9 @@ export function RegistryField({ items, selected, onSelect }: Props) {
       cols = Math.floor(rect.width / CELL_W);
       rows = Math.floor(rect.height / CELL_H);
       hair = boundaryCol(cols);
+      // Spread the resolved rows over the field's height: 2 cells on phones, up to 4 on tall screens.
+      step = Math.max(2, Math.min(4, Math.floor((rows - FIRST_ROW - 2) / Math.max(1, items.length - 1)))) || DEFAULT_ROW_STEP;
+      wrap!.style.setProperty("--row-step", String(step));
       canvas!.width = Math.round(rect.width * dpr);
       canvas!.height = Math.round(rect.height * dpr);
       canvas!.style.width = `${rect.width}px`;
@@ -110,7 +114,7 @@ export function RegistryField({ items, selected, onSelect }: Props) {
       ctx!.font = font;
       ctx!.textBaseline = "top";
 
-      const rowYs = items.map((_, i) => FIRST_ROW + i * ROW_STEP);
+      const rowYs = items.map((_, i) => FIRST_ROW + i * step);
       // Raw side: streams funnel toward their row as they near the boundary.
       for (let y = 2; y < rows; y++) {
         for (let x = 0; x < hair; x++) {
@@ -251,7 +255,7 @@ export function RegistryField({ items, selected, onSelect }: Props) {
   }
 
   return (
-    <div ref={wrapRef} className="registry-field relative h-[22rem] select-none lg:h-[34rem]" data-field="static">
+    <div ref={wrapRef} className="registry-field relative h-[22rem] select-none lg:h-[clamp(34rem,60svh,46rem)]" data-field="static">
       <canvas ref={canvasRef} aria-hidden="true" className="absolute inset-0 font-mono" />
 
       <span aria-hidden="true" className="registry-field-hair absolute top-0 bottom-0 w-px bg-[var(--color-rule-2)]" />
@@ -276,7 +280,7 @@ export function RegistryField({ items, selected, onSelect }: Props) {
               tabIndex={on ? 0 : -1}
               onClick={() => onSelect(item.slug)}
               onKeyDown={(e) => onKeyDown(e, i)}
-              style={{ top: `${(FIRST_ROW + i * ROW_STEP) * CELL_H - 6}px` }}
+              style={{ top: `calc((${FIRST_ROW} + ${i} * var(--row-step)) * ${CELL_H}px - 6px)` }}
               data-on={on || undefined}
               className="registry-row pointer-events-auto absolute right-0 flex h-7 items-center gap-3 pr-2 text-left font-mono text-[12px] text-[var(--color-ink-2)] outline-none lg:text-[13px]"
             >

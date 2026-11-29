@@ -81,7 +81,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </a>
         </p>
         <SiteHeader />
-        <main className="mx-auto w-full max-w-5xl flex-1 px-4 pt-10 pb-24 sm:px-6 has-[[data-bleed]]:max-w-none has-[[data-bleed]]:px-0 has-[[data-bleed]]:pt-0">{children}</main>
+        <main className="site-container flex-1 pt-10 pb-24 has-[[data-bleed]]:max-w-none has-[[data-bleed]]:px-0 has-[[data-bleed]]:pt-0">{children}</main>
         <SiteFooter />
         <Script
           defer
