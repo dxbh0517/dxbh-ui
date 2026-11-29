@@ -24,10 +24,13 @@ ${installCommand("copy-button")}
 
 const link = (m: Meta) => `- [${m.title}](${absoluteUrl(docPath(m.slug))}): ${m.description}`;
 
-const guides = () => `## Guides
+const guides = () => `## Docs
 
+- [Get started](${absoluteUrl("/docs")}): register ${NAMESPACE}, install a component, browse the catalog.
+- [Components](${absoluteUrl("/docs#components")}): every component docs page.
 - [Polish bar](${absoluteUrl("/docs/polish")}): the motion, feedback and accessibility rules every component meets.
-- [Component catalog](${absoluteUrl("/")}): every component with a one-line summary.
+- [Component catalog](${absoluteUrl("/")}): home with install command and tiered catalog.
+- [LLM.txt](${absoluteUrl("/LLM.txt")}): this file (case alias).
 - [Source on GitHub](${REPO_URL}): registry source, demos and tests.
 `;
 
