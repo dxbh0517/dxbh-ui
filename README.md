@@ -4,7 +4,7 @@ Polished React components lifted from real products and finished to one bar: int
 
 - **Docs + registry:** [ui.dxbh.dev](https://ui.dxbh.dev)
 - **GitHub:** [dxbh0517/dxbh-ui](https://github.com/dxbh0517/dxbh-ui)
-- **Mark:** [`public/logo.svg`](public/logo.svg) (also `app/icon.svg` favicon)
+- **Mark:** [`public/logo.svg`](public/logo.svg), a cobalt tile cut on two corners holding a geometric capital "D", with a small "UI" outside the tile in the bottom-right notch (also the `app/icon.svg` favicon and the apple touch icon)
 - **Tailwind v4 + React 19.** Components use shadcn's semantic tokens and add a few of their own (`@dxbh-ui/style`).
 - **Portable.** Nothing imports `next/*`. Icons come from `lucide-react`. No Radix or Base UI (except where a consumer already has them — dxbh-ui itself does not depend on them).
 - **Held to [docs/POLISH.md](docs/POLISH.md),** and `pnpm registry:check` enforces the mechanical rules.
