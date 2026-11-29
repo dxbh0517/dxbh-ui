@@ -26,7 +26,7 @@ export default function Home() {
       <JsonLd data={websiteJsonLd(entries.map((e) => e.meta))} />
       <HomeHero items={heroItems} initial="copy-button" />
 
-      <div className="mx-auto w-full max-w-5xl space-y-16 px-4 pt-16 sm:px-6">
+      <div className="site-container space-y-16 pt-16">
 
       {tiers.map((tier) => {
         const items = entries.filter((e) => e.meta.tier === tier);

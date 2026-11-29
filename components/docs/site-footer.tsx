@@ -18,10 +18,10 @@ const agents = [
 export function SiteFooter() {
   return (
     <footer className="mt-auto border-t border-[var(--hm-rule)] bg-[var(--hm-paper-2)]">
-      <div className="mx-auto grid w-full max-w-5xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-[1.2fr_1fr_1fr]">
+      <div className="site-container grid gap-10 py-12 md:grid-cols-[1.2fr_1fr_1fr]">
         <div className="space-y-3">
-          <Link href="/" className="inline-flex items-center gap-2 font-semibold tracking-tight">
-            <Logo />
+          <Link href="/" className="inline-flex items-center gap-2.5 font-heading text-lg font-semibold tracking-tight">
+            <Logo className="size-8" />
             <span>dxbh-ui</span>
           </Link>
           <p className="max-w-sm text-sm text-muted-foreground text-pretty">
@@ -64,7 +64,7 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-[var(--hm-rule)]">
-        <div className="mx-auto flex w-full max-w-5xl flex-col gap-2 px-4 py-4 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between sm:px-6">
+        <div className="site-container flex flex-col gap-2 py-4 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
           <p>Source on GitHub under MIT-friendly registry terms for the components you install.</p>
           <a
             href={LLMS_TXT}

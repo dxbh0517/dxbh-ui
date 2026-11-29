@@ -21,7 +21,7 @@ export default function GlobalError({ error, retry }: { error: Error & { digest?
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body className="flex min-h-full flex-col">
-        <main className="mx-auto w-full max-w-5xl flex-1 px-4 pt-24 pb-24 sm:px-6">
+        <main className="site-container flex-1 pt-24 pb-24">
           <ErrorState
             title="Something went wrong"
             message="dxbh-ui couldn't load this page. Trying again usually fixes it."

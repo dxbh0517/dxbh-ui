@@ -79,3 +79,23 @@ test("no horizontal scroll at 390px", async ({ page }) => {
     expect(overflow, path).toBeLessThanOrEqual(0);
   }
 });
+
+test("chrome and hero line up and stay reachable from phone to 2560px", async ({ page }) => {
+  for (const width of [390, 768, 1280, 1920, 2560]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto("/");
+    const nav = page.getByRole("navigation", { name: "Primary" });
+    await expect(nav.getByRole("link", { name: "Docs" }), `${width}`).toBeVisible();
+    await expect(page.locator(".hero-brand"), `${width}`).toHaveText("dxbh-ui");
+
+    const lefts = await page.evaluate(() =>
+      ["header .site-container", ".home-hero .site-container", "footer .site-container"].map((q) => {
+        const el = document.querySelector(q)!;
+        return Math.round(el.getBoundingClientRect().left + parseFloat(getComputedStyle(el).paddingLeft));
+      }),
+    );
+    expect(new Set(lefts).size, `${width}: ${lefts.join(",")}`).toBe(1);
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+    expect(overflow, `${width}`).toBeLessThanOrEqual(0);
+  }
+});
