@@ -370,6 +370,7 @@ export function MasonryLightbox({ items, label = "Photo gallery", sizes, classNa
               )}
               style={{ aspectRatio: `${item.width} / ${item.height}` }}
             >
+              {/* eslint-disable-next-line @next/next/no-img-element -- registry code stays framework-free. */}
               <img
                 src={item.thumb ?? item.src}
                 srcSet={item.thumbSrcSet}
@@ -417,6 +418,7 @@ export function MasonryLightbox({ items, label = "Photo gallery", sizes, classNa
                   className="absolute cursor-grab overflow-hidden rounded-xl bg-muted shadow-[0_30px_80px_-20px_rgb(0_0_0/0.45)] will-change-transform active:cursor-grabbing"
                   style={{ left: rect.left, top: rect.top, width: rect.width, height: rect.height }}
                 >
+                  {/* eslint-disable-next-line @next/next/no-img-element -- registry code stays framework-free. */}
                   <img
                     key={`thumb-${current.src}`}
                     src={current.thumb ?? current.src}
@@ -425,6 +427,7 @@ export function MasonryLightbox({ items, label = "Photo gallery", sizes, classNa
                     draggable={false}
                     className="absolute inset-0 size-full object-cover"
                   />
+                  {/* eslint-disable-next-line @next/next/no-img-element -- registry code stays framework-free. */}
                   <img
                     key={current.src}
                     src={current.src}
